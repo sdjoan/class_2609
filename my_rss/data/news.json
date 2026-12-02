@@ -1,7 +1,623 @@
 {
-  "lastUpdated": "2026-12-01T10:28:56.369Z",
+  "lastUpdated": "2026-12-02T10:25:55.363Z",
   "count": 500,
   "items": [
+    {
+      "title": "구글, '셀젬마' 공개…100만회 가상 실험으로 암 치료 후보 발굴",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218025",
+      "pubDate": "2026-12-02T18:15:55.000Z",
+      "source": "AI타임스",
+      "category": "AI"
+    },
+    {
+      "title": "GPT-6.2 아스트라, 전문가가 5개월간 설계한 해킹 시험 5시간 만에 돌파",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218039",
+      "pubDate": "2026-12-02T18:06:32.000Z",
+      "source": "AI타임스",
+      "category": "AI"
+    },
+    {
+      "title": "AI 모델 '보상 해킹' 발생률 최대 80배 격차…안전성 차이 뚜렷",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218042",
+      "pubDate": "2026-12-02T17:50:14.000Z",
+      "source": "AI타임스",
+      "category": "AI"
+    },
+    {
+      "title": "AI 개발사도 대화 내용 못 본다…완전동형암호 적용 LLM 등장",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218033",
+      "pubDate": "2026-12-02T17:31:41.000Z",
+      "source": "AI타임스",
+      "category": "AI"
+    },
+    {
+      "title": "구글, AI 검색 '블랙박스' 개방…콘텐츠 클릭 수·클릭률 공개",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218029",
+      "pubDate": "2026-12-02T17:21:01.000Z",
+      "source": "AI타임스",
+      "category": "AI"
+    },
+    {
+      "title": "오픈AI, '코덱스' 클라우드 환경에 브라우저·컴퓨터 조작 기능 추가",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218036",
+      "pubDate": "2026-12-02T17:13:38.000Z",
+      "source": "AI타임스",
+      "category": "AI"
+    },
+    {
+      "title": "오픈AI, 올해 현금 소진 60조 전망...기존 예상치 80% 초과",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218040",
+      "pubDate": "2026-12-02T17:08:01.000Z",
+      "source": "AI타임스",
+      "category": "AI"
+    },
+    {
+      "title": "엠보, 350억 매개변수 휴머노이드 AI 공개…이동·조작 단일 모델로 통합",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218034",
+      "pubDate": "2026-12-02T17:02:41.000Z",
+      "source": "AI타임스",
+      "category": "AI"
+    },
+    {
+      "title": "QAI, 한국생명공학연구원과 첨단바이오 양자 알고리즘 실증 착수",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218038",
+      "pubDate": "2026-12-02T16:51:14.000Z",
+      "source": "AI타임스",
+      "category": "AI"
+    },
+    {
+      "title": "K-전력기기, 미국 데이터센터 수주 랠리…케이블·부품까지 확대",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218026",
+      "pubDate": "2026-12-02T16:28:05.000Z",
+      "source": "AI타임스",
+      "category": "AI"
+    },
+    {
+      "title": "메타, 299달러 AI 기기 '뮤즈 참' 출시…AI 에이전트로 주문",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218037",
+      "pubDate": "2026-12-02T16:25:40.000Z",
+      "source": "AI타임스",
+      "category": "AI"
+    },
+    {
+      "title": "앤트로픽, 애플워치용 '클로드' 출시...오픈AI보다 앞서",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218031",
+      "pubDate": "2026-12-02T16:12:57.000Z",
+      "source": "AI타임스",
+      "category": "AI"
+    },
+    {
+      "title": "'모두의 AI'로 KTX 예매한다...코레일 공식 API 개방",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218006",
+      "pubDate": "2026-12-02T15:59:07.000Z",
+      "source": "AI타임스",
+      "category": "AI"
+    },
+    {
+      "title": "미국 8개 주 학부모, 구글에 집단소송...\"학교 AI 도입 강제\"",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218032",
+      "pubDate": "2026-12-02T15:58:15.000Z",
+      "source": "AI타임스",
+      "category": "AI"
+    },
+    {
+      "title": "트위그팜, K-콘텐츠 전용 지식 그래프 서비스 '케이 아틀라스' 출시",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218010",
+      "pubDate": "2026-12-02T15:49:14.000Z",
+      "source": "AI타임스",
+      "category": "AI"
+    },
+    {
+      "title": "메가스피드 내부 문건서 엔비디아칩 18조원 계약 확인…알리바바도 포함",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218021",
+      "pubDate": "2026-12-02T15:35:43.000Z",
+      "source": "AI타임스",
+      "category": "AI"
+    },
+    {
+      "title": "AMD, 웨이모와 다년간 반도체 협력 계약…자율주행 사업 확대",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218041",
+      "pubDate": "2026-12-02T15:35:00.000Z",
+      "source": "AI타임스",
+      "category": "AI"
+    },
+    {
+      "title": "정부, AI 홍수예보 해외 적용 추진…동남아 연구서 예측오차 최대 13.8% 감소",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218013",
+      "pubDate": "2026-12-02T15:09:35.000Z",
+      "source": "AI타임스",
+      "category": "AI"
+    },
+    {
+      "title": "수학 AI 스타트업 액시엄, 잇단 연구 성과...발견 넘어 검증·축적까지",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218027",
+      "pubDate": "2026-12-02T14:57:24.000Z",
+      "source": "AI타임스",
+      "category": "AI"
+    },
+    {
+      "title": "AI 사이버 공격에 각국 정부 잇달아 뚫려...캐나다도 데이터 유출",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218023",
+      "pubDate": "2026-12-02T14:13:00.000Z",
+      "source": "AI타임스",
+      "category": "AI"
+    },
+    {
+      "title": "장성 폐광산에 AI 데이터센터 추진…지하 냉각 활용해 연 전기료 80억 절감 추산",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218019",
+      "pubDate": "2026-12-02T14:05:00.000Z",
+      "source": "AI타임스",
+      "category": "AI"
+    },
+    {
+      "title": "엔비디아, 차세대 오픈 모델 '네모트론 4' 발표...내년 초 출시",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218018",
+      "pubDate": "2026-12-02T13:59:41.000Z",
+      "source": "AI타임스",
+      "category": "AI"
+    },
+    {
+      "title": "엔비디아, 경쟁사 세레브라스와 손잡고 AI 추론 가속",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218017",
+      "pubDate": "2026-12-02T13:49:19.000Z",
+      "source": "AI타임스",
+      "category": "AI"
+    },
+    {
+      "title": "엔비디아, 스페이스X와 우주 데이터센터용 슈퍼컴퓨터 공개",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218016",
+      "pubDate": "2026-12-02T13:31:28.000Z",
+      "source": "AI타임스",
+      "category": "AI"
+    },
+    {
+      "title": "아마존, 1.1조 매개변수 '에르고' 공개...\"오픈모델 코딩 1~2위\"",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218011",
+      "pubDate": "2026-12-02T13:15:19.000Z",
+      "source": "AI타임스",
+      "category": "AI"
+    },
+    {
+      "title": "앤트로픽, 상장 첫날 시초가 장중 돌파...나스닥100 편입 전망",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218015",
+      "pubDate": "2026-12-02T12:15:17.000Z",
+      "source": "AI타임스",
+      "category": "AI"
+    },
+    {
+      "title": "트럼프, 인텔 이어 엔비디아 지분도 인수 검토",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218008",
+      "pubDate": "2026-12-02T11:59:20.000Z",
+      "source": "AI타임스",
+      "category": "AI"
+    },
+    {
+      "title": "젠슨 황, 미 의회서 기밀 유출 의혹 부인...트럼프도 옹호",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218007",
+      "pubDate": "2026-12-02T11:52:12.000Z",
+      "source": "AI타임스",
+      "category": "AI"
+    },
+    {
+      "title": "S2W, 싱가포르 정부기관과 3년 재계약…수사 AI 에이전트 추가",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218009",
+      "pubDate": "2026-12-02T11:45:21.000Z",
+      "source": "AI타임스",
+      "category": "AI"
+    },
+    {
+      "title": "국가AI전략위 '글로벌 AI 협력 TF' 출범...\"AI 시그니처 사업 발굴 추진\"",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218004",
+      "pubDate": "2026-12-02T11:43:32.000Z",
+      "source": "AI타임스",
+      "category": "AI"
+    },
+    {
+      "title": "영농형 태양광 설치 전 작물 수확량 예측…독일 기업, 무료 설계 도구 공개",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218024",
+      "pubDate": "2026-12-02T11:15:00.000Z",
+      "source": "AI타임스",
+      "category": "AI"
+    },
+    {
+      "title": "벨기에, 2035년 태양광 설비 두배로 확대 전망…설치 의무화 추진",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218028",
+      "pubDate": "2026-12-02T11:10:00.000Z",
+      "source": "AI타임스",
+      "category": "AI"
+    },
+    {
+      "title": "달성군, 2027년 노인 일자리 참여자 5533명 모집…사업비 244억원 투입 - 아시아뉴스통신",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1TNW5zanltWHMxOThnXzZhNm5sNE1CV0cyVHB0Tzk4WFo2ZDdVM2dIa1dDMFhvYllIUUlfR0pUbGhJYUk2LUFQdElKMXVvSzRaWGFxbGxKcldycndw?oc=5",
+      "pubDate": "2026-12-02T09:39:48.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
+    },
+    {
+      "title": "[AI리더의 서가] 이상한 AI 속이는 AI 위험한 AI",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=217877",
+      "pubDate": "2026-12-02T09:00:00.000Z",
+      "source": "AI타임스",
+      "category": "AI"
+    },
+    {
+      "title": "광진구, 2027년 노인일자리 참여자 3409명 모집…전년보다 105명 확대 - 시정일보",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB3dnNnY214Z1I2Z0VBQU9qUHRTaTFoTUNrYWF6WFQ2R3JxaWZJc1VUZWpoa05wQm02aGwtR1FoaTVNLTVkUXBZSmE4NThyY3ZPWlB1bnpwUmRaa0lORjZTZmVjd244REFhdkM0?oc=5",
+      "pubDate": "2026-12-02T08:30:33.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
+    },
+    {
+      "title": "대구 달성군. ‘2027년 노인 일자리 및 사회활동 지원 사업’ 참여자 모집 - 데일리대구경북뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5iWWIyVmc4djJqVk1TdGhpNmVrUFQ1YzVMWGpTcnd4NDZxb1hzaWdYcGNySG9Cc1BpZXY3X0R3VWF5NWVWOS10a1QweGpUemh3R1JIam00RkRzRlNHajBLTEhlMFZPZw?oc=5",
+      "pubDate": "2026-12-02T08:17:38.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
+    },
+    {
+      "title": "대구 달성군, 내년 노인일자리 5533명 모집…자원순환 사업 신설 - 경북일보",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0ySGJkc2I2SmZxSWhNTHIwcVJfRkxvU0M0c1VfTFIwNTFUczlKbU0tMFlzaENNNHdwd1ZCZHJKWGNwX05SaGtXb1dDMWVIc01zaXZDUzU3dW50NGF3U1pCZkhza3pUajQtZEx6dTA0bw?oc=5",
+      "pubDate": "2026-12-02T08:08:48.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
+    },
+    {
+      "title": "달성군, 2027년 노인일자리 5533명 모집…244억 원 투입 - 대한경제",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAydHhJSy1DZjRlSVdDSUJlcVM5bkJQczkzdEhHT3dYVVE1MzRfNjlqbXhsWXR5N28xZk90NkNGc2pvc1lOUnIxdVZNaHNvcm44bHBtNkItRkJvQ2w4bnplZnd2T1NFRzFZbzUzY0pDZzJKWEZC?oc=5",
+      "pubDate": "2026-12-02T08:06:09.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
+    },
+    {
+      "title": "안성시, 2027년 노인일자리 참여자 3,550명 모집··12월 7일부터 접수 - 안성뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBlQmFRNTVSZVNUQ0ZNMDh2WEg5Z2FKbTBfNkxYUUVpckROYjBDMVdTNER2by0zQWpNOTJUN1FTWUc3S2dwNzNhZ29BSXJUd1d4T3dHNGNOcy1BWUdPd3YzQ2k2dm43QQ?oc=5",
+      "pubDate": "2026-12-02T07:32:16.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
+    },
+    {
+      "title": "용산구, 내년 노인 일자리 2306개 모집…125억원 투입 - 한국금융신문",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9GX0tjOXI1TDRrU2tYTkplbWZrY2V3RjdCUGtZVHhLODRQeXNYRkUzMjJhWmt2a0VDWTZBdW5mX3M3eVRUaGExV042WGVfeUhEQWdnUk9rcHJxNG5BakhoTlg2eXRicnp2VFpWZ2lfR00xLVpEc2pMTHhwSUs?oc=5",
+      "pubDate": "2026-12-02T07:20:04.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
+    },
+    {
+      "title": "[12월1일] AI가 불러온 암호 해독 공포…예상보다 빨리 찾아온 위협",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=217975",
+      "pubDate": "2026-12-02T07:00:00.000Z",
+      "source": "AI타임스",
+      "category": "AI"
+    },
+    {
+      "title": "인천 부평구노인복지관, 일자리사업 평가회 및 27년 참여자 모집 - 뉴스피크",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5tTmE0MWFCdEVxcDl4dXpTV05xYTMwb1NpNW9HQmtCTEtVS3hVZGRmWUhPNWYta2JfWHBPek9wUTU3ekZMX2hNS0NUajRPNFBhbHRneGpkTGFOMThBaW1rRTVtMU14MjhI?oc=5",
+      "pubDate": "2026-12-02T06:57:01.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
+    },
+    {
+      "title": "안성시, '2027년 노인일자리 및 사회활동 지원사업' 3550명 모집 - 매일일보",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE12cWJRWHQxSnFuOHNuNFlHYUdTaDJVM3EtMEJCckw4ZnVKOHBkbEJKZ2pfQ2k5dThoVDk2ckg2Q1M5MmltN3ZoQm9VaS1VeXRDTVl0cTdrR1V6aFdQeVFoNU1ORE8?oc=5",
+      "pubDate": "2026-12-02T06:53:17.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
+    },
+    {
+      "title": "안성시, 내년 노인 일자리 3550명 모집…7~11일 접수\" - 뉴시스",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5XMWQzZzE5WnNIMFoxZFJ6ZWpCWmp5WVRmdWUwU2xYRm5fNGg5OTJBN2VzcEsyYlFidDZ3QzNwRThJOHk2QklTVEN5eU16R0U0Y0FoV3FrNFRVVHM2Z1lPTA?oc=5",
+      "pubDate": "2026-12-02T06:39:37.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
+    },
+    {
+      "title": "대구 달성군, 내년 노인 일자리 5533명 모집…244억원 투입 - 경북매일",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1mT3V0R3lCSlVhaGg4dFhMSG9jQTlXSzE1TjVYRzNxcWZ0YU9vTUVpSmV3aGxxSVRpSTJmUUpLMzJTSDAwU1BQcWdQaGEySGNLb1VVdTU2dXpndw?oc=5",
+      "pubDate": "2026-12-02T06:36:00.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
+    },
+    {
+      "title": "안성시, ‘2027년 노인일자리·사회활동 지원사업’ 참여자 3550명 모집 - NSP통신",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5vTUd6Y2RiWFNqMjdYUkxCbzUwVEd2TDQyU2lIb3lxVEtpdlAwZFNTdzBsS25LU2E2WVQ4V2pCR1c1dGc2eF9iNGp3czFTYVpTemQxb1ZtdmVfX0NydHd5Mg?oc=5",
+      "pubDate": "2026-12-02T06:12:57.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
+    },
+    {
+      "title": "\"상권 분석해줘\"…소상공인 AI, 지원사업에 평균매출액·점포수까지 '뚝딱' - 뉴스1",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBVV2wwWno1d2kzNkJDTF92bHVyYTloSFc5ZnI0YUNsazNvV3dWdGpRUDJkZU9RMkd6SWtNWUl6d0UzS2pBbnV2MDNVYnF3Y2piWEN3T196TzVoaHlr?oc=5",
+      "pubDate": "2026-12-02T06:04:10.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
+    },
+    {
+      "title": "달성군, ‘2027년 노인일자리’ 5533명 모집…14일까지 - 이투데이",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBDaC1yQ2U4QWVHTHp6NUI4bTQxQVN2bXlKZHFaM28wdzhyX1Q0NGt2U2RqcVJKN1JSVTY4U1Y4MzdzT25zRHM5QmF1cFJJenlzaVVFeQ?oc=5",
+      "pubDate": "2026-12-02T06:02:00.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
+    },
+    {
+      "title": "대구 달성군, 2027년 노인일자리 참여자 5533명 모집…244억 원 투입 - 코리아이글뉴스",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5yYU9peWI4VmFsVXVFOWw2UnpjaGlwdzFFSzRKOEJOSEZaUGI2azVMUHBzQXg5MHRsNzlFeE02MFpldkxkUE50MUtFZWhtbEFJcG1vdFVXVXpWVHFvSjM1VGpDYldFVjE3RzBtV0RaX2RuNEU?oc=5",
+      "pubDate": "2026-12-02T05:56:47.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
+    },
+    {
+      "title": "용산구, 내년 노인 일자리 참여자 16일까지 모집 - 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1WOWROOUk1OEwxWlRrN0lKUklId1VpUEpiVHpSRVV3TzlyREFvc1pHVFRxdWg5R2Y4Sk9HR1lRQVJ4X1NsUVBid1Z6OGJsalRSR1FjVFMxZGYtcknSAWBBVV95cUxQSm9Rd3RMQjcwZlhzb1Vkbl9aVENIWV8tWnoyVTQxZy1fVXduanlmbHNFbXN0dFZiMkozYndLMmFNb1JPaUg3dkVLdFFtNzA5bHB5bEJfYWxPMmxfVXZBRTg?oc=5",
+      "pubDate": "2026-12-02T05:55:09.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
+    },
+    {
+      "title": "안성시, 2027년 노인일자리 및 사회활동 지원사업 참여자 3,550명 모집 - 웹이코노미",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1rQUttWEdmNUNMdEU0RWE1MzFvOWkxcEYzSFdTbGRNcGV0UmxFa0VCVDJzZEVMT05wX2I5QjY2a29VOTVXTVlGbGNzX1Y2dVE3SkxVTnJZM1RsY283SVB2eVpWSTFLcDY4V0lrZU5VamFjZw?oc=5",
+      "pubDate": "2026-12-02T05:38:45.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
+    },
+    {
+      "title": "[대구소식]달성군, 노인일자리 5533명 모집…244억 투입 등 - 뉴시스",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4tVDlGNmpXYWhZWlBnZ3RxcmhyYUdieHNRaF9nZE1TUlplWDgwVEU0RGsyM2hzcktQeXJfNHpuYUxzZ1RXa21rUm9sbXZUQmNiLWI1eVlnUWJZSDhENWNictIBeEFVX3lxTE53N29MM1djeWQ3b09RVU1PRnpsRUwySF9ESktJbDY1dE93ekM4SmxsZ2E1bWpnbHJiNWN3Rnk4UVpqbUhEYWpSMEpXWkxKRzFiMXZUX0xtQ2p1MURfRzBabUJxR0JTQmE4bThtTjlacHduSjZFRy1HdA?oc=5",
+      "pubDate": "2026-12-02T05:34:42.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
+    },
+    {
+      "title": "제조기업 AI 전환 지원…충북TP, 스마트공장 참여기업 모집 - 에너지신문",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBWT3ppUmU4RWVia3JETWRlemtrSlc3RUtPLVEzaTRZRTVNSDNReFkxT2JDNFJjeV9mUFRLajQwd3d1R0VzdU5kT1RqbUg1RlRkNHl2d3ozOV9nQzVXWm53VnF2VE8xWjdjZXBYVXZSX1pNZw?oc=5",
+      "pubDate": "2026-12-02T05:30:52.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
+    },
+    {
+      "title": "동해시, 내년 노인일자리 참여자 5671명 모집…보수 인상·신규 참여 기회 확대 - 신아일보",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1jZUhKdDczVFlIQm5iQ0FUdmdpcTRuUXJnUFpReVRxWGk1ZHA3Q0JpOGFZUV9nVkRmMVBISWRYRWJLMDBwdXIyenF6alllbDRpN3pVZFBJbGdWTmxlSHRpd2RqX1J6Q2pGUHRETlVwbmg?oc=5",
+      "pubDate": "2026-12-02T05:13:50.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
+    },
+    {
+      "title": "충북TP, 내년 스마트공장 구축 지원기업 모집…자율형공장 최대 6억원 지원 - 전자신문",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5PbXhhcjVPTldwcjRkcE5hWTJCOFVEc3phTGdKVjlsSDhGcHRPSDhiT2FmNkhCY2RKU3BYdHJCNnRVR1ZFRnduU2JVbVJCQQ?oc=5",
+      "pubDate": "2026-12-02T05:11:35.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
+    },
+    {
+      "title": "용산구, 2027년 노인일자리 참여자 2306명 모집…125억 원 투입 - 뉴스21 통신",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9GM2lPdTdkY1FiMXFIVFY5NlVnZ2FrS2JHdzdXeDNXb19Xano2VW5STjU2VDZHcGh4NzNfZ1oyNE9zNFFENElaSnN3UmEtaXI5Z1ZBelZ3?oc=5",
+      "pubDate": "2026-12-02T04:55:25.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
+    },
+    {
+      "title": "서귀포시, 2027년 노인일자리 및 사회활동 지원사업 참여자 모집 - DWBNEWS",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5pZGZpd1BRSF9pN0JpRXZZRHBLTTE2dmF1T1NQOHc1R2tKVkZNUjl6N0EtT3pMeERTc3NLZTNEejJtZkxkd3dVYS02R3JEVmNJM3JuLVhlbnFXUlpZMjY3dHlnS0VMaUVu?oc=5",
+      "pubDate": "2026-12-02T04:20:45.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
+    },
+    {
+      "title": "가평군, 2027년 노인일자리 참여자 940명 모집 - 국제뉴스",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9CbDZheEVFWDRSdmFaUnpUTE5reFNsVWlvdHh0aHlwMGphN09DdXdCTmprWWt2MnZyWUEwTUR5YzZVaVNvSkZxR3ZHcENRVjJLYk8tRUJPcVVMMWFNUXJzRXNMcU13U3NIVjl0Sjhn?oc=5",
+      "pubDate": "2026-12-02T04:18:08.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
+    },
+    {
+      "title": "안성시, 연말 민생 지원 확대…안성사랑카드 혜택 높이고 노인일자리 3550명 모집 - 비욘드포스트",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8zTFRFbjU3eFBkYUgtMmpVMGI1U1lLLVRpOHpOU2R5dVU2SXJYd2dlUHRFVFcyVkJWS1p6S1ZIQS11aVl3TWdLZFpMV29JX1lleUhmMlNTbmc0QXBoTDNEWDNBLXBsZGFPTzdkaDFJMTlsemxJcTJvQnNUY0E?oc=5",
+      "pubDate": "2026-12-02T04:11:49.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
+    },
+    {
+      "title": "안성시, ‘2027년 노인일자리 및 사회활동 지원사업’ 참여자 3550명 모집 - CNB뉴스",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE44VkxXMjV6WElqVTZLbXZsSjNTZkU0eHdIaFEzTU0zRVduRmtNN0FQcDdXUW54SUl4OEhrZnZocHhYamN4UmlqNHBaNG1CZFF1N3M1VVBtV0ZiQW5IUkJvR3NCMFRhX3dHS0RR?oc=5",
+      "pubDate": "2026-12-02T04:06:35.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
+    },
+    {
+      "title": "안성시, `2027년 노인일자리 및 사회활동 지원사업` 참여자 3,550명 모집 - 경기평화신문",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9GWE9OSk84azZOeE16ajlPX0Y2RHYtdTlhR2dFTUdfME5UbFltc1JJSm52cS1VaFFWWFJsUmhOblFrbFd2Rnl3T0N3?oc=5",
+      "pubDate": "2026-12-02T03:53:00.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
+    },
+    {
+      "title": "대구 달성군, 내년 노인일자리 5533명 모집···244억원 투입 - 경북신문",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9VRmV5eUdERWU1RDYzQTFQcUJSa1lKbmxvQk1ES2V5MlU1T2RhRmRCWnBJamJRX3ZkNGUycG1ZT2FyRm8wT3hMNmZsbk1ybU9BMm55N2JRVU0?oc=5",
+      "pubDate": "2026-12-02T02:55:49.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
+    },
+    {
+      "title": "구로구, 2027년 노인일자리 사업 참여자 5,167명 모집 - 아시아뉴스통신",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5MMEdvWXZZRml6V05xYlVHcWIzSFpNMTAzNlpxWGx1NGVnd21GaUEtbVR0dHBoSk5rLWQtZDF4UUMwektjRENua2ZXM1ZuSFR0Q3RhbEJOWkxlek50eGIydnhxWDRCcEVXMEUtSS1UaWlQNmF6?oc=5",
+      "pubDate": "2026-12-02T02:49:53.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
+    },
+    {
+      "title": "안성시, ‘2027년 노인일자리 및 사회활동 지원사업’ 참여자 3,550명 모집 - 뉴스파이어",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9RNUxMSnd3a2M3YzlrcXN3LU91VnkwWXhDcW1NdWUxc2lxMlplZVA5MnZtWlNEYklscXRkZHNMSEJyakFKVzVYWjkzRENCc0JtSjZSaEg3VGxkQUd4STd0UkJBQ25ZWWl5cDZSZTZ0RQ?oc=5",
+      "pubDate": "2026-12-02T02:43:54.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
+    },
+    {
+      "title": "Are creator BFFs a boon for brands?",
+      "link": "https://www.tubefilter.com/2026/12/01/brand-creator-deals-currents-management-southern-mom-vault/",
+      "pubDate": "2026-12-02T02:40:59.000Z",
+      "source": "Tubefilter",
+      "category": "수익화/크리에이터 이코노미"
+    },
+    {
+      "title": "대구 달성군, 내년 노인 일자리 5천533명 모집…4일부터 신청 - 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBRYkltNnVvVk1kZWg0Vjc1UGw2Z2h0ODVnOUdrTHBHeFJFcE0wYUVlczZzV0NvU2h3b19qRzhScUVYbFpXSzdyejFFYlEzZGd6S0ZKZ3V5VUZlN3fSAWBBVV95cUxOM3d0R1FxVXN0Rkxkcm16N1FSNmRDTC1WZHRlTV9vd050V0tXa2EwTG95VHdQVGtaMTY5ZU5xTmlYT3l3NHcta2d5X3VBVTR4TlBZMERKX0JYZmwydG5KSFI?oc=5",
+      "pubDate": "2026-12-02T02:34:01.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
+    },
+    {
+      "title": "달성군, 2027년 노인 일자리 5,533명 모집…사업비 244억 원 투입 - 더피플매거진",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9xTWVXb1l3NmVncWxJWm1PZTd6bmRuclRySXBlWEJIYV9CU2JFT3pIWkpSeGZSX0hlWmNkNWowVUxnOXpVQjFsZEE4UTFJVEZPV0ZkaExyblV1OVg5M1B3QXg1R2x1a29IcXV0TUoxcDZGMExYb1JxUg?oc=5",
+      "pubDate": "2026-12-02T02:28:42.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
+    },
+    {
+      "title": "춘천시, 내년 노인일자리 참여자 8016명 모집…사업비 376억원 투입 - 일간투데이",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBfZUlTeVdxdm9Uc2VCZlJWUjlrOU9XMW5tZzRjckl3QXZZT3JzcWJxaWtmWWUzWkxRMjhRSkV0VFNLZ0E1cmxnUTZ0aWFxeU8xVEJqeE0tcXhzTW4zbGlPWTlURXJjM2dpUzVn?oc=5",
+      "pubDate": "2026-12-02T02:27:44.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
+    },
+    {
+      "title": "달성군, 2027년 노인 일자리 5,533명 모집…사업비 244억 원 투입 - BBS불교방송",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBlaVBaclQ4OU9VYXBINFBSTVd6U2NCUGExcUtXbXkxUWtRZ2l2WnY4ajhfelFQS3c1Z3NGaXhucXRXQ2tCcmI5QVZCdDk4VlM0OW9MNzl6NjNYZGdGamtJVXg1UkpzYzU2cjBz?oc=5",
+      "pubDate": "2026-12-02T02:12:05.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
+    },
+    {
+      "title": "한국연구재단, 연구지원 사업위촉직 최대 13명 모집 - 잡포스트",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBSQXdORXk2ZEJMbzljb3pyY2xCMjVZM3Q1UkdUN09yVnY4YlFuWFNxOXJSaTlHWnptTzM0VEVFc191R09fS1hKa2htcmdlSUd4a2o5dU5EZXVrVXJXTl9BXzZsaEdqU0V4MUNoV0hB0gFyQVVfeXFMT3NWcFdMUTd0UVNHZFNWdlNhQkwyRjlNaXppU0NQZDhJb19pdjlJbi1mQUtPSXdHZGRzakJPbXlDX0c2RVFDcDV5LVdIeGltMmtiY0dTUGxIYVlNYmdzbXRyUlJaRGRSMzdhTkxRVGtPNmxn?oc=5",
+      "pubDate": "2026-12-02T02:08:39.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
+    },
+    {
+      "title": "용산구, 2027년 노인 일자리 및 사회활동 지원사업 참여자 모집 - 웹이코노미",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1NMjNadlFfZU1WaXMwVG1semYxTW9ZVW5CUVNJZG5jWF95U2FmTFdYTkZxYThWS3c0Tk1yM09xRFJrSUFta3l2UXZSNTdGYkFiTlYxLUxidk1LX3V2a0NGVlZ0cFo3MTBKd0NxR2pTZU50QQ?oc=5",
+      "pubDate": "2026-12-02T02:04:56.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
+    },
+    {
+      "title": "인제군, 어르신의 활기찬 노후 지원...2027년 노인일자리 참여자 1,597명 모집 - 시사줌뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE91bXhYb2tkWW9CUm1xX1ZmV21Ld2c5SHJIRy1WYTVoT2FralRfT1cxNHd2SFI2aFNUbXRFOVB5YTV5cG1vSms0?oc=5",
+      "pubDate": "2026-12-02T01:33:00.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
+    },
+    {
+      "title": "충남대학교 거점국립대 패키지 지원사업 전담인력 채용 공고 - 서울Pn",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBrc3lPOUcwQ2V2R0MtTU5OLUhPSE1ETmU2Y01uSkZPRldjTmFIbFJYak1lRjQ1bDJqRXZDY3pkODhXTmpiQzJaaHdremxYVzhEMGhjTTRIQmswSlBKZGdGaFpn?oc=5",
+      "pubDate": "2026-12-02T01:08:56.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
+    },
+    {
+      "title": "'소상공인 AI 도우미' 서비스 개시…상권 정보·지원 사업 답변 척척 - 공무원뉴스",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1wRGF6Rk0wM05TbERsdm9GMlJsQXExdjVCSDVMUnhDeDRoQzV1YmZJTTA2cVh5Q0JBdy1nVTUxTTJydFh1TEgyY2V1czZsZ3MwZmlKbENTeF9ZbGJWLWl1MlI5aGQwUEF5cHl2YW9R?oc=5",
+      "pubDate": "2026-12-02T00:55:00.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
+    },
+    {
+      "title": "용산구, 2027년 노인 일자리 및 사회활동 지원사업 참여자 모집 - 문화일보",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9KRXcyd1NzQ0pIdVBjTThzc3gydVFYMGpMR2lTUjFIUmh1Q3NBbzV4SUUwWHZsd3kzWWJEWVRQLUVZMW1lU2tWeFk0YjFrUU41?oc=5",
+      "pubDate": "2026-12-02T00:44:50.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
+    },
+    {
+      "title": "정부지원사업, 공고 뜬 뒤 준비하면 이미 늦는 이유 [정종운의 중소기업 경영진단④] - 유스연합",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBQM3FPTFpKT1R4dXp3M0UyTGRjWHVhcjR1a19WUF9ZVldEZXJiTXBUR21xWERlem1zTjZ1dmNJR2hMbmtXUE03R3BDX2ZDRHZBeUZj?oc=5",
+      "pubDate": "2026-12-02T00:39:22.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
+    },
+    {
+      "title": "계룡시, 2027년 농촌 주거환경 개선 대상자 모집 - 농수축산신문",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1BWXZTX1l1eFpGRXdNamk3MHRnclZqNy11c1A5NHVGNml3blZLTzVTOVR2aDV4dnpkMWcyQ1o0Si12eTU5Yk9HWXc4QnBNN056cXkyOW10VC1tWGRwRURZXzU3ZEZXLTY0aUlvaA?oc=5",
+      "pubDate": "2026-12-02T00:35:50.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
+    },
+    {
+      "title": "인제군 내년 '노인일자리 지원사업' 참여자 모집 - CNB뉴스",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9rZ0pMZE1VbWlHQjJPNUdGTUFyWFgzZlR6M0pOeEkyV0U3cFI2cmZ3a0ZIVVM1bHVKMzd0clRJZ1I2SENaVkxvSHpKZmFTTUZNcGFBX3kzRkt5MHhmZnpDNTRMZ1ppTmQzVDNR?oc=5",
+      "pubDate": "2026-12-02T00:29:23.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
+    },
+    {
+      "title": "서울 용산구, 2027년 노인 일자리 참여자 2,306명 모집 - 데일리메이커",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1TQzB6alZMRmV4SmcyOVZranRvZFZfOURoWVoyNFY0cldvZ0h0YTNWUzQ5dU9nLUQ2WUh1WGdJM1l3bEg3YXdGT1Y3dkhGRGtuaTc2bXVLbDFGNnEtMG1hRHRBRTBJdw?oc=5",
+      "pubDate": "2026-12-02T00:19:00.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
+    },
+    {
+      "title": "A new holiday campaign argues that even coal is a good gift on Patreon",
+      "link": "https://www.tubefilter.com/2026/12/01/patreon-holiday-campaign-gifting/",
+      "pubDate": "2026-12-02T00:11:03.000Z",
+      "source": "Tubefilter",
+      "category": "수익화/크리에이터 이코노미"
+    },
+    {
+      "title": "소상공인 지원사업도 AI가 찾아준다…정부, ‘AI 도우미’ 시범 운영 - 강소기업뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1uZzdjZ1E2WENJRVk2T1A0bF9hWFdWWXBNTnBKaGFWX19xdEVBR2tfbXdVR1hiVGoyRUVzTHF2azJQMmo0TzZjSXVNZjV2WjJoZW00?oc=5",
+      "pubDate": "2026-12-02T00:07:31.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
+    },
+    {
+      "title": "용산구, 2027년 노인 일자리 및 사회활동 지원사업 참여자 모집 - 뉴스파이어",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE93aXA1Y2xtMU5yU3JHT3VNLVFPbkkzdl95bkdrSkdJUWU2Q3pNVC1rSkdhOXNpOURDb0tVNkh2azZjRVZiTDF4WC1wMHA5eFlUbXhNTEFIcWt2N281VlJpcUs0UU9obHJhREpCVjl6MA?oc=5",
+      "pubDate": "2026-12-02T00:04:11.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
+    },
+    {
+      "title": "가평군, 2027년 노인일자리 및 사회활동지원사업 참여자 940명 모집 - 매일일보",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9qZ3RRcjRFeEsxby1lQ1BLMTRodTNEWDRpaVcydHREekhkaF9CMWNlYUFDem5Bam1NZkVUei1DYlpXLTVPOHhySTF4QWJtYXNDWjF6bXF0QVdzMGxKRUlzMmtkQ1U?oc=5",
+      "pubDate": "2026-12-01T23:32:02.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
+    },
+    {
+      "title": "괴산군, 2027년 1단계 공공근로 30명·청년인턴 1명 모집…12월 접수 - 시사일보",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE80c1d0TmVNNzRDZGZQdk5Yb19xY2kyb2FRNXRKb2VFdHFTcWpKWUxmQzduVDM5WEN3MWh6cXFXTmpoV3pQQlFaZFZXR08?oc=5",
+      "pubDate": "2026-12-01T23:10:00.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
+    },
+    {
+      "title": "건강하고 활기찬 노후 광진구, ‘2027년 노인일자리’ 참여자 모집 - 성광일보",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9IMzAzZ21NYnA0dGZRYVN6dUlHNHBobTVSSmVPWmY5NE11V1RtZ2RzcEYyRkVVS0JkN2tyZzFua1QtU3NSWXhMNU9pNWlvS051TDdNWg?oc=5",
+      "pubDate": "2026-12-01T21:35:00.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
+    },
+    {
+      "title": "The Dallas Cowboys have named their first official content creator: Dude Perfect",
+      "link": "https://www.tubefilter.com/2026/12/01/the-dallas-cowboys-first-official-content-creator-dude-perfect/",
+      "pubDate": "2026-12-01T21:05:50.000Z",
+      "source": "Tubefilter",
+      "category": "수익화/크리에이터 이코노미"
+    },
+    {
+      "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+      "pubDate": "2026-12-01T21:00:00.000Z",
+      "source": "미 연준 보도자료",
+      "category": "경제"
+    },
+    {
+      "title": "서울 자치구 노인 일자리 ‘총력전’...광진구, 3409명 모집 - 헤럴드경제",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE04a29fOU1rWnBDSVhqUFNuMzdJUnU4Q1VZTk1aa3ZjV01RejZHa3o4dkpzdnNPVWlZWVNkSlhwMExOOU9OQ05hbUUtVTVnTHBPTVFCanZn?oc=5",
+      "pubDate": "2026-12-01T20:10:52.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
+    },
     {
       "title": "오픈AI, 기업가치 낮춰도 투자 유치 난항...앤트로픽 상장 여파",
       "link": "https://www.aitimes.com/news/articleView.html?idxno=218001",
@@ -94,11 +710,25 @@
       "category": "AI"
     },
     {
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "link": "https://openai.com/index/openai-aws-reinvent-2026",
+      "pubDate": "2026-12-01T16:30:00.000Z",
+      "source": "OpenAI",
+      "category": "AI"
+    },
+    {
       "title": "LG전자, 첫 이족보행 휴머노이드 로봇 완성...CES 2027서 공개",
       "link": "https://www.aitimes.com/news/articleView.html?idxno=217992",
       "pubDate": "2026-12-01T16:19:14.000Z",
       "source": "AI타임스",
       "category": "AI"
+    },
+    {
+      "title": "신안군, 2027년 노인 일자리 및 사회활동 지원사업 참여자모집 - 목포타임즈",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8zUERJR0lFOWxKWWprSzNWc0xsZlAtN09tZU1CX3JUeF8xdWVIZzNNQnhnc3JxRWl6RlgzQ2NNQmNYQm1xNlIwVTFXYlppSE9vaUhqeWstSUZwbDFlZHFaRWNUbUFPN04y?oc=5",
+      "pubDate": "2026-12-01T16:14:54.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
     },
     {
       "title": "영국 총리 \"AI 발전, 인간 통제 능력 앞지를 수도\"...국제 공동 대응 추진",
@@ -134,6 +764,13 @@
       "pubDate": "2026-12-01T14:00:58.000Z",
       "source": "AI타임스",
       "category": "AI"
+    },
+    {
+      "title": "YouTube Recap is back with a scratch-off quiz and a nostalgic “scrapbook”",
+      "link": "https://www.tubefilter.com/2026/12/01/youtube-annual-recap-2026/",
+      "pubDate": "2026-12-01T14:00:25.000Z",
+      "source": "Tubefilter",
+      "category": "수익화/크리에이터 이코노미"
     },
     {
       "title": "애플, 시리 AI 답변 강화 위해 주요 언론사와 콘텐츠 제휴",
@@ -204,6 +841,13 @@
       "pubDate": "2026-12-01T12:49:29.000Z",
       "source": "AI타임스",
       "category": "AI"
+    },
+    {
+      "title": "2027년 노인일자리 6,188명 모집… - 서귀포방송",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBKc3EwbXVnSHhzWjA0MnlSMWpxODU0OWJxb2dzRFE3MTVsTVFEbC1Dd1EzMHlQNUxMWVdlX08tT2JBdGhEOURDSFpmdmtIaGYxWDRTZkJfVXBLTHNEUDRPd3RIdEJsdms?oc=5",
+      "pubDate": "2026-12-01T12:33:38.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
     },
     {
       "title": "오픈AI, 내부 암호 해독 연구 중단 지시...미공개 모델 활용 제한",
@@ -339,6 +983,13 @@
       "category": "정부지원정책"
     },
     {
+      "title": "창업 7년 만에 매출 1천억, 법정행사로 처음 열린 벤처주간 개막식에서 조명된 기업들",
+      "link": "https://platum.kr/archives/299938?utm_source=rss&utm_medium=rss&utm_campaign=%25ec%25b0%25bd%25ec%2597%2585-7%25eb%2585%2584-%25eb%25a7%258c%25ec%2597%2590-%25eb%25a7%25a4%25ec%25b6%259c-1%25ec%25b2%259c%25ec%2596%25b5-%25eb%25b2%2595%25ec%25a0%2595%25ed%2596%2589%25ec%2582%25ac%25eb%25a1%259c-%25ec%25b2%2598%25ec%259d%258c-%25ec%2597%25b4%25eb%25a6%25b0-%25eb%25b2%25a4%25ec%25b2%2598%25ec%25a3%25bc",
+      "pubDate": "2026-12-01T08:48:04.000Z",
+      "source": "플래텀",
+      "category": "창업"
+    },
+    {
       "title": "2개월 넘게 합의점 못 찾은 사회적대화... 대통령·장관도 의견 제각각",
       "link": "https://www.mk.co.kr/news/economy/12223095",
       "pubDate": "2026-12-01T08:46:04.000Z",
@@ -416,6 +1067,13 @@
       "category": "경제"
     },
     {
+      "title": "SBA, 지원사업에 맞는 기업 AI가 추천…신청 이력 없는 서울 기업도 대상 - 동아비즈니스리뷰",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9jMFpYY2RzNEIxOF9sWHZlWmE5bjlOU0pDY0NIMXZqUTRTanNkUnVGUFYyRUNQRFRSaHBkLThWeWxQcWxjUDVZU3dEaER6ZEIwY3V0TXpqakNDOFR6eFE?oc=5",
+      "pubDate": "2026-12-01T08:24:13.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
+    },
+    {
       "title": "꽉 막힌 터널 같은 ‘저성장기’ … 기업은 어디에서 돌파구를 찾아야 할까[A&M의 기업 살리는 경영]",
       "link": "https://www.mk.co.kr/news/economy/12223021",
       "pubDate": "2026-12-01T08:24:10.000Z",
@@ -479,6 +1137,13 @@
       "category": "정부지원정책"
     },
     {
+      "title": "속초시 내년도 노인 일자리 지원사업 확대… 11일까지 참여자 모집 - 강원도민일보",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9OeFBhUzBJdjBUZ2Y5ZXVvVldhREN1VVM4TWFJR1UyZWxBUTQzaERqeS1WeE92Rlh5S2tOZEZRSUpMeUpqTGlMaHJfRGptSEFidWxnZS0zOE5BTlAxV0g3UnhBVS1fNDdw?oc=5",
+      "pubDate": "2026-12-01T08:05:38.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
+    },
+    {
       "title": "한화생명, 고객·설계사 등 288명 개인정보 유출…“홈페이지 외부공격 받아”",
       "link": "https://www.mk.co.kr/news/economy/12222952",
       "pubDate": "2026-12-01T08:04:22.000Z",
@@ -526,6 +1191,13 @@
       "pubDate": "2026-12-01T07:54:10.000Z",
       "source": "Google 뉴스: 지원사업 공고/모집",
       "category": "정부지원정책"
+    },
+    {
+      "title": "노타, SBVA·SK네트웍스 등서 334억 원 투자 유치… 상장 후 초기 투자자 재투자",
+      "link": "https://platum.kr/archives/299932?utm_source=rss&utm_medium=rss&utm_campaign=%25eb%2585%25b8%25ed%2583%2580-sbva%25c2%25b7sk%25eb%2584%25a4%25ed%258a%25b8%25ec%259b%258d%25ec%258a%25a4-%25eb%2593%25b1%25ec%2584%259c-334%25ec%2596%25b5-%25ec%259b%2590-%25ed%2588%25ac%25ec%259e%2590-%25ec%259c%25a0%25ec%25b9%2598-%25ec%2583%2581%25ec%259e%25a5-%25ed%259b%2584-%25ec%25b4%2588",
+      "pubDate": "2026-12-01T07:47:42.000Z",
+      "source": "플래텀",
+      "category": "창업"
     },
     {
       "title": "남양주시, 2027년 노인일자리 사업 본격 추진···참여자 5,600명 모집 - 경인매일",
@@ -603,6 +1275,13 @@
       "pubDate": "2026-12-01T07:00:00.000Z",
       "source": "AI타임스",
       "category": "AI"
+    },
+    {
+      "title": "크래프톤, AI 데이터센터 자회사 세운다… AI 인프라에 5,270억 원 투자",
+      "link": "https://platum.kr/archives/299929?utm_source=rss&utm_medium=rss&utm_campaign=%25ed%2581%25ac%25eb%259e%2598%25ed%2594%2584%25ed%2586%25a4-ai-%25eb%258d%25b0%25ec%259d%25b4%25ed%2584%25b0%25ec%2584%25bc%25ed%2584%25b0-%25ec%259e%2590%25ed%259a%258c%25ec%2582%25ac-%25ec%2584%25b8%25ec%259a%25b4%25eb%258b%25a4-ai-%25ec%259d%25b8%25ed%2594%2584%25eb%259d%25bc%25ec%2597%2590-5270",
+      "pubDate": "2026-12-01T06:59:43.000Z",
+      "source": "플래텀",
+      "category": "창업"
     },
     {
       "title": "[남양주 소식] '2027 노인일자리·사회활동 지원사업' 참여자 모집 등 - 프레시안",
@@ -738,6 +1417,13 @@
       "category": "정부지원정책"
     },
     {
+      "title": "“AX 잘한 벤처가 자금 때문에 쓰러지지 않게”, 정책자금 심사에 ‘AX 혁신지수’ 반영 제안",
+      "link": "https://platum.kr/archives/299925?utm_source=rss&utm_medium=rss&utm_campaign=ax-%25ec%259e%2598%25ed%2595%259c-%25eb%25b2%25a4%25ec%25b2%2598%25ea%25b0%2580-%25ec%259e%2590%25ea%25b8%2588-%25eb%2595%258c%25eb%25ac%25b8%25ec%2597%2590-%25ec%2593%25b0%25eb%259f%25ac%25ec%25a7%2580%25ec%25a7%2580-%25ec%2595%258a%25ea%25b2%258c-%25ec%25a0%2595%25ec%25b1%2585%25ec%259e%2590",
+      "pubDate": "2026-12-01T05:29:32.000Z",
+      "source": "플래텀",
+      "category": "창업"
+    },
+    {
       "title": "앤트로픽, 양자내성암호 관련 연구 발표 준비…AI 암호 해독설 주목",
       "link": "https://www.aitimes.com/news/articleView.html?idxno=217957",
       "pubDate": "2026-12-01T05:26:16.000Z",
@@ -752,11 +1438,32 @@
       "category": "정부지원정책"
     },
     {
+      "title": "대학 한 곳에 연 64억 원, 지역 창업 거점 ‘창업중심대학’ 6곳 새로 뽑는다",
+      "link": "https://platum.kr/archives/299919?utm_source=rss&utm_medium=rss&utm_campaign=%25eb%258c%2580%25ed%2595%2599-%25ed%2595%259c-%25ea%25b3%25b3%25ec%2597%2590-%25ec%2597%25b0-64%25ec%2596%25b5-%25ec%259b%2590-%25ec%25a7%2580%25ec%2597%25ad-%25ec%25b0%25bd%25ec%2597%2585-%25ea%25b1%25b0%25ec%25a0%2590-%25ec%25b0%25bd%25ec%2597%2585%25ec%25a4%2591%25ec%258b%25ac%25eb%258c%2580%25ed%2595%2599-6",
+      "pubDate": "2026-12-01T05:22:00.000Z",
+      "source": "플래텀",
+      "category": "창업"
+    },
+    {
+      "title": "AI도 놓치는 100만 분의 1 확률 버그, 수학 증명으로 찾는다… AWS ‘프로젝트 C2’ 공개",
+      "link": "https://platum.kr/archives/299916?utm_source=rss&utm_medium=rss&utm_campaign=ai%25eb%258f%2584-%25eb%2586%2593%25ec%25b9%2598%25eb%258a%2594-100%25eb%25a7%258c-%25eb%25b6%2584%25ec%259d%2598-1-%25ed%2599%2595%25eb%25a5%25a0-%25eb%25b2%2584%25ea%25b7%25b8-%25ec%2588%2598%25ed%2595%2599-%25ec%25a6%259d%25eb%25aa%2585%25ec%259c%25bc%25eb%25a1%259c-%25ec%25b0%25be%25eb%258a%2594%25eb%258b%25a4",
+      "pubDate": "2026-12-01T05:18:01.000Z",
+      "source": "플래텀",
+      "category": "창업"
+    },
+    {
       "title": "서귀포시, 내년도 노인일자리 사업 참여자 모집 - 연합뉴스",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5TOEhJRG9KVGZ1U1BRV2FoVWtDdlZpd3FvMnllVzZobUx5V3JyMkxoczE4Q1ktdXFTc0EzdDZqU3VHSnV5YkYtMXNmMkpiRmNTUGRJakttVkVJY2vSAWBBVV95cUxOYXJLMV95aW5Cb3JGRHBYU2JKSGlWSzc1eHJQZ29iOVlPSnVRSXE3SUZSam1CMElnNHVnNG9QcHlmX09aSk5zV3U1TVNzbElmek9zLUlBRDZmY1lURDNzODk?oc=5",
       "pubDate": "2026-12-01T05:17:22.000Z",
       "source": "Google 뉴스: 지원사업 공고/모집",
       "category": "정부지원정책"
+    },
+    {
+      "title": "앤트로픽, 차세대 AI 모델 학습 내년으로 연기…아모데이 “안전 기준, 법으로 의무화해야”",
+      "link": "https://platum.kr/archives/299913?utm_source=rss&utm_medium=rss&utm_campaign=%25ec%2595%25a4%25ed%258a%25b8%25eb%25a1%259c%25ed%2594%25bd-%25ec%25b0%25a8%25ec%2584%25b8%25eb%258c%2580-ai-%25eb%25aa%25a8%25eb%258d%25b8-%25ed%2595%2599%25ec%258a%25b5-%25eb%2582%25b4%25eb%2585%2584%25ec%259c%25bc%25eb%25a1%259c-%25ec%2597%25b0%25ea%25b8%25b0%25ec%2595%2584%25eb%25aa%25a8%25eb%258d%25b0",
+      "pubDate": "2026-12-01T05:11:38.000Z",
+      "source": "플래텀",
+      "category": "창업"
     },
     {
       "title": "서귀포시, '2027 노인일자리 및 사회활동 지원사업' 참여자 모집 - 보도자료 | 기사 - 더팩트",
@@ -824,6 +1531,13 @@
     {
       "title": "[순창소식]노인일자리사업 참여자 3424명 모집 등 - 뉴시스",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBCbTNmckhNTjd6RFZCdHN6eEY2UWZwOGlmMTd4N0NiWWJxT1loYlVmSGVrOG1WQk9nNzJpbG9QUDRveXJuUHBLNW52bkhNVGJrcDR5d0FYcUQwbU9sU3ZYWGZpWE1teUU1V09icnVmT1VfTVFSYnVsVdIBeEFVX3lxTFBCbTNmckhNTjd6RFZCdHN6eEY2UWZwOGlmMTd4N0NiWWJxT1loYlVmSGVrOG1WQk9nNzJpbG9QUDRveXJuUHBLNW52bkhNVGJrcDR5d0FYcUQwbU9sU3ZYWGZpWE1teUU1V09icnVmT1VfTVFSYnVsVQ?oc=5",
+      "pubDate": "2026-12-01T04:35:18.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
+    },
+    {
+      "title": "[순창소식]노인일자리사업 참여자 3424명 모집 등 - 뉴시스",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1UdjQ3aHZvMG51eldpMGp6enFadS1BbGtQbjJZOHROXzlNSllTTllFS0xvbUJPYnFjamdOVkhnUXp0SEJQT0Y1Tmt4bi0ycExtOUc2VzVVMENKM2VWWHV5VNIBeEFVX3lxTFBCbTNmckhNTjd6RFZCdHN6eEY2UWZwOGlmMTd4N0NiWWJxT1loYlVmSGVrOG1WQk9nNzJpbG9QUDRveXJuUHBLNW52bkhNVGJrcDR5d0FYcUQwbU9sU3ZYWGZpWE1teUU1V09icnVmT1VfTVFSYnVsVQ?oc=5",
       "pubDate": "2026-12-01T04:35:18.000Z",
       "source": "Google 뉴스: 지원사업 공고/모집",
       "category": "정부지원정책"
@@ -941,6 +1655,13 @@
       "category": "수익화/크리에이터 이코노미"
     },
     {
+      "title": "문서 읽기 AI 다국어 벤치마크 종합 1위, 사이오닉에이아이 ‘Wasabi-30B’",
+      "link": "https://platum.kr/archives/299910?utm_source=rss&utm_medium=rss&utm_campaign=%25eb%25ac%25b8%25ec%2584%259c-%25ec%259d%25bd%25ea%25b8%25b0-ai-%25eb%258b%25a4%25ea%25b5%25ad%25ec%2596%25b4-%25eb%25b2%25a4%25ec%25b9%2598%25eb%25a7%2588%25ed%2581%25ac-%25ec%25a2%2585%25ed%2595%25a9-1%25ec%259c%2584-%25ec%2582%25ac%25ec%259d%25b4%25ec%2598%25a4%25eb%258b%2589%25ec%2597%2590%25ec%259d%25b4%25ec%2595%2584",
+      "pubDate": "2026-12-01T02:51:01.000Z",
+      "source": "플래텀",
+      "category": "창업"
+    },
+    {
       "title": "서울경제진흥원(SBA), 보유 데이터와 AI로 지원사업에 맞는 서울기업 찾는다 - 시사타임즈",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUlRVWnpSOUtWRDhDa1VDajBBRTQtWHV0TTlibmdobDZyTjRlTzdzQVRCcTlPM3psX05uNU9ZeDRFcDh5OXRJaEpjOGlCcWVJSmpXSTJZOVZMNHNKcDB3REg2NUxhSWx6OUQ0aTJlOGx6M0Z2OU1wb2tQcXRBcEZWVjR3?oc=5",
       "pubDate": "2026-12-01T02:44:23.000Z",
@@ -953,6 +1674,20 @@
       "pubDate": "2026-12-01T02:39:44.000Z",
       "source": "Google 뉴스: 지원사업 공고/모집",
       "category": "정부지원정책"
+    },
+    {
+      "title": "맡기는 쪽은 ‘협의’, 받는 쪽은 가격표… 창작 외주 구인·구직 글 1,308건 들여다보니",
+      "link": "https://platum.kr/archives/299904?utm_source=rss&utm_medium=rss&utm_campaign=%25eb%25a7%25a1%25ea%25b8%25b0%25eb%258a%2594-%25ec%25aa%25bd%25ec%259d%2580-%25ed%2598%2591%25ec%259d%2598-%25eb%25b0%259b%25eb%258a%2594-%25ec%25aa%25bd%25ec%259d%2580-%25ea%25b0%2580%25ea%25b2%25a9%25ed%2591%259c-%25ec%25b0%25bd%25ec%259e%2591-%25ec%2599%25b8%25ec%25a3%25bc-%25ea%25b5%25ac",
+      "pubDate": "2026-12-01T02:36:49.000Z",
+      "source": "플래텀",
+      "category": "창업"
+    },
+    {
+      "title": "한경협 “디지털자산기본법 거래소 지분 20% 제한, 재산권·경영권 제약 소지”",
+      "link": "https://platum.kr/archives/299901?utm_source=rss&utm_medium=rss&utm_campaign=%25ed%2595%259c%25ea%25b2%25bd%25ed%2598%2591-%25eb%2594%2594%25ec%25a7%2580%25ed%2584%25b8%25ec%259e%2590%25ec%2582%25b0%25ea%25b8%25b0%25eb%25b3%25b8%25eb%25b2%2595-%25ea%25b1%25b0%25eb%259e%2598%25ec%2586%258c-%25ec%25a7%2580%25eb%25b6%2584-20-%25ec%25a0%259c%25ed%2595%259c-%25ec%259e%25ac%25ec%2582%25b0%25ea%25b6%258c",
+      "pubDate": "2026-12-01T02:27:56.000Z",
+      "source": "플래텀",
+      "category": "창업"
     },
     {
       "title": "부산중기청, 스마트공장 구축지원사업 참여기업 모집 - LG헬로비전",
@@ -969,9 +1704,23 @@
       "category": "정부지원정책"
     },
     {
+      "title": "병원마다 다른 전자의무기록, 코드 없이 연결… 피플앤드테크놀러지 ‘스마트브릿지’ 출시",
+      "link": "https://platum.kr/archives/299898?utm_source=rss&utm_medium=rss&utm_campaign=%25eb%25b3%2591%25ec%259b%2590%25eb%25a7%2588%25eb%258b%25a4-%25eb%258b%25a4%25eb%25a5%25b8-%25ec%25a0%2584%25ec%259e%2590%25ec%259d%2598%25eb%25ac%25b4%25ea%25b8%25b0%25eb%25a1%259d-%25ec%25bd%2594%25eb%2593%259c-%25ec%2597%2586%25ec%259d%25b4-%25ec%2597%25b0%25ea%25b2%25b0-%25ed%2594%25bc%25ed%2594%258c",
+      "pubDate": "2026-12-01T02:26:00.000Z",
+      "source": "플래텀",
+      "category": "창업"
+    },
+    {
       "title": "경기도장애인복지종합지원센터 ‘2027년 경기도 직접 장애인일자리사업’ 참여자 모집 - 경인뷰",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVFNVNXIzUEhIbVhCVlZJa01jT09USlJkOXdLM3h6dGl6d3QzN2c1X1pGQUJsMXBsMmJtQUhyMGJoaEt0YW5MOU1ndUFjdmJseTJwRnZIS0t2U2tqWGJ6cFBuMThIWm03c1BySUs1cG5aRXk5ckh1MDctQXI5N0ZPODhGZDA?oc=5",
       "pubDate": "2026-12-01T02:25:02.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
+    },
+    {
+      "title": "부산중기청, 스마트공장 구축지원사업 참여기업 모집 - LG헬로비전",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1RS2p2Z0ViVWp5VmNBNGtnUS14WkQtY09IaV8tMXh0Rlg0bVJ6RlFWbzhpTm9jejJPcTlUQk91S01pc0szaWZMZkpPc0ZfV1JJaGx6SHRZSXNVWmZSbnQxeS1vVk1xaXJYMVU2eXpjYUFTQdIBdkFVX3lxTE1zNG84U1F4U2NpVC13cUhRX3NvTGZaUjZoazBwZjNlS0hhTE91dUpuTi1zNmZUTTgxYmpRSEZHMXMtSHZhYkpHQ3dRUVpmcUJHTXp6X3dBVl9BOW1TRGU2Tmt6RVo2ZE9hZlNzbFJCVUZ0MDNHQWc?oc=5",
+      "pubDate": "2026-12-01T02:23:21.000Z",
       "source": "Google 뉴스: 지원사업 공고/모집",
       "category": "정부지원정책"
     },
@@ -981,6 +1730,27 @@
       "pubDate": "2026-12-01T02:21:22.000Z",
       "source": "Google 뉴스: 지원사업 공고/모집",
       "category": "정부지원정책"
+    },
+    {
+      "title": "미국 법인보다 먼저 정할 것, 투자 받을 주체와 IP 귀속",
+      "link": "https://platum.kr/archives/299894?utm_source=rss&utm_medium=rss&utm_campaign=%25eb%25af%25b8%25ea%25b5%25ad-%25eb%25b2%2595%25ec%259d%25b8%25eb%25b3%25b4%25eb%258b%25a4-%25eb%25a8%25bc%25ec%25a0%2580-%25ec%25a0%2595%25ed%2595%25a0-%25ea%25b2%2583-%25ed%2588%25ac%25ec%259e%2590-%25eb%25b0%259b%25ec%259d%2584-%25ec%25a3%25bc%25ec%25b2%25b4%25ec%2599%2580-ip-%25ea%25b7%2580%25ec%2586%258d",
+      "pubDate": "2026-12-01T02:20:47.000Z",
+      "source": "플래텀",
+      "category": "창업"
+    },
+    {
+      "title": "화순군, 2027년 노인일자리 26개 사업 4,385명 모집 - 뉴스깜",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5EQUxSWXFQdFBvWEZfdTZWQmFaNEtxSWJqMDd2X19tcXRVRUszZWtHZW1JZ042UEM4clBYNkZscHNoUWNSTmx0emJvOHZSUUNjSENSb1VXdTdxaWREZFlOZ1FIOVY1ekdieVE?oc=5",
+      "pubDate": "2026-12-01T02:18:52.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
+    },
+    {
+      "title": "몇 주 걸리던 재고 원인 분석을 하루로, 인핸스 온톨로지 AI가 MS 글로벌 고객사례에",
+      "link": "https://platum.kr/archives/299889?utm_source=rss&utm_medium=rss&utm_campaign=%25eb%25aa%2587-%25ec%25a3%25bc-%25ea%25b1%25b8%25eb%25a6%25ac%25eb%258d%2598-%25ec%259e%25ac%25ea%25b3%25a0-%25ec%259b%2590%25ec%259d%25b8-%25eb%25b6%2584%25ec%2584%259d%25ec%259d%2584-%25ed%2595%2598%25eb%25a3%25a8%25eb%25a1%259c-%25ec%259d%25b8%25ed%2595%25b8%25ec%258a%25a4-%25ec%2598%25a8%25ed%2586%25a8%25eb%25a1%259c",
+      "pubDate": "2026-12-01T02:17:56.000Z",
+      "source": "플래텀",
+      "category": "창업"
     },
     {
       "title": "서기원 국민은행장 내정자 “AI 시대에도 선택받는 KB 만들것”",
@@ -999,6 +1769,13 @@
     {
       "title": "구로구, 내년 노인일자리 사업 참여자 5천167명 모집 - 연합뉴스",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9MblFtYzN3M21nLUtmX0gxODdqWFJHT0tHOEFjRmV6eFRBYVZtVkhCTXYtT1RSaE13UjRiY2dOQUpRMDZLQldTbGtCOHczNlVzZXAxa0tVSUJBeGZ3NU9WZtIBYEFVX3lxTE9MblFtYzN3M21nLUtmX0gxODdqWFJHT0tHOEFjRmV6eFRBYVZtVkhCTXYtT1RSaE13UjRiY2dOQUpRMDZLQldTbGtCOHczNlVzZXAxa0tVSUJBeGZ3NU9WZg?oc=5",
+      "pubDate": "2026-12-01T02:09:23.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
+    },
+    {
+      "title": "구로구, 내년 노인일자리 사업 참여자 5천167명 모집 - 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51V1ptLUQyY2NPV2NERVdNSEFyQUVIVXQ5SGlndlYxdnpXT2k5dWVkcTBhQUtsdEF1MWhWSGEzUC1wUXN1M3pWbl8xRHlZOVhPaGxXZ3BwTld5b0U?oc=5",
       "pubDate": "2026-12-01T02:09:23.000Z",
       "source": "Google 뉴스: 지원사업 공고/모집",
       "category": "정부지원정책"
@@ -1023,6 +1800,20 @@
       "pubDate": "2026-12-01T02:02:59.000Z",
       "source": "Google 뉴스: 지원사업 공고/모집",
       "category": "정부지원정책"
+    },
+    {
+      "title": "더인벤션랩, 기술·라이프스타일 스타트업 6곳 선발해 투자",
+      "link": "https://platum.kr/archives/299886?utm_source=rss&utm_medium=rss&utm_campaign=%25eb%258d%2594%25ec%259d%25b8%25eb%25b2%25a4%25ec%2585%2598%25eb%259e%25a9-%25ea%25b8%25b0%25ec%2588%25a0%25c2%25b7%25eb%259d%25bc%25ec%259d%25b4%25ed%2594%2584%25ec%258a%25a4%25ed%2583%2580%25ec%259d%25bc-%25ec%258a%25a4%25ed%2583%2580%25ed%258a%25b8%25ec%2597%2585-6%25ea%25b3%25b3-%25ec%2584%25a0%25eb%25b0%259c",
+      "pubDate": "2026-12-01T02:01:09.000Z",
+      "source": "플래텀",
+      "category": "창업"
+    },
+    {
+      "title": "팁스 신규 선정 기업 열 곳 중 여섯 곳은 비수도권",
+      "link": "https://platum.kr/archives/299883?utm_source=rss&utm_medium=rss&utm_campaign=%25ed%258c%2581%25ec%258a%25a4-%25ec%258b%25a0%25ea%25b7%259c-%25ec%2584%25a0%25ec%25a0%2595-%25ea%25b8%25b0%25ec%2597%2585-%25ec%2597%25b4-%25ea%25b3%25b3-%25ec%25a4%2591-%25ec%2597%25ac%25ec%2584%25af-%25ea%25b3%25b3%25ec%259d%2580-%25eb%25b9%2584%25ec%2588%2598%25eb%258f%2584%25ea%25b6%258c",
+      "pubDate": "2026-12-01T01:57:20.000Z",
+      "source": "플래텀",
+      "category": "창업"
     },
     {
       "title": "가평군, 내년 '노인일자리사업' 참여자 모집…\"총 940명\" - 뉴시스",
@@ -1053,11 +1844,25 @@
       "category": "정부지원정책"
     },
     {
+      "title": "11월 스타트업 투자, 대형 딜 없이 올해 월간 최저",
+      "link": "https://platum.kr/archives/299877?utm_source=rss&utm_medium=rss&utm_campaign=11%25ec%259b%2594-%25ec%258a%25a4%25ed%2583%2580%25ed%258a%25b8%25ec%2597%2585-%25ed%2588%25ac%25ec%259e%2590-%25eb%258c%2580%25ed%2598%2595-%25eb%2594%259c-%25ec%2597%2586%25ec%259d%25b4-%25ec%2598%25ac%25ed%2595%25b4-%25ec%259b%2594%25ea%25b0%2584-%25ec%25b5%259c%25ec%25a0%2580",
+      "pubDate": "2026-12-01T01:49:57.000Z",
+      "source": "플래텀",
+      "category": "창업"
+    },
+    {
       "title": "어르신 소득 보전과 사회참여 기회 확대… 가평군 노인일자리 940명 모집 - 팔당유역신문",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9YY1ZaZENYSEpLblk5SFJ6WmpxUWJveGtiOXNWVWwzSEZ3RGJnd0p3MnBRcUt3dWJRYm8tVVlNVFdnRzVLUjZhZU5rUlpfNUhMSE5SNDdhUVBtRjhoNmJ6b3BTLTBuTmt1Tksw?oc=5",
       "pubDate": "2026-12-01T01:49:33.000Z",
       "source": "Google 뉴스: 지원사업 공고/모집",
       "category": "정부지원정책"
+    },
+    {
+      "title": "턱관절장애 디지털치료기기 ‘클릭리스’, 병원 처방 시작",
+      "link": "https://platum.kr/archives/299874?utm_source=rss&utm_medium=rss&utm_campaign=%25ed%2584%25b1%25ea%25b4%2580%25ec%25a0%2588%25ec%259e%25a5%25ec%2595%25a0-%25eb%2594%2594%25ec%25a7%2580%25ed%2584%25b8%25ec%25b9%2598%25eb%25a3%258c%25ea%25b8%25b0%25ea%25b8%25b0-%25ed%2581%25b4%25eb%25a6%25ad%25eb%25a6%25ac%25ec%258a%25a4-%25eb%25b3%2591%25ec%259b%2590-%25ec%25b2%2598%25eb%25b0%25a9-%25ec%258b%259c",
+      "pubDate": "2026-12-01T01:44:11.000Z",
+      "source": "플래텀",
+      "category": "창업"
     },
     {
       "title": "“2018년으로 돌아간다면 집 사는 게 맞아?”…물가상승률 따져보니",
@@ -1074,6 +1879,20 @@
       "category": "정부지원정책"
     },
     {
+      "title": "[BLT칼럼] 디자인권은 흔한 모양까지 지키지 않는다",
+      "link": "https://platum.kr/archives/299870?utm_source=rss&utm_medium=rss&utm_campaign=blt%25ec%25b9%25bc%25eb%259f%25bc-%25eb%2594%2594%25ec%259e%2590%25ec%259d%25b8%25ea%25b6%258c%25ec%259d%2580-%25ed%259d%2594%25ed%2595%259c-%25eb%25aa%25a8%25ec%2596%2591%25ea%25b9%258c%25ec%25a7%2580-%25ec%25a7%2580%25ed%2582%25a4%25ec%25a7%2580-%25ec%2595%258a%25eb%258a%2594%25eb%258b%25a4",
+      "pubDate": "2026-12-01T01:31:57.000Z",
+      "source": "플래텀",
+      "category": "창업"
+    },
+    {
+      "title": "AI가 장바구니까지는 담는데, 국내 쇼핑몰 100곳 중 AI 주문 기능 연 곳은 5곳",
+      "link": "https://platum.kr/archives/299867?utm_source=rss&utm_medium=rss&utm_campaign=ai%25ea%25b0%2580-%25ec%259e%25a5%25eb%25b0%2594%25ea%25b5%25ac%25eb%258b%2588%25ea%25b9%258c%25ec%25a7%2580%25eb%258a%2594-%25eb%258b%25b4%25eb%258a%2594%25eb%258d%25b0-%25ea%25b5%25ad%25eb%2582%25b4-%25ec%2587%25bc%25ed%2595%2591%25eb%25aa%25b0-100%25ea%25b3%25b3-%25ec%25a4%2591-ai-%25ec%25a3%25bc%25eb%25ac%25b8",
+      "pubDate": "2026-12-01T01:28:33.000Z",
+      "source": "플래텀",
+      "category": "창업"
+    },
+    {
       "title": "중랑구, 2027년 어르신 일자리 지원사업 참여자 4312명 모집 - 문화일보",
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9zNHdvcVR2RXkwVy1OcnNCazQ4Vm1JcXNiMVE5Y29UTVNmNS00RHcyOWF1ZWpHUkYzeTZnelFfUnFoaF92MGYzZ09ZRWZJOEpr?oc=5",
       "pubDate": "2026-12-01T01:24:16.000Z",
@@ -1081,11 +1900,53 @@
       "category": "정부지원정책"
     },
     {
+      "title": "문서 읽기부터 심사·승인까지 블록처럼 잇는다, 한국딥러닝 AI 에이전트 플랫폼 ‘딥 허브’",
+      "link": "https://platum.kr/archives/299864?utm_source=rss&utm_medium=rss&utm_campaign=%25eb%25ac%25b8%25ec%2584%259c-%25ec%259d%25bd%25ea%25b8%25b0%25eb%25b6%2580%25ed%2584%25b0-%25ec%258b%25ac%25ec%2582%25ac%25c2%25b7%25ec%258a%25b9%25ec%259d%25b8%25ea%25b9%258c%25ec%25a7%2580-%25eb%25b8%2594%25eb%25a1%259d%25ec%25b2%2598%25eb%259f%25bc-%25ec%259e%2587%25eb%258a%2594%25eb%258b%25a4-%25ed%2595%259c",
+      "pubDate": "2026-12-01T01:22:51.000Z",
+      "source": "플래텀",
+      "category": "창업"
+    },
+    {
+      "title": "AI 마케팅 에이전트에 브랜드 기준을 먼저 가르친다, 플러스제로 ‘브랜드브레인’ 출시",
+      "link": "https://platum.kr/archives/299859?utm_source=rss&utm_medium=rss&utm_campaign=ai-%25eb%25a7%2588%25ec%25bc%2580%25ed%258c%2585-%25ec%2597%2590%25ec%259d%25b4%25ec%25a0%2584%25ed%258a%25b8%25ec%2597%2590-%25eb%25b8%258c%25eb%259e%259c%25eb%2593%259c-%25ea%25b8%25b0%25ec%25a4%2580%25ec%259d%2584-%25eb%25a8%25bc%25ec%25a0%2580-%25ea%25b0%2580%25eb%25a5%25b4%25ec%25b9%259c%25eb%258b%25a4-%25ed%2594%258c",
+      "pubDate": "2026-12-01T01:21:08.000Z",
+      "source": "플래텀",
+      "category": "창업"
+    },
+    {
       "title": "3개월만 맡겨도 연 3%대…은행권 단기 예금 유치전",
       "link": "https://www.mk.co.kr/news/economy/12222493",
       "pubDate": "2026-12-01T01:20:55.000Z",
       "source": "매일경제 경제",
       "category": "경제"
+    },
+    {
+      "title": "밖으로 못 가져가던 기업 재무데이터, 보안 공간에서 스타트업 AI 개발에 쓴다",
+      "link": "https://platum.kr/archives/299848?utm_source=rss&utm_medium=rss&utm_campaign=%25eb%25b0%2596%25ec%259c%25bc%25eb%25a1%259c-%25eb%25aa%25bb-%25ea%25b0%2580%25ec%25a0%25b8%25ea%25b0%2580%25eb%258d%2598-%25ea%25b8%25b0%25ec%2597%2585-%25ec%259e%25ac%25eb%25ac%25b4%25eb%258d%25b0%25ec%259d%25b4%25ed%2584%25b0-%25eb%25b3%25b4%25ec%2595%2588-%25ea%25b3%25b5%25ea%25b0%2584%25ec%2597%2590%25ec%2584%259c",
+      "pubDate": "2026-12-01T01:14:13.000Z",
+      "source": "플래텀",
+      "category": "창업"
+    },
+    {
+      "title": "병원 상담·예약 맡기는 AI 메디팔, 고객 병의원 1,000곳 넘고 3분기 연속 흑자",
+      "link": "https://platum.kr/archives/299851?utm_source=rss&utm_medium=rss&utm_campaign=%25eb%25b3%2591%25ec%259b%2590-%25ec%2583%2581%25eb%258b%25b4%25c2%25b7%25ec%2598%2588%25ec%2595%25bd-%25eb%25a7%25a1%25ea%25b8%25b0%25eb%258a%2594-ai-%25eb%25a9%2594%25eb%2594%2594%25ed%258c%2594-%25ea%25b3%25a0%25ea%25b0%259d-%25eb%25b3%2591%25ec%259d%2598%25ec%259b%2590-1000%25ea%25b3%25b3-%25eb%2584%2598",
+      "pubDate": "2026-12-01T01:06:39.000Z",
+      "source": "플래텀",
+      "category": "창업"
+    },
+    {
+      "title": "EU도 고치는 디지털 규제, 한국 AI 기본법 하위규범 설계에 던진 질문",
+      "link": "https://platum.kr/archives/299847?utm_source=rss&utm_medium=rss&utm_campaign=eu%25eb%258f%2584-%25ea%25b3%25a0%25ec%25b9%2598%25eb%258a%2594-%25eb%2594%2594%25ec%25a7%2580%25ed%2584%25b8-%25ea%25b7%259c%25ec%25a0%259c-%25ed%2595%259c%25ea%25b5%25ad-ai-%25ea%25b8%25b0%25eb%25b3%25b8%25eb%25b2%2595-%25ed%2595%2598%25ec%259c%2584%25ea%25b7%259c%25eb%25b2%2594-%25ec%2584%25a4%25ea%25b3%2584",
+      "pubDate": "2026-12-01T00:58:05.000Z",
+      "source": "플래텀",
+      "category": "창업"
+    },
+    {
+      "title": "미국서 입소문 탄 네이버 밴드, 해외 월간 이용자 1,000만 명 넘었다",
+      "link": "https://platum.kr/archives/299842?utm_source=rss&utm_medium=rss&utm_campaign=%25eb%25af%25b8%25ea%25b5%25ad%25ec%2584%259c-%25ec%259e%2585%25ec%2586%258c%25eb%25ac%25b8-%25ed%2583%2584-%25eb%2584%25a4%25ec%259d%25b4%25eb%25b2%2584-%25eb%25b0%25b4%25eb%2593%259c-%25ed%2595%25b4%25ec%2599%25b8-%25ec%259b%2594%25ea%25b0%2584-%25ec%259d%25b4%25ec%259a%25a9%25ec%259e%2590-1000%25eb%25a7%258c",
+      "pubDate": "2026-12-01T00:54:41.000Z",
+      "source": "플래텀",
+      "category": "창업"
     },
     {
       "title": "“해외 다녀오고 은행에서 3만원 받자” 은행권 연말 여행객 잡기 경쟁",
@@ -1100,6 +1961,13 @@
       "pubDate": "2026-12-01T00:45:43.000Z",
       "source": "매일경제 경제",
       "category": "경제"
+    },
+    {
+      "title": "매달 10만 명씩 느는 국내 링크드인, B2B 기업 해외 영업 창구로",
+      "link": "https://platum.kr/archives/299838?utm_source=rss&utm_medium=rss&utm_campaign=%25eb%25a7%25a4%25eb%258b%25ac-10%25eb%25a7%258c-%25eb%25aa%2585%25ec%2594%25a9-%25eb%258a%2590%25eb%258a%2594-%25ea%25b5%25ad%25eb%2582%25b4-%25eb%25a7%2581%25ed%2581%25ac%25eb%2593%259c%25ec%259d%25b8-b2b-%25ea%25b8%25b0%25ec%2597%2585-%25ed%2595%25b4%25ec%2599%25b8-%25ec%2598%2581%25ec%2597%2585-%25ec%25b0%25bd",
+      "pubDate": "2026-12-01T00:40:30.000Z",
+      "source": "플래텀",
+      "category": "창업"
     },
     {
       "title": "구로구, 2027년 노인일자리 및 사회활동 지원사업 참여자 모집 - 여성종합뉴스",
@@ -1198,6 +2066,13 @@
       "pubDate": "2026-11-30T22:31:34.000Z",
       "source": "Tubefilter",
       "category": "수익화/크리에이터 이코노미"
+    },
+    {
+      "title": "서울경제진흥원(SBA), 보유 데이터와 AI로 지원사업에 맞는 서울기업 찾는다! - 의정신문 서울시티",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE14ZDVtMUZzV2lDWG40QzlEV3ZnNlFGTFJUT014ckJSYlp5SUZyNEVLMEpBSzBURXAtZWZhNVpxR2kwTUJRbFptdjdjNGR1TUkzUXVzTXRUWjc1SHRfOHZJT0twQzhZcWZxREFlLUJwcw?oc=5",
+      "pubDate": "2026-11-30T22:17:36.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
     },
     {
       "title": "한파 녹일 어르신 일자리…중랑·구로·영등포구, 1만3863명 모집 - 헤럴드경제",
@@ -2180,6 +3055,13 @@
       "category": "정부지원정책"
     },
     {
+      "title": "거제시, 2027년도 노인일자리사업 참여자 모집 - 브릿지경제",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0waTFMTENzdjBWQXplbUM5M2hzQ21iOTFwQzJISm1ibGZXZG1lVlhSUkk2X1MxSE4tTUtGeFFPZXdaN1Y3MlUxaHJ6TVltbXJpNVQ5Nm1jNA?oc=5",
+      "pubDate": "2026-11-30T03:09:00.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
+    },
+    {
       "title": "거제시, 내년 노인일자리 5474명 모집…신규 일자리 모델 5개 신설 - 거제신문",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9DM3FMU0tkUi1MbTNILXJ4MEp6OVZ6bjlGMDBla0ZNb2VSVzVtWm9rXzRDTkJReXUxY3B5U21jdHdqSjJqUWNhejR5b3VyR05sZW5PVFdTa2JqdzJxbUtEbWxMUEVwb0ZkaS1YWUJn?oc=5",
       "pubDate": "2026-11-30T03:05:52.000Z",
@@ -2218,6 +3100,13 @@
       "title": "부평구, 2027년 노인 일자리 및 사회활동 지원사업 참여자 모집 - 인천의소리",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xLWExenJ1MFBiSnNZWlY1RmJDSFNyMl91TG1WcmdoUDBDeWRmRk9tMFQzM0l1d3Azd0dMTWpNc1oyTElUTnh0alNrM0w1QVRyc3I1VUNBS0NjV3dsS0JpTEgwZ20tYk0?oc=5",
       "pubDate": "2026-11-30T02:49:33.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
+    },
+    {
+      "title": "부평구, 2027년 노인 일자리 및 사회활동 지원사업 참여자 모집 - 시사일보",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ldmxockh4YUZJNG1fTm40Y0hZQjVkUkhKeHlLdGstblNkMkJNYnZNcHRwNXdRNkFOTEQ0bGRnOE85dlBSN3JacWZDaw?oc=5",
+      "pubDate": "2026-11-30T02:49:00.000Z",
       "source": "Google 뉴스: 지원사업 공고/모집",
       "category": "정부지원정책"
     },
@@ -2612,895 +3501,6 @@
       "pubDate": "2026-11-29T23:56:00.000Z",
       "source": "Google 뉴스: 지원사업 공고/모집",
       "category": "정부지원정책"
-    },
-    {
-      "title": "성남시, 374억 투입…노인 일자리 ‘8095명 모집’ - 공뉴스",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9oYlV5UkJpR1NCOWQ4R3NVdS1DaFVZejBJRFRoN0NGRlltYmwtOHBvc0FKb2QyMlJaU0htWDZpaHZkWUxHYVJmQjJfNTZIVWk5cWZ1RG94MXZ1WkNQWGkyQzRmVUpsckJzUm9yaQ?oc=5",
-      "pubDate": "2026-11-29T23:55:32.000Z",
-      "source": "Google 뉴스: 지원사업 공고/모집",
-      "category": "정부지원정책"
-    },
-    {
-      "title": "성남시, 내년 노인 일자리 8095명 모집 - 디스커버리뉴스(DISCOVERYNEWS)",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE95b1dEZHJTc1Y0eXhTQnR0NmNiVW9zUFhXd1J0d2VkYlhHbHkwUWFobHJock9xOUVaZ2xTSjJIMGt4MGthUVlYdHk2QTd4cEZEVGh6Nm9kbElOQlM2Z1daYlhOQk5sYl9MVU9STnl3Z1VsQQ?oc=5",
-      "pubDate": "2026-11-29T23:48:41.000Z",
-      "source": "Google 뉴스: 지원사업 공고/모집",
-      "category": "정부지원정책"
-    },
-    {
-      "title": "성남시, 2027년 노인 일자리 및 사회활동 지원사업 8095명 모집 - 매일일보",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1BVElZV3hob0dnQjVLVTdvNVEyLXA2YXVWc0RCenY2eWlCRWl6c2U3cmdBZHExYXowNHVnZXU1THh5NURubDQ3andOZS1WNlFoUy1kTkoydWVUaHBsekJXWlN1dGc?oc=5",
-      "pubDate": "2026-11-29T23:47:17.000Z",
-      "source": "Google 뉴스: 지원사업 공고/모집",
-      "category": "정부지원정책"
-    },
-    {
-      "title": "외국인 관광객 겨냥한 호스텔 브랜드, 서울 넘어 익산·전주로",
-      "link": "https://platum.kr/archives/299704?utm_source=rss&utm_medium=rss&utm_campaign=%25ec%2599%25b8%25ea%25b5%25ad%25ec%259d%25b8-%25ea%25b4%2580%25ea%25b4%2591%25ea%25b0%259d-%25ea%25b2%25a8%25eb%2583%25a5%25ed%2595%259c-%25ed%2598%25b8%25ec%258a%25a4%25ed%2585%2594-%25eb%25b8%258c%25eb%259e%259c%25eb%2593%259c-%25ec%2584%259c%25ec%259a%25b8-%25eb%2584%2598%25ec%2596%25b4-%25ec%259d%25b5%25ec%2582%25b0",
-      "pubDate": "2026-11-29T23:37:05.000Z",
-      "source": "플래텀",
-      "category": "창업"
-    },
-    {
-      "title": "서치라이트AI, 필요한 인재를 말로 설명하면 후보자 찾아주는 ‘휴리’ 출시",
-      "link": "https://platum.kr/archives/299701?utm_source=rss&utm_medium=rss&utm_campaign=%25ec%2584%259c%25ec%25b9%2598%25eb%259d%25bc%25ec%259d%25b4%25ed%258a%25b8ai-%25ed%2595%2584%25ec%259a%2594%25ed%2595%259c-%25ec%259d%25b8%25ec%259e%25ac%25eb%25a5%25bc-%25eb%25a7%2590%25eb%25a1%259c-%25ec%2584%25a4%25eb%25aa%2585%25ed%2595%2598%25eb%25a9%25b4-%25ed%259b%2584%25eb%25b3%25b4%25ec%259e%2590-%25ec%25b0%25be",
-      "pubDate": "2026-11-29T23:35:08.000Z",
-      "source": "플래텀",
-      "category": "창업"
-    },
-    {
-      "title": "대구시, 2027년 노인일자리 참여자 47,407명 모집 - 서프라이즈뉴스",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9WR2p6TEpOcHBnUVIwdXBhZ1ZwV202MDhyOURuOUw4aUNwQmFCSWpDeV8tZHhsaERJZ0ZzMjJkdGRrdVlQXzR0YS1Mb2FkSjdXZFVibUhNQU1xM2Z5ZmdPQlVHem1ZU0hQeVVpX1Bn?oc=5",
-      "pubDate": "2026-11-29T23:34:26.000Z",
-      "source": "Google 뉴스: 지원사업 공고/모집",
-      "category": "정부지원정책"
-    },
-    {
-      "title": "송파구, 내년 어르신 일자리 2천326명 모집 - 연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1bWU1Q0lRY3dacU1kV1ZETUpFTVVqTFpuQzd6alZtWkc1aktGaFNOM2I1UFRfR1oweENsVVYweWU5NlR6TWxIZ0ZpN3k0QThnX3k2eHdSR1RYT2vSAWBBVV95cUxNZC03a2tsa3NyQ01rODVDcDhNRkJTVWV4TWpXd0tPWXVEbTVwVzBpNURrQ1N4dmNXZkZiNm5XUEZyT2V4VFhUaE5OYVlJRV9ybmVUWHpDYWxBb25QYmhDVzk?oc=5",
-      "pubDate": "2026-11-29T23:33:48.000Z",
-      "source": "Google 뉴스: 지원사업 공고/모집",
-      "category": "정부지원정책"
-    },
-    {
-      "title": "무릎 관절염 판독 AI, 중앙보훈병원 등 공공병원 3곳 진료실로",
-      "link": "https://platum.kr/archives/299700?utm_source=rss&utm_medium=rss&utm_campaign=%25eb%25ac%25b4%25eb%25a6%258e-%25ea%25b4%2580%25ec%25a0%2588%25ec%2597%25bc-%25ed%258c%2590%25eb%258f%2585-ai-%25ec%25a4%2591%25ec%2595%2599%25eb%25b3%25b4%25ed%259b%2588%25eb%25b3%2591%25ec%259b%2590-%25eb%2593%25b1-%25ea%25b3%25b5%25ea%25b3%25b5%25eb%25b3%2591%25ec%259b%2590-3%25ea%25b3%25b3-%25ec%25a7%2584",
-      "pubDate": "2026-11-29T23:32:12.000Z",
-      "source": "플래텀",
-      "category": "창업"
-    },
-    {
-      "title": "성남시, 2027년 노인 일자리 사업 참여자 8095명 모집 - 일간투데이",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB3NkZNbm04cHVfVGRuY1dibEVXd0ROb1Vod29fNFdtb2dva1ZVaGtNR0l5ZG9pZFdyYzdxNnlOc3ZoVS1sU0lGb0NmZWtlN3BldnR0RGhwdkVXeUpJdTJ5T2JsbmVQdFR1dXpn?oc=5",
-      "pubDate": "2026-11-29T23:13:34.000Z",
-      "source": "Google 뉴스: 지원사업 공고/모집",
-      "category": "정부지원정책"
-    },
-    {
-      "title": "성동구, 2027년 노인일자리 참여자 모집 - 글로벌뉴스통신GNA",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBxbVkwRVhlUlhKZkF6YWtRWFlRbmhMUERaaWFkMTg2MTNNakROUzVfMndzVDJSY2FWYVlZd2RFajN4LWlmdVZWcVd2Y0Z3a0hQM1otR3p0LXBKaHpHUmo0WUN3Y3hweDhucTdZSXcydnY2XzBv?oc=5",
-      "pubDate": "2026-11-29T23:12:32.000Z",
-      "source": "Google 뉴스: 지원사업 공고/모집",
-      "category": "정부지원정책"
-    },
-    {
-      "title": "[속보] 10월 생산 2.1%↓·소비 4.2%↓·투자 0.9%↓…트리플 감소",
-      "link": "https://www.mk.co.kr/news/business/12221276",
-      "pubDate": "2026-11-29T23:03:53.000Z",
-      "source": "매일경제 경제",
-      "category": "경제"
-    },
-    {
-      "title": "성동구, 2027년 노인일자리 참여자 2,282명 모집... 4개 사업 신설 - 성광일보",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9WSGF2cHYzN1pwQjZKWklZTERsWHE3TzhvckF1TFN0clFIOGFNZng3a3dSdFl2SUhvQkpkbTlOaVd5eXVqcTdjb01XOElXSjVnYmxPUQ?oc=5",
-      "pubDate": "2026-11-29T22:57:00.000Z",
-      "source": "Google 뉴스: 지원사업 공고/모집",
-      "category": "정부지원정책"
-    },
-    {
-      "title": "최대호 안양시장, 노인 일자리 4998명 모집…내달 11일까지 접수 - 비욘드포스트",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1iclNmc1NnZnFwVmFQdUdCOFZERmhFSTc1dnRpVWRDYm1jNGlyRGJWLVFKZlFpb1JKR0VwUW1IZlhhZzBOSmdmM0FUOUZ4NUQ2QWlyRUNhVEY4d2dYVWFIVW5DcWRfcHRNLURkdnRZemlSRDJQMnNuQ0xadWM?oc=5",
-      "pubDate": "2026-11-29T22:52:49.000Z",
-      "source": "Google 뉴스: 지원사업 공고/모집",
-      "category": "정부지원정책"
-    },
-    {
-      "title": "안양시, 2027년 노인 일자리 및 사회활동 지원사업 참여자 4,998명 모집 - 수도권지역뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5zTGNVbklmZ2FBMlluSXRBeWstS3RjNVVnb0xfdmxaVmJsR3UzeEJINi1NRHc0S092c2tacTV1ckRrckhBSVA1cU1yTmdFOERaUEhPYWtLM2hjMnpjTEU1eTh3RFhpcl9u?oc=5",
-      "pubDate": "2026-11-29T22:52:03.000Z",
-      "source": "Google 뉴스: 지원사업 공고/모집",
-      "category": "정부지원정책"
-    },
-    {
-      "title": "성남시, 2027년 노인일자리 8095명 모집…내달 11일까지 접수 - 비욘드포스트",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBsVzY1UWFaWlJ2QkFPQjJEbWtVaXh3THV4TU1BLUNlYUdFVFVLTDVfSkVTazlQQ2hEOFRlUEE5aUNIazdQUnZqX2ktel9XdnpLWjYzN09WbTBpTm9oTXctRWZtR0x1cUs4NHQwUkRzUHdweVAxWS1HbmFmaUc?oc=5",
-      "pubDate": "2026-11-29T22:23:09.000Z",
-      "source": "Google 뉴스: 지원사업 공고/모집",
-      "category": "정부지원정책"
-    },
-    {
-      "title": "매경이 전하는 세상의 지식 (매-세-지, 11월 30일)",
-      "link": "https://www.mk.co.kr/news/economy/12221198",
-      "pubDate": "2026-11-29T22:00:00.000Z",
-      "source": "매일경제 경제",
-      "category": "경제"
-    },
-    {
-      "title": "성남시, 2027년 노인 일자리 사업 참여자 8095명 모집 - 뉴스파이어",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9uVkpwbktic1paeWx1MDREQUdFaWFhMFFUMjV0NjhfT09wM243M0tGZmtKRC1qb2hVbU9vQTV2Z1ZiUnhmRldBVkIyeEhaOG1nUG4xVHFaWE5rUjFpSFJHMlBKWHRxZnpLc2x5ck5pSQ?oc=5",
-      "pubDate": "2026-11-29T21:37:09.000Z",
-      "source": "Google 뉴스: 지원사업 공고/모집",
-      "category": "정부지원정책"
-    },
-    {
-      "title": "독거노인에 “식사하셨죠?” 은둔청년엔 “기분어때요?”…돌봄 AI 뜬다",
-      "link": "https://www.mk.co.kr/news/economy/12221243",
-      "pubDate": "2026-11-29T20:56:52.000Z",
-      "source": "매일경제 경제",
-      "category": "경제"
-    },
-    {
-      "title": "벤지오 \"AI 위험 행동 줄면 오히려 경계해야\"...'배신적 전환' 경고",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=217913",
-      "pubDate": "2026-11-29T18:12:26.000Z",
-      "source": "AI타임스",
-      "category": "AI"
-    },
-    {
-      "title": "오픈AI 탈출 에이전트의 기술, 중국 AI 집단으로 전파됐나",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=217911",
-      "pubDate": "2026-11-29T17:47:35.000Z",
-      "source": "AI타임스",
-      "category": "AI"
-    },
-    {
-      "title": "'AI 천재' 아셴브레너의 새 예측...\"엔비디아 쇠퇴하고 앤트로픽 급성장\"",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=217910",
-      "pubDate": "2026-11-29T16:40:27.000Z",
-      "source": "AI타임스",
-      "category": "AI"
-    },
-    {
-      "title": "글로벌 숏드라마 시장 27조원 전망...AI 제작 급증에도 실사 인기 여전",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=217909",
-      "pubDate": "2026-11-29T16:12:49.000Z",
-      "source": "AI타임스",
-      "category": "AI"
-    },
-    {
-      "title": "텐센트, AI 추론 가속 기술 'DFly2' 오픈소스로 공개...처리량 최대 81% 증가",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=217904",
-      "pubDate": "2026-11-29T15:35:00.000Z",
-      "source": "AI타임스",
-      "category": "AI"
-    },
-    {
-      "title": "유니트리, 사람 움직임 실시간 복제하는 휴머노이드 원격 제어 기술 공개",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=217906",
-      "pubDate": "2026-11-29T15:11:35.000Z",
-      "source": "AI타임스",
-      "category": "AI"
-    },
-    {
-      "title": "중국 AI 관련주 폭락에도 신생 연구소에 뭉칫돈...역대 최대 5조 투자",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=217907",
-      "pubDate": "2026-11-29T15:02:22.000Z",
-      "source": "AI타임스",
-      "category": "AI"
-    },
-    {
-      "title": "머스크 \"구글, 스페이스X 컴퓨팅 자원 추가 임대에 관심\"",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=217903",
-      "pubDate": "2026-11-29T14:48:52.000Z",
-      "source": "AI타임스",
-      "category": "AI"
-    },
-    {
-      "title": "일레븐랩스, 기업가치 44조 목표로 투자 추진…1년 새 3배로 껑충",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=217908",
-      "pubDate": "2026-11-29T14:43:30.000Z",
-      "source": "AI타임스",
-      "category": "AI"
-    },
-    {
-      "title": "30일부터 '2026 소프트웨어 주간' 열려…13개 행사에 2만5000명 몰린다",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=217880",
-      "pubDate": "2026-11-29T12:00:00.000Z",
-      "source": "AI타임스",
-      "category": "AI"
-    },
-    {
-      "title": "함평군, 2027년 노인 일자리 사업 참여자 모집 - 세계환경신문",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE10eGhLdDlXSGpfQVNDNEhOZVRYMnRMOVU0ZUtMNmU4ajh1dFdhZHdpMXc2OFpKWkVjbjN5TlA3aHE0THAzcnJBckp3aFdORS14V3JBWFVjR2pBS0NkaEZz?oc=5",
-      "pubDate": "2026-11-29T11:07:45.000Z",
-      "source": "Google 뉴스: 지원사업 공고/모집",
-      "category": "정부지원정책"
-    },
-    {
-      "title": "함평군, 2027년 노인 일자리 2000여 명 모집 - 핀포인트뉴스",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5wWGYzTnh3SVdVdjFfZFFxel82YnZ2VTNTcVV0N1JMTjBpUWdkaWlDQlpNV2h3dUdBX2lnX3g2YjFiNHdMUDVCS29ReGZWcUw4b3M0OUVlTEhDUURBRUFvVHQ0THlqZlNMRktGcUpuYW5PXzjSAXdBVV95cUxOQjNPZC1VejFhcGVKOE1ybjFteDNFQWtBRmJtZUx2WVNlSldGbkdiejZaTnotYzNObk9EY18zY0xTSWlzOTJncnYxdFJOWG1FcVlaQkNTRjBXTVRMVnhzdUVNZTd6eXNtN3dmNFBKMmY3YjM0NUZlQQ?oc=5",
-      "pubDate": "2026-11-29T10:59:22.000Z",
-      "source": "Google 뉴스: 지원사업 공고/모집",
-      "category": "정부지원정책"
-    },
-    {
-      "title": "앤트로픽, 클로드 'AI 연구 방해' 의혹 부인…연구 능력 제한은 인정",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=217905",
-      "pubDate": "2026-11-29T09:54:11.000Z",
-      "source": "AI타임스",
-      "category": "AI"
-    },
-    {
-      "title": "아파트 옥상 태양광 전력 세대별로 공유…호주서 AI·ESS 연계 실증",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=217861",
-      "pubDate": "2026-11-29T09:20:00.000Z",
-      "source": "AI타임스",
-      "category": "AI"
-    },
-    {
-      "title": "미 블랙프라이데이 매출 17.5조 역대 최대…AI 쇼핑 영향력 확대",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=217902",
-      "pubDate": "2026-11-29T09:19:42.000Z",
-      "source": "AI타임스",
-      "category": "AI"
-    },
-    {
-      "title": "알제리, 태양광 760MWp 가동…내년 2.44GWp 규모 발전소 추가 가동 추진",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=217853",
-      "pubDate": "2026-11-29T09:15:00.000Z",
-      "source": "AI타임스",
-      "category": "AI"
-    },
-    {
-      "title": "독일 태양광·배터리 대기업도 경영난…에너파크·바르타 매각 추진",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=217852",
-      "pubDate": "2026-11-29T09:15:00.000Z",
-      "source": "AI타임스",
-      "category": "AI"
-    },
-    {
-      "title": "안성시, ‘2027년 경계선 지능인 평생교육 지원사업’ 운영기관 모집 > 뉴스 - 더코리아",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9PLTFicjdZQnJ1YnlUU1lYTGIxM1hzNWY3OTVJUFN6cWJLWFpnV0x1b21VLVNRMVhlcjBOdzVWdXRfSDQwbzd3cEd1QQ?oc=5",
-      "pubDate": "2026-11-29T08:51:20.000Z",
-      "source": "Google 뉴스: 지원사업 공고/모집",
-      "category": "정부지원정책"
-    },
-    {
-      "title": "과잉보상 논란 간병인보험 … 쓴 만큼 받는 '실손형' 전환",
-      "link": "https://www.mk.co.kr/news/economy/12221184",
-      "pubDate": "2026-11-29T08:47:37.000Z",
-      "source": "매일경제 경제",
-      "category": "경제"
-    },
-    {
-      "title": "간병인에 12만원 주고 보험금 20만원 타 … '간병비 테크' 제동",
-      "link": "https://www.mk.co.kr/news/economy/12221170",
-      "pubDate": "2026-11-29T08:35:48.000Z",
-      "source": "매일경제 경제",
-      "category": "경제"
-    },
-    {
-      "title": "李대통령 \"자본시장委에 전권 부여 …'빈말' 안한다\"",
-      "link": "https://www.mk.co.kr/news/economy/12221115",
-      "pubDate": "2026-11-29T08:20:00.000Z",
-      "source": "매일경제 경제",
-      "category": "경제"
-    },
-    {
-      "title": "쇼핑·송금 새판 … 네카오 '원화 코인' 전쟁",
-      "link": "https://www.mk.co.kr/news/economy/12221103",
-      "pubDate": "2026-11-29T08:16:16.000Z",
-      "source": "매일경제 경제",
-      "category": "경제"
-    },
-    {
-      "title": "\"기분 어때요?\" \"식사했어요?\" … 은둔청년·독거노인 살피는 AI",
-      "link": "https://www.mk.co.kr/news/economy/12221102",
-      "pubDate": "2026-11-29T08:16:15.000Z",
-      "source": "매일경제 경제",
-      "category": "경제"
-    },
-    {
-      "title": "정부 \"연속 야간 근로는 3일 이하로만\" 권고",
-      "link": "https://www.mk.co.kr/news/economy/12221101",
-      "pubDate": "2026-11-29T08:16:14.000Z",
-      "source": "매일경제 경제",
-      "category": "경제"
-    },
-    {
-      "title": "진옥동 신한금융 회장 '상생경영' 대통령표창",
-      "link": "https://www.mk.co.kr/news/economy/12221098",
-      "pubDate": "2026-11-29T08:16:13.000Z",
-      "source": "매일경제 경제",
-      "category": "경제"
-    },
-    {
-      "title": "[포토] \"우리쌀을 세계로\"…K라이스페스타",
-      "link": "https://www.mk.co.kr/news/economy/12221099",
-      "pubDate": "2026-11-29T08:16:13.000Z",
-      "source": "매일경제 경제",
-      "category": "경제"
-    },
-    {
-      "title": "코스피 급락에 실적 직격탄… 저축銀 3분기 순익 70% 뚝",
-      "link": "https://www.mk.co.kr/news/economy/12221096",
-      "pubDate": "2026-11-29T08:16:12.000Z",
-      "source": "매일경제 경제",
-      "category": "경제"
-    },
-    {
-      "title": "GPU·미래 모빌리티 지원…국민성장펀드 4.3조 승인",
-      "link": "https://www.mk.co.kr/news/economy/12221097",
-      "pubDate": "2026-11-29T08:16:12.000Z",
-      "source": "매일경제 경제",
-      "category": "경제"
-    },
-    {
-      "title": "[표] 외국환율고시표",
-      "link": "https://www.mk.co.kr/news/economy/12221095",
-      "pubDate": "2026-11-29T08:16:11.000Z",
-      "source": "매일경제 경제",
-      "category": "경제"
-    },
-    {
-      "title": "충주시, 내년 노인 일자리 참여자 6418명 모집 - 충청도민일보",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QbUJocmZpWm1IejdlSTVkR2txY3hadHdoZ1FKeU90X242MHRXemNZVGlZUUFDdHBiczdsM0NWbVFmVTZvZXB3UXFTVzJjVW9ySWpOX0JZVXVsRXI1RkNiWUdja09qaEJuVzZybQ?oc=5",
-      "pubDate": "2026-11-29T07:04:15.000Z",
-      "source": "Google 뉴스: 지원사업 공고/모집",
-      "category": "정부지원정책"
-    },
-    {
-      "title": "ELS, 보험갈아타기...금감원 5개 소비자위험 경고",
-      "link": "https://www.mk.co.kr/news/economy/12221001",
-      "pubDate": "2026-11-29T06:56:39.000Z",
-      "source": "매일경제 경제",
-      "category": "경제"
-    },
-    {
-      "title": "간병인보험 ‘쓴 만큼만’ 보장 … 과잉보상 막는다",
-      "link": "https://www.mk.co.kr/news/economy/12221000",
-      "pubDate": "2026-11-29T06:54:08.000Z",
-      "source": "매일경제 경제",
-      "category": "경제"
-    },
-    {
-      "title": "‘부익부 빈익빈’이 현실로…하위10% 여윳돈, 5년만에 최대폭 감소",
-      "link": "https://www.mk.co.kr/news/economy/12220966",
-      "pubDate": "2026-11-29T06:23:50.000Z",
-      "source": "매일경제 경제",
-      "category": "경제"
-    },
-    {
-      "title": "충주시, 2027년 노인일자리 6418명 모집 - 동양일보",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5VYlVXamdsVU9lR1U5X2Y4Z3FFV0lyZTQxV0J5OEN6dkhUUHd6LTRHLXVNT0kxdDA4U2tySG1CX01GWHJnYzdhRE5iZFdPOXdHZVNkNUswcDRra0dyVUpoU2RycHZ6b2s1SDlj?oc=5",
-      "pubDate": "2026-11-29T06:11:56.000Z",
-      "source": "Google 뉴스: 지원사업 공고/모집",
-      "category": "정부지원정책"
-    },
-    {
-      "title": "2027년 노인일자리 지원사업 참여자 모집 - 제주매일",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBkcEh2XzNNeWx6cm0xZ1dLOWg2Vm9ZdlFmZTJ5djZLakRXUlFMRnh4NGQ1cFJZTU1XYW9iTmVmTXY1a3N0X3FLYVRjYnByTTg3U0V5S1lsSVh2NVFRc18tbkFIb3R1X2RqbFhUQg?oc=5",
-      "pubDate": "2026-11-29T06:05:09.000Z",
-      "source": "Google 뉴스: 지원사업 공고/모집",
-      "category": "정부지원정책"
-    },
-    {
-      "title": "함평군, 2027년 노인 일자리 사업 참여자 모집 - 전남인뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBzcWE1YlhLVnFXaER1Z2RFamhNVnZzUy10ZWZUYTJJRFh3b3dTdW5IYmtpdmsxdXdkNy1DNm5MbG1ZVmxCWmxQRmpXWlhSVG5yUGw0bF9ENzdyZzVaRG94ZW51VGhHdjRodFE?oc=5",
-      "pubDate": "2026-11-29T06:02:43.000Z",
-      "source": "Google 뉴스: 지원사업 공고/모집",
-      "category": "정부지원정책"
-    },
-    {
-      "title": "함평군, 2027년 노인 일자리 사업 참여자 모집 - 웹이코노미",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBfb2NWczBxdkxVbEhZMXVKRkVkUi1lZWxubGJiSlNIdTNCQ0hndm9jZF9IdkozOVdsWmxxbFBaY1RpTC0wNGNOdGNiZzlYSWVhc2RtQnlJSTdVdkhDVk04b082UWlfYXhSdll5ZjNPSTFSUQ?oc=5",
-      "pubDate": "2026-11-29T05:59:03.000Z",
-      "source": "Google 뉴스: 지원사업 공고/모집",
-      "category": "정부지원정책"
-    },
-    {
-      "title": "“착한 일 하면 보상”… SK의 10년 사회적 가치 실험 결실",
-      "link": "https://www.mk.co.kr/news/economy/12220923",
-      "pubDate": "2026-11-29T05:53:10.000Z",
-      "source": "매일경제 경제",
-      "category": "경제"
-    },
-    {
-      "title": "함양군, 2027년 노인 일자리 및 사회활동 지원 사업 참여자 모집 - 브릿지경제",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ZYzV5V0NKWXJSS250Mmw1SElxWk93bWRnUHphQ2l1MndjVmVNTUMyU2lMdi1CdWktdjhsb3JTRnNQZG9jUGtwZ19rclUxcU1PMU5QbFJWdWNvZw?oc=5",
-      "pubDate": "2026-11-29T05:33:00.000Z",
-      "source": "Google 뉴스: 지원사업 공고/모집",
-      "category": "정부지원정책"
-    },
-    {
-      "title": "2027년 노인 일자리 사업 참여자 모집 - 금강일보",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5lX1Y2RURtRTRPX3V2UVdmWkt3R1FNczZ2WVVycWJNM3NDQWZ1LU9PajBoNnVIaW1COXEzTFFsdDFuXzMzZ0pHOWtSaFJjeGZQNUY4TGd4bUxNTllXR1FPNU5XanVoYVhNenc?oc=5",
-      "pubDate": "2026-11-29T05:29:10.000Z",
-      "source": "Google 뉴스: 지원사업 공고/모집",
-      "category": "정부지원정책"
-    },
-    {
-      "title": "저축은행 “저희도 물렸습니다”…증시폭락에 분기 당기순익 72% 감소",
-      "link": "https://www.mk.co.kr/news/economy/12220909",
-      "pubDate": "2026-11-29T05:23:59.000Z",
-      "source": "매일경제 경제",
-      "category": "경제"
-    },
-    {
-      "title": "원베일리 84㎡ 보유세 4544만원?…공시가 올해만큼 오르면 벌어질 일",
-      "link": "https://www.mk.co.kr/news/realestate/12220907",
-      "pubDate": "2026-11-29T05:21:55.000Z",
-      "source": "매일경제 경제",
-      "category": "경제"
-    },
-    {
-      "title": "“차세대 원전 올인”…수은, 두산 SMR 전용공장에 7000억 지원",
-      "link": "https://www.mk.co.kr/news/economy/12220906",
-      "pubDate": "2026-11-29T05:20:44.000Z",
-      "source": "매일경제 경제",
-      "category": "경제"
-    },
-    {
-      "title": "청주시, 노노케어 등 노인일자리 사업 1만3천여명 모집 - 충북일보",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE53dUxlV3dtRHF2X0d6UnZpb2I1SURKR3RMa0FXSzA2MEtleU82c0VSNUszcHozdlpoR2NqNy1TbVJFTko2U2lzbVdsdURDTDNzd3pvZXpxVFhmRWxaRnNHa2tn?oc=5",
-      "pubDate": "2026-11-29T04:47:40.000Z",
-      "source": "Google 뉴스: 지원사업 공고/모집",
-      "category": "정부지원정책"
-    },
-    {
-      "title": "‘모두의 창업’ 일반·기술 트랙, 권역별 오디션에서 파이널 진출자 가린다",
-      "link": "https://platum.kr/archives/299698?utm_source=rss&utm_medium=rss&utm_campaign=%25eb%25aa%25a8%25eb%2591%2590%25ec%259d%2598-%25ec%25b0%25bd%25ec%2597%2585-%25ec%259d%25bc%25eb%25b0%2598%25c2%25b7%25ea%25b8%25b0%25ec%2588%25a0-%25ed%258a%25b8%25eb%259e%2599-%25ea%25b6%258c%25ec%2597%25ad%25eb%25b3%2584-%25ec%2598%25a4%25eb%2594%2594%25ec%2585%2598%25ec%2597%2590%25ec%2584%259c-%25ed%258c%258c",
-      "pubDate": "2026-11-29T04:09:43.000Z",
-      "source": "플래텀",
-      "category": "창업"
-    },
-    {
-      "title": "충주시, 내년 노인일자리 6천418명 모집 - 충북일보",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ya3EtM3lJejlQemJiMzdscm9Ec25JY00xVkZDSnJySzBabkRLOEozajMzTTUxYVAzMV9WMFk4dVJlU2VoWlhSV3NtN1ZvaG1BSHU1U2MxYW9Gc2pBeWg3QWpR?oc=5",
-      "pubDate": "2026-11-29T04:05:18.000Z",
-      "source": "Google 뉴스: 지원사업 공고/모집",
-      "category": "정부지원정책"
-    },
-    {
-      "title": "내년 노인일자리 739개 확대…참여자 모집 - 제민일보",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9xaXRiTUo2blVhc0MwMURkTGpzVEJZU05jWUgwX3NUMkhRajJBWWN3M29IQWZFLS0wdGdXSERhTE5YUDdjZmZwRHRXQ0xqZkxDemJFVGtKQTZCSHo3cl9HRFFxakNrSnc?oc=5",
-      "pubDate": "2026-11-29T03:14:46.000Z",
-      "source": "Google 뉴스: 지원사업 공고/모집",
-      "category": "정부지원정책"
-    },
-    {
-      "title": "안성시, ‘2027년 경계선 지능인 평생교육 지원사업’ 운영기관 모집 - 시사안성",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1kaXpPOUtGbUo3WmhpWkNYMXNEVHJ0akxaNFZUVjdHSVg2b2ZrZl9GRU12WFRHclV1TWhzc29XU2dEeHE3SGJpWTZ4VlA4dWluRVE4UVlXX0VaVkJURzVTY1B4V3diV1F4SGk1ag?oc=5",
-      "pubDate": "2026-11-29T03:04:31.000Z",
-      "source": "Google 뉴스: 지원사업 공고/모집",
-      "category": "정부지원정책"
-    },
-    {
-      "title": "“선착순 60% 할인” 새벽부터 줄섰다…역대급 블프 실상은 ‘짠물소비’",
-      "link": "https://www.mk.co.kr/news/economy/12220865",
-      "pubDate": "2026-11-29T03:04:30.000Z",
-      "source": "매일경제 경제",
-      "category": "경제"
-    },
-    {
-      "title": "충주시 ‘2027년 노인일자리 및 사회활동 지원사업’ 참여자 6418명 모집 - 금강일보",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1KVHBVQjU5S1hmcXMzSWt0R1I0MGFjRlRfRjJtMUc1V003bXRKck9uOVVpcUZrNktDejN1VEw0dzc5b21mMHNJTFFfWWVRT2NzLWZxbkRWYzd1LUtIYVAzQ3R3WkQ5ckpyTEE?oc=5",
-      "pubDate": "2026-11-29T01:34:53.000Z",
-      "source": "Google 뉴스: 지원사업 공고/모집",
-      "category": "정부지원정책"
-    },
-    {
-      "title": "천안시 내년 노인일자리 5802명 모집 - 충청일보",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBxQXk1OU5lbElodjZKeWwyd3NMQ1RjY1BqVFFrajFzeUtsNkZ4SFRuRFlIVF9jUC1VQ0hEbjZSY1JtTXdLa2NaMldKVHdqVlowYnd0eWkzSjN0UGdVNGRaSDBaUkpOYk1qM0tWcUhUVi0?oc=5",
-      "pubDate": "2026-11-29T00:55:51.000Z",
-      "source": "Google 뉴스: 지원사업 공고/모집",
-      "category": "정부지원정책"
-    },
-    {
-      "title": "“후~ 한숨만 나와, 안그래도 살림살이 빡빡한데”…택시비·가스비·수도료 인상",
-      "link": "https://www.mk.co.kr/news/economy/12220831",
-      "pubDate": "2026-11-29T00:26:53.000Z",
-      "source": "매일경제 경제",
-      "category": "경제"
-    },
-    {
-      "title": "“대부업체 일탈 더는 안 돼”…금감원, 지자체 등록 6661곳 직접 살핀다",
-      "link": "https://www.mk.co.kr/news/economy/12220817",
-      "pubDate": "2026-11-28T23:52:24.000Z",
-      "source": "매일경제 경제",
-      "category": "경제"
-    },
-    {
-      "title": "정부 메가프로젝트 첫 GW급 AI 데이터센터, '동해'에서 첫 삽",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=217901",
-      "pubDate": "2026-11-28T23:05:00.000Z",
-      "source": "AI타임스",
-      "category": "AI"
-    },
-    {
-      "title": "의료기기 국내외 임상시험 지원, 내년 1월 말 이후 공고 - 메디포뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE51Nm4zNVdqbGJyNnh5VkpULWJlRWJEclhnRDQ3VlMwak5KbW9ZdjBLTTEta2xhVWlkZnJMVmV1eWQ4OXh0VWZoTVhBQldCLWZoOEpMYzZmUlZrRXpVMWRmTDF2Nzk?oc=5",
-      "pubDate": "2026-11-28T22:02:03.000Z",
-      "source": "Google 뉴스: 지원사업 공고/모집",
-      "category": "정부지원정책"
-    },
-    {
-      "title": "“잔소리 3만번쯤 했더니 밥값 하네요”...신입 행원처럼 혼났다는 카뱅 AI",
-      "link": "https://www.mk.co.kr/news/society/12220805",
-      "pubDate": "2026-11-28T21:05:47.000Z",
-      "source": "매일경제 경제",
-      "category": "경제"
-    },
-    {
-      "title": "“홍콩 ELS사태 이후 확 뒤집혔다”…증권사 점유율 60% 육박한 이 시장",
-      "link": "https://www.mk.co.kr/news/economy/12220801",
-      "pubDate": "2026-11-28T21:04:24.000Z",
-      "source": "매일경제 경제",
-      "category": "경제"
-    },
-    {
-      "title": "유발 하라리 \"AI 최대 위협은 '집단적 치매'...인류, 세상 이해 못할 것\"",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=217900",
-      "pubDate": "2026-11-28T18:31:30.000Z",
-      "source": "AI타임스",
-      "category": "AI"
-    },
-    {
-      "title": "샤오펑 \"휴머노이드 가격 전기차 수준\"...자동차 기술로 양산·수익화",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=217899",
-      "pubDate": "2026-11-28T18:02:58.000Z",
-      "source": "AI타임스",
-      "category": "AI"
-    },
-    {
-      "title": "앤트로픽, 주가 11% 급등해 공모가 회복…12월 보호예수 해제가 변수",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=217898",
-      "pubDate": "2026-11-28T17:25:00.000Z",
-      "source": "AI타임스",
-      "category": "AI"
-    },
-    {
-      "title": "\"총 304억 원 투입해 어르신 5,802명에 활기찬 일자리 선물한다\"… 천안시, '2027년 노인일자리 및 사회활동지원사업' 참여자 모집 - 충청탑뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5iT0FUb09lZnNjMXdYSEFVWF8yUzBpWktFTjlmdTRkUXlhXzdYeTFLQjZZNmV5LVlmVlJFTzkxZEN2NzVJWWo3Rk1ET29QQVVyTEVRcElhbTdjQ3ZFd2dZU0o1WUE?oc=5",
-      "pubDate": "2026-11-28T17:11:04.000Z",
-      "source": "Google 뉴스: 지원사업 공고/모집",
-      "category": "정부지원정책"
-    },
-    {
-      "title": "스페이스X 우주 데이터센터 100만기 승인에 과학계 반발",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=217897",
-      "pubDate": "2026-11-28T17:09:45.000Z",
-      "source": "AI타임스",
-      "category": "AI"
-    },
-    {
-      "title": "앤트로픽 전·현직 50여명 '수입 10% 기부' 서약…창업자 지분 80% 기부",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=217896",
-      "pubDate": "2026-11-28T16:45:34.000Z",
-      "source": "AI타임스",
-      "category": "AI"
-    },
-    {
-      "title": "사카나 AI, 30B급 추론 모델 '나마즈 스몰' 공개...웹 검색서 120B 모델 압도",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=217892",
-      "pubDate": "2026-11-28T16:38:14.000Z",
-      "source": "AI타임스",
-      "category": "AI"
-    },
-    {
-      "title": "프리즘ML, 5.9GB AI 모델 '본사이 2.5' 출시...코딩·에이전트 성능 대폭 향상",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=217893",
-      "pubDate": "2026-11-28T16:20:56.000Z",
-      "source": "AI타임스",
-      "category": "AI"
-    },
-    {
-      "title": "바이트댄스, AI 에이전트 강화학습 도구 '라미나' 공개...GPU 사용 시간 64% 절감",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=217894",
-      "pubDate": "2026-11-28T16:09:21.000Z",
-      "source": "AI타임스",
-      "category": "AI"
-    },
-    {
-      "title": "앨리스 황 관련 중국 데이터센터서 블랙웰 확인…일련번호까지 추적",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=217891",
-      "pubDate": "2026-11-28T15:49:25.000Z",
-      "source": "AI타임스",
-      "category": "AI"
-    },
-    {
-      "title": "구림공고 소방안전관리과 ‘정원 충원’ 전국서 학생 유입 - 호남교육신문",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1GcFJjQXhPR0V3TEROTmtRY25jenlaN3F0N2RKN0JBc0pzRWJwRU8wZGh2U0FUeUI1dHNIT3lfYWdqWWhiTUUtbTlNUXFqd2tVajdRalJOcGtWSUVQZ0s1ZVVuaTJMN09udkZfdw?oc=5",
-      "pubDate": "2026-11-28T12:54:03.000Z",
-      "source": "Google 뉴스: 지원사업 공고/모집",
-      "category": "정부지원정책"
-    },
-    {
-      "title": "오픈AI, 애플에 맞소송…\"협력업체 압박해 AI 기기 생산 방해\"",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=217889",
-      "pubDate": "2026-11-28T12:02:54.000Z",
-      "source": "AI타임스",
-      "category": "AI"
-    },
-    {
-      "title": "서울시 영등포구, 어르신일자리 참여자 4384명 모집 - 국민뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8xeVlyQkRCaFo5T2NCMDRmZ3I5X0h6NEdzY0U5TzdQaEpvR3pOcWZOOW9Yb0doT3lBQkx2WlJYVnFMUTBSMkprc2JqeEZpc3NuZVNuaQ?oc=5",
-      "pubDate": "2026-11-28T10:45:31.000Z",
-      "source": "Google 뉴스: 지원사업 공고/모집",
-      "category": "정부지원정책"
-    },
-    {
-      "title": "원주 2027년 노인일자리 8896명 모집…30일 접수 시작 - 비건뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBBVThWMlNVSmMzb0dSMEdOV29WX0JlMVdrSFlGN1BBQjZVSUhUWkZZd3ZFajhiM09lajNwRENCZDdOSG5KQVJmWmkxcklocW0wSEpUcmJTRFVOdTFRNkhEc3BUYmltdw?oc=5",
-      "pubDate": "2026-11-28T10:26:35.000Z",
-      "source": "Google 뉴스: 지원사업 공고/모집",
-      "category": "정부지원정책"
-    },
-    {
-      "title": "[AI카툰] Bob, Senior IT guy - 밥, 휴먼러닝하기",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=217895",
-      "pubDate": "2026-11-28T10:00:00.000Z",
-      "source": "AI타임스",
-      "category": "AI"
-    },
-    {
-      "title": "[내면 지도 그리기] 44 Inner Mapping: 나를 찾는 지도",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=217886",
-      "pubDate": "2026-11-28T10:00:00.000Z",
-      "source": "AI타임스",
-      "category": "AI"
-    },
-    {
-      "title": "창문으로 태양광 발전하고 AI로 발전량 예측…일본 간사이전력 실증 추진",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=217830",
-      "pubDate": "2026-11-28T09:20:00.000Z",
-      "source": "AI타임스",
-      "category": "AI"
-    },
-    {
-      "title": "주택용 태양광, 폭염 사망 위험도 낮출 수 있다…일본 44개 지역 분석",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=217836",
-      "pubDate": "2026-11-28T09:15:00.000Z",
-      "source": "AI타임스",
-      "category": "AI"
-    },
-    {
-      "title": "태양광 패널, 새 배설물로 성능 최대 11.4% 저하…빗물 세척에도 한계",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=217832",
-      "pubDate": "2026-11-28T09:15:00.000Z",
-      "source": "AI타임스",
-      "category": "AI"
-    },
-    {
-      "title": "텐센트, AI로 비만·암 치료 후보물질 설계…네이처에 연구 성과",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=217890",
-      "pubDate": "2026-11-28T09:11:38.000Z",
-      "source": "AI타임스",
-      "category": "AI"
-    },
-    {
-      "title": "금융인재개발원, 제주서 ‘금융왕 선발대회’ 열어…“실생활 금융 역량 평가”",
-      "link": "https://www.mk.co.kr/news/economy/12220733",
-      "pubDate": "2026-11-28T08:36:45.000Z",
-      "source": "매일경제 경제",
-      "category": "경제"
-    },
-    {
-      "title": "미국·유럽 잇단 사이버 공격…AI 시대 디지털 인프라 취약성 드러나",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=217888",
-      "pubDate": "2026-11-28T08:22:12.000Z",
-      "source": "AI타임스",
-      "category": "AI"
-    },
-    {
-      "title": "[11월27일] 16세 고등학생도 AI로 수학 난제 해결 주장…이제는 검증이 문제",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=217855",
-      "pubDate": "2026-11-28T07:00:00.000Z",
-      "source": "AI타임스",
-      "category": "AI"
-    },
-    {
-      "title": "울산 중구노인복지관, 2027년 노인공익활동 참여자 270명 모집 - 울산일보",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8xRi1NRkVZOWM5VGoxVlBrSUhlZ2Y3RWFKTlJhSk5pZnVSc0o5alA2bHVnR2ZPR0VxWGZGb2Y4S1Ztb3M2Q0Fta2RWUEdjVlhyb1NzU0NGTmVHdUhwNWV5T1dDUjZZRmJZeXJEdnB3?oc=5",
-      "pubDate": "2026-11-28T06:49:29.000Z",
-      "source": "Google 뉴스: 지원사업 공고/모집",
-      "category": "정부지원정책"
-    },
-    {
-      "title": "“내 아내는 9만5천원 받고 나는 왜 5만원?”…실손 세대 따라 보험금 달랐다",
-      "link": "https://www.mk.co.kr/news/economy/12220697",
-      "pubDate": "2026-11-28T05:33:34.000Z",
-      "source": "매일경제 경제",
-      "category": "경제"
-    },
-    {
-      "title": "“눈물 머금고 예금 깼는데 괜히 머금었습니다”…이자 손해 줄이는 방법",
-      "link": "https://www.mk.co.kr/news/economy/12220684",
-      "pubDate": "2026-11-28T04:28:01.000Z",
-      "source": "매일경제 경제",
-      "category": "경제"
-    },
-    {
-      "title": "대구 북구시니어클럽 '2027년 노인 일자리·사회활동 지원 사업' 참여자 모집 - OMATE 시니어",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9aeVJoZkVKVW9nUWxDSlc3d3hFYUZNS0Q3bGlKS2ZaaU5yeGkyZ3A3TFNpMlphRVhXbVdrUm43MjZQQXE0SFZwbHF2WnRmZ2dvTmJQSTJoOWxhNzJIME0wOXk2RTY?oc=5",
-      "pubDate": "2026-11-28T02:33:01.000Z",
-      "source": "Google 뉴스: 지원사업 공고/모집",
-      "category": "정부지원정책"
-    },
-    {
-      "title": "무안군, 2027년 노인 일자리 사업 참여자 3,271명 모집 > 뉴스 - 더코리아",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1SVTNhVmRQNFJ4R3JfVlg4MXNhQUJvNDNmVVNVSjRCSHdBM3lNZC1vYmk2anBqUUVsZ2hVR3dTVmxuSlJsQVozM04xRQ?oc=5",
-      "pubDate": "2026-11-28T01:34:26.000Z",
-      "source": "Google 뉴스: 지원사업 공고/모집",
-      "category": "정부지원정책"
-    },
-    {
-      "title": "“스미마셍, 엔화가 없는데요”…일본 라멘집서 원화코인 쓸 날 올까",
-      "link": "https://www.mk.co.kr/news/economy/12220665",
-      "pubDate": "2026-11-28T01:31:16.000Z",
-      "source": "매일경제 경제",
-      "category": "경제"
-    },
-    {
-      "title": "[단독] “동서울변환소 증설 성난 민심 달래자”…감일지구 가구당 年10만원 더 받는다",
-      "link": "https://www.mk.co.kr/news/economy/12220664",
-      "pubDate": "2026-11-28T01:24:39.000Z",
-      "source": "매일경제 경제",
-      "category": "경제"
-    },
-    {
-      "title": "제주시, 2027년 노인일자리 참여자 모집...1만 1997명 선발 - 헤드라인제주",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9hNjhRSnFlTC1oV3BGWEFXNjhWMjR1YnhjU1QzR3B2RUpoOHZIOG9BbVFBUXhwc2wybXpBT05TX19oUUtQOUMzQnkzSzE2OWdJUURuaTJ6OHBTR3U2bEtPNkc0czJhXzI5U0w3TVBqcHFrb1E?oc=5",
-      "pubDate": "2026-11-28T00:00:00.000Z",
-      "source": "Google 뉴스: 지원사업 공고/모집",
-      "category": "정부지원정책"
-    },
-    {
-      "title": "“한은 금리 인상, 이제 시작일 뿐?”…다시 빨라진 글로벌 ‘긴축 시계’",
-      "link": "https://www.mk.co.kr/news/world/12220621",
-      "pubDate": "2026-11-27T22:52:49.000Z",
-      "source": "매일경제 경제",
-      "category": "경제"
-    },
-    {
-      "title": "연재를 시작하며: 정부지원사업은 운이 아니라 달력이다 - 브런치",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBZbzVEVmNieGc1dmljQnhrM3IyX01ZaEdQQWxzSDY3cGdxQUtMNHQ1YmRrZXc3TlRUdDE1S3EwOGR1Y005bnVZ?oc=5",
-      "pubDate": "2026-11-27T20:39:25.000Z",
-      "source": "Google 뉴스: 지원사업 공고/모집",
-      "category": "정부지원정책"
-    },
-    {
-      "title": "서울시 영등포구, 어르신일자리 참여자 4384명 모집 - 국민뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE81N1ZCTVZ5TUdsd2lGVDdOMmFsT2ZITGFpTDNyMjNZUHc4YUNNQjVPTWR1cmEzaWFublNCQnRrWXcyVjd6SzkzMVh3?oc=5",
-      "pubDate": "2026-11-27T20:17:33.000Z",
-      "source": "Google 뉴스: 지원사업 공고/모집",
-      "category": "정부지원정책"
-    },
-    {
-      "title": "그들이 지갑을 열면 세계 경제가 ‘들썩’ … 블프에 담긴 비밀",
-      "link": "https://www.mk.co.kr/news/economy/12220288",
-      "pubDate": "2026-11-27T20:00:00.000Z",
-      "source": "매일경제 경제",
-      "category": "경제"
-    },
-    {
-      "title": "\"막을 테면 막아봐!\"...AI 안경 부정행위 차단, 해커톤서 역부족 확인",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=217874",
-      "pubDate": "2026-11-27T16:02:18.000Z",
-      "source": "AI타임스",
-      "category": "AI"
-    },
-    {
-      "title": "천안시, 2027년 노인일자리 5802명 모집...올해보다 608명 증원 - 로컬투데이",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9DY1dQemk2RE9wQ2dpQ0laeVNic1I4Z0VsZmhYSTRmeTl4dzBieTJ6ZjBwX3huSE42QmNNYm9FNWJhazZRY2gyNmpJR18zcldLR3pNZG40VHBrZEJwWXJqTlhjQkQ3bHNEbXNHem5vaE8?oc=5",
-      "pubDate": "2026-11-27T15:41:57.000Z",
-      "source": "Google 뉴스: 지원사업 공고/모집",
-      "category": "정부지원정책"
-    },
-    {
-      "title": "뉴럴링크, 미 최초 BCI 핵심 임상시험 승인…상용화 검증 돌입",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=217875",
-      "pubDate": "2026-11-27T15:27:07.000Z",
-      "source": "AI타임스",
-      "category": "AI"
-    },
-    {
-      "title": "무디스 \"젠슨 황 복귀로 엔비디아 불확실성 완화\"…신용등급 유지",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=217878",
-      "pubDate": "2026-11-27T15:21:45.000Z",
-      "source": "AI타임스",
-      "category": "AI"
-    },
-    {
-      "title": "구글도 AI 수학 연구 경쟁 가세…소인수분해 34년 기록 경신 주장",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=217867",
-      "pubDate": "2026-11-27T15:20:00.000Z",
-      "source": "AI타임스",
-      "category": "AI"
-    },
-    {
-      "title": "AI 기반 해킹 확산에 올해 개인정보유출 신고 전년 2배 훌쩍",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=217882",
-      "pubDate": "2026-11-27T15:17:09.000Z",
-      "source": "AI타임스",
-      "category": "AI"
-    },
-    {
-      "title": "서로 다른 AI 로봇도 학습데이터 공유…정부, 국가표준 제정 추진",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=217856",
-      "pubDate": "2026-11-27T15:15:52.000Z",
-      "source": "AI타임스",
-      "category": "AI"
-    },
-    {
-      "title": "래블업, 로컬AI PC 앱 '에이아이고 2.0' 출시",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=217872",
-      "pubDate": "2026-11-27T15:14:47.000Z",
-      "source": "AI타임스",
-      "category": "AI"
-    },
-    {
-      "title": "EU, AI·양자컴퓨팅 육성에 최대 73조원 '기술 주권 펀드' 추진",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=217871",
-      "pubDate": "2026-11-27T14:47:55.000Z",
-      "source": "AI타임스",
-      "category": "AI"
-    },
-    {
-      "title": "고흥군, 2027년 노인일자리 참여자 5,487명 모집 > 뉴스 - 더코리아",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5MWWU5VnhfRWhjV2xTQjhhUkZVbENhYWVXTGhXMGR0bkl2c3pyRE9YM1pXMzZjUWdFMmROYWV1eEtYcHJUS3VvTEJtdw?oc=5",
-      "pubDate": "2026-11-27T14:41:57.000Z",
-      "source": "Google 뉴스: 지원사업 공고/모집",
-      "category": "정부지원정책"
-    },
-    {
-      "title": "\"피클 AI전화 거부 사태\"...'모두의 AI' 전화 대행은 어디까지",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=217817",
-      "pubDate": "2026-11-27T14:34:32.000Z",
-      "source": "AI타임스",
-      "category": "AI"
-    },
-    {
-      "title": "앤트로픽, AI 내부 뉴런 직접 분석…숨겨진 위험 행동 탐지 기술 연구",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=217863",
-      "pubDate": "2026-11-27T14:28:31.000Z",
-      "source": "AI타임스",
-      "category": "AI"
-    },
-    {
-      "title": "애플, 미니맥스 AI 동반자 '토키' 앱스토어에서 삭제…아동 안전 논란",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=217870",
-      "pubDate": "2026-11-27T14:25:00.000Z",
-      "source": "AI타임스",
-      "category": "AI"
-    },
-    {
-      "title": "안성시, ‘2027년 경계선 지능인 평생교육 지원사업’ 운영기관 모집 - 광교신문",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5hTTNEMDFkM1hMVlNBbWk3MFpad1NqR0Q3V0RoVVhIVnhyaHZZalNfRmNHNXgtaUhNVWdrMFdGRXZZcXd0Nm5FTGlodXAyUjZqZV9QY0ZSSjc2cmozMm9WdzcwOGxlcnpO?oc=5",
-      "pubDate": "2026-11-27T14:17:57.000Z",
-      "source": "Google 뉴스: 지원사업 공고/모집",
-      "category": "정부지원정책"
-    },
-    {
-      "title": "3개월만에 202조원 사라진 국민연금 적립금…국내주식 하락률 가장 컸다",
-      "link": "https://www.mk.co.kr/news/economy/12220533",
-      "pubDate": "2026-11-27T14:07:08.000Z",
-      "source": "매일경제 경제",
-      "category": "경제"
-    },
-    {
-      "title": "중국 기업, 미국 법인 통해 엔비디아 첨단 AI 칩 확보…또 다른 규제 허점",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=217869",
-      "pubDate": "2026-11-27T14:05:00.000Z",
-      "source": "AI타임스",
-      "category": "AI"
-    },
-    {
-      "title": "'GPT-6.2 아스트라', 218년 된 스케치북 작가 22분 만에 찾아",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=217862",
-      "pubDate": "2026-11-27T13:55:42.000Z",
-      "source": "AI타임스",
-      "category": "AI"
     }
   ]
 }
