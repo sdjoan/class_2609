@@ -1,7 +1,21 @@
 {
-  "lastUpdated": "2026-12-06T13:00:16.243Z",
+  "lastUpdated": "2026-12-06T21:39:51.774Z",
   "count": 500,
   "items": [
+    {
+      "title": "한은 4.1%, 노무라 2.9%…내년 경제성장률 전망 엇갈렸다",
+      "link": "https://www.mk.co.kr/news/economy/12227356",
+      "pubDate": "2026-12-06T20:57:05.000Z",
+      "source": "매일경제 경제",
+      "category": "경제"
+    },
+    {
+      "title": "연봉 1000만원 올라도 주담대·소득세가 ‘꿀꺽’…승진한 김 씨, 더 쪼들려",
+      "link": "https://www.mk.co.kr/news/economy/12227355",
+      "pubDate": "2026-12-06T20:56:29.000Z",
+      "source": "매일경제 경제",
+      "category": "경제"
+    },
     {
       "title": "알리바바, 20년 된 수학 추측 반박한 AI 공개…미중 AI 연구 경쟁 가열",
       "link": "https://www.aitimes.com/news/articleView.html?idxno=218150",
@@ -59,11 +73,25 @@
       "category": "AI"
     },
     {
+      "title": "양구 내년 노인 일자리·사회활동 지원사업 1,830명 모집 - 강원일보",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9QWGZWX1d1WHd1M3F2T0NIUl82Y3p1LUgyRGU1UzN4WnhYTE9RNHpfZG40dnhEN3UtWjNDOUMxdmkwcEIwYmtUdHRycUtFbk1nZU16dXJHNU0?oc=5",
+      "pubDate": "2026-12-06T15:25:00.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
+    },
+    {
       "title": "오픈AI \"최신 AI, 안전성 시험 70% 간파…평가 의도 따라 행동 바꿔\"",
       "link": "https://www.aitimes.com/news/articleView.html?idxno=218157",
       "pubDate": "2026-12-06T14:55:00.000Z",
       "source": "AI타임스",
       "category": "AI"
+    },
+    {
+      "title": "경기테크노파크, 경기남부 스마트공장 모집…기업별로 최대 6억원 지원 - 전자신문",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBVQzRFUnhmVkhXcXo2SGRQTEstejkwajhGVVF4ZVB0Z2tqbEdqbVJZYTJoNHZlY282RWR4UzY1ODRrdHZNSERzTFE4WEh6UQ?oc=5",
+      "pubDate": "2026-12-06T12:34:38.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
     },
     {
       "title": "KT, 임원 25% 줄이고 AX 조직 재편…\"젊은 리더·실행 중심 확실 성장\" 추진",
@@ -220,6 +248,13 @@
       "category": "정부지원정책"
     },
     {
+      "title": "중기중앙회, 중소·중견 제조기업 AI 전환 지원사업 참여기업 모집 - https://www.entv.kr/",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9FcklTb0gtcmdwSFhvMTdheUJLYnM5ZHRleVhOWXpwbDc5emdCRzkzYjlqRnp4YzJWUzVVSDZVdFBLZjFFdHBiRjhfdzJGUGU5RzVXWHEwMXd4R1lLTWtUWUliNF8?oc=5",
+      "pubDate": "2026-12-06T06:02:00.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
+    },
+    {
       "title": "은행장이 직접 문제 출제…하나은행 ‘외국환 골든벨’ 개최",
       "link": "https://www.mk.co.kr/news/economy/12227083",
       "pubDate": "2026-12-06T05:42:07.000Z",
@@ -295,6 +330,13 @@
       "pubDate": "2026-12-06T02:37:57.000Z",
       "source": "매일경제 경제",
       "category": "경제"
+    },
+    {
+      "title": "창녕군, 2027년 노인 일자리사업 참여자 모집 - 뉴스경남",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE51SjduRFY3RDZwTGpLclhUaTdLTGJuZzZJVllsazNXRFBmUlMwS2xnSmpEVXNWZG13eWFRNWZZbDhIT21fWlI4ejNpVjA0ZUFRYVBSdTd1NUI2NmJraVpZVzdDczJPM25Q?oc=5",
+      "pubDate": "2026-12-06T02:21:00.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
     },
     {
       "title": "오세훈, ‘미래도시’ 선전서 첨단교통·로봇 기술 살펴… 서울 적용점 모색",
@@ -3457,48 +3499,6 @@
       "title": "반려동물 펀드 운용사에 트리거투자파트너스… 모태펀드 50억 원 받아 101억 원 규모 결성",
       "link": "https://platum.kr/archives/300019?utm_source=rss&utm_medium=rss&utm_campaign=%25eb%25b0%2598%25eb%25a0%25a4%25eb%258f%2599%25eb%25ac%25bc-%25ed%258e%2580%25eb%2593%259c-%25ec%259a%25b4%25ec%259a%25a9%25ec%2582%25ac%25ec%2597%2590-%25ed%258a%25b8%25eb%25a6%25ac%25ea%25b1%25b0%25ed%2588%25ac%25ec%259e%2590%25ed%258c%258c%25ed%258a%25b8%25eb%2584%2588%25ec%258a%25a4-%25eb%25aa%25a8",
       "pubDate": "2026-12-02T05:25:41.000Z",
-      "source": "플래텀",
-      "category": "창업"
-    },
-    {
-      "title": "동해시, 내년 노인일자리 참여자 5671명 모집…보수 인상·신규 참여 기회 확대 - 신아일보",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1jZUhKdDczVFlIQm5iQ0FUdmdpcTRuUXJnUFpReVRxWGk1ZHA3Q0JpOGFZUV9nVkRmMVBISWRYRWJLMDBwdXIyenF6alllbDRpN3pVZFBJbGdWTmxlSHRpd2RqX1J6Q2pGUHRETlVwbmg?oc=5",
-      "pubDate": "2026-12-02T05:13:50.000Z",
-      "source": "Google 뉴스: 지원사업 공고/모집",
-      "category": "정부지원정책"
-    },
-    {
-      "title": "반도체 부산물로 건설재료를, 조선소 고소작업엔 웨어러블… 대기업 현장서 실증한 스타트업 17곳",
-      "link": "https://platum.kr/archives/300014?utm_source=rss&utm_medium=rss&utm_campaign=%25eb%25b0%2598%25eb%258f%2584%25ec%25b2%25b4-%25eb%25b6%2580%25ec%2582%25b0%25eb%25ac%25bc%25eb%25a1%259c-%25ea%25b1%25b4%25ec%2584%25a4%25ec%259e%25ac%25eb%25a3%258c%25eb%25a5%25bc-%25ec%25a1%25b0%25ec%2584%25a0%25ec%2586%258c-%25ea%25b3%25a0%25ec%2586%258c%25ec%259e%2591%25ec%2597%2585%25ec%2597%2594-%25ec%259b%25a8",
-      "pubDate": "2026-12-02T05:13:15.000Z",
-      "source": "플래텀",
-      "category": "창업"
-    },
-    {
-      "title": "충북TP, 내년 스마트공장 구축 지원기업 모집…자율형공장 최대 6억원 지원 - 전자신문",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5PbXhhcjVPTldwcjRkcE5hWTJCOFVEc3phTGdKVjlsSDhGcHRPSDhiT2FmNkhCY2RKU3BYdHJCNnRVR1ZFRnduU2JVbVJCQQ?oc=5",
-      "pubDate": "2026-12-02T05:11:35.000Z",
-      "source": "Google 뉴스: 지원사업 공고/모집",
-      "category": "정부지원정책"
-    },
-    {
-      "title": "에이전트가 짠 코드, 배포·운영까지 한곳에서… AWS ‘앰플리파이’ 새로 공개",
-      "link": "https://platum.kr/archives/300012?utm_source=rss&utm_medium=rss&utm_campaign=%25ec%2597%2590%25ec%259d%25b4%25ec%25a0%2584%25ed%258a%25b8%25ea%25b0%2580-%25ec%25a7%25a0-%25ec%25bd%2594%25eb%2593%259c-%25eb%25b0%25b0%25ed%258f%25ac%25c2%25b7%25ec%259a%25b4%25ec%2598%2581%25ea%25b9%258c%25ec%25a7%2580-%25ed%2595%259c%25ea%25b3%25b3%25ec%2597%2590%25ec%2584%259c-aws-%25ec%2595%25b0",
-      "pubDate": "2026-12-02T05:06:58.000Z",
-      "source": "플래텀",
-      "category": "창업"
-    },
-    {
-      "title": "용산구, 2027년 노인일자리 참여자 2306명 모집…125억 원 투입 - 뉴스21 통신",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9GM2lPdTdkY1FiMXFIVFY5NlVnZ2FrS2JHdzdXeDNXb19Xano2VW5STjU2VDZHcGh4NzNfZ1oyNE9zNFFENElaSnN3UmEtaXI5Z1ZBelZ3?oc=5",
-      "pubDate": "2026-12-02T04:55:25.000Z",
-      "source": "Google 뉴스: 지원사업 공고/모집",
-      "category": "정부지원정책"
-    },
-    {
-      "title": "리뷰 답글부터 부가세 신고 준비까지, 르몽 외식 점주용 AI 에이전트 ‘마몽’ 출시",
-      "link": "https://platum.kr/archives/300007?utm_source=rss&utm_medium=rss&utm_campaign=%25eb%25a6%25ac%25eb%25b7%25b0-%25eb%258b%25b5%25ea%25b8%2580%25eb%25b6%2580%25ed%2584%25b0-%25eb%25b6%2580%25ea%25b0%2580%25ec%2584%25b8-%25ec%258b%25a0%25ea%25b3%25a0-%25ec%25a4%2580%25eb%25b9%2584%25ea%25b9%258c%25ec%25a7%2580-%25eb%25a5%25b4%25eb%25aa%25bd-%25ec%2599%25b8%25ec%258b%259d-%25ec%25a0%2590%25ec%25a3%25bc",
-      "pubDate": "2026-12-02T04:42:42.000Z",
       "source": "플래텀",
       "category": "창업"
     }
