@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T12:39:16.065Z",
+  "lastUpdated": "2026-12-17T18:52:40.324Z",
   "count": 500,
   "items": [
     {
@@ -42,6 +42,13 @@
       "link": "https://www.aitimes.com/news/articleView.html?idxno=218581",
       "pubDate": "2026-12-17T17:34:09.000Z",
       "source": "AI타임스",
+      "category": "AI"
+    },
+    {
+      "title": "Global post-election report",
+      "link": "https://openai.com/index/global-post-election-report",
+      "pubDate": "2026-12-17T17:00:00.000Z",
+      "source": "OpenAI",
       "category": "AI"
     },
     {
@@ -99,6 +106,20 @@
       "pubDate": "2026-12-17T16:02:27.000Z",
       "source": "AI타임스",
       "category": "AI"
+    },
+    {
+      "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
+      "pubDate": "2026-12-17T16:00:00.000Z",
+      "source": "미 연준 보도자료",
+      "category": "경제"
+    },
+    {
+      "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
+      "pubDate": "2026-12-17T16:00:00.000Z",
+      "source": "미 연준 보도자료",
+      "category": "경제"
     },
     {
       "title": "구글, 판단 전용 AI '제미나이 디시전 2' 공개...성능 높이고 가격 유지",
@@ -2873,6 +2894,13 @@
       "category": "정부지원정책"
     },
     {
+      "title": "식품진흥원, 2027년 기업 기술지원사업 공고…친환경 포장 전환 지원 - livesnews.com",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5tcDRneEEzSGhvWFJUU01lT3BJNmEtLVZOSkVDZDEwdGdESno3OHZzYmNlZlhybUFGUlpHRFp5ZW5yVjYzYXpwUGFwa0xfdEl6aUs5ZU9YbkNoVUFMTDNz?oc=5",
+      "pubDate": "2026-12-15T00:49:15.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
+    },
+    {
       "title": "삼척시, '2027년 석탄산업전환지역 창업활성화 지원사업' 참여기업 모집 - 저널25방송",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5TMzM0R20wWUJjYnpRY2x2QU1PanRHRjdiM1lOV25lSng4QllmWkFQTzlfWkNQOFVReERXcjVFRXNoVU1GYzltMXAyc2FEVzVBQ3dDOE9YSTI0djhLbHlVYU1vazNWWGRKZ1NOXw?oc=5",
       "pubDate": "2026-12-15T00:48:58.000Z",
@@ -3473,34 +3501,6 @@
       "pubDate": "2026-12-14T07:53:57.000Z",
       "source": "매일경제 경제",
       "category": "경제"
-    },
-    {
-      "title": "보험사 오너 3세들 전면에…글로벌·AI 직접 챙긴다",
-      "link": "https://www.mk.co.kr/news/economy/12233761",
-      "pubDate": "2026-12-14T07:35:16.000Z",
-      "source": "매일경제 경제",
-      "category": "경제"
-    },
-    {
-      "title": "우리금융, 생산적 금융 33조 공급…내년엔 19조 더 푼다",
-      "link": "https://www.mk.co.kr/news/economy/12233757",
-      "pubDate": "2026-12-14T07:30:27.000Z",
-      "source": "매일경제 경제",
-      "category": "경제"
-    },
-    {
-      "title": "기업 부도여신 반년새 1조·가계부채 8천억 급증 … K자 양극화에 금융 부실 눈덩이",
-      "link": "https://www.mk.co.kr/news/economy/12233754",
-      "pubDate": "2026-12-14T07:25:53.000Z",
-      "source": "매일경제 경제",
-      "category": "경제"
-    },
-    {
-      "title": "[지원사업 공고] 12월 11~14일 새 정부 지원사업 공고 21건… 경영 10건·기술 4건 - CEO Economy",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1BU3BERjRLZEp1dDZGLXUtQ3ROa252a2d5TndtLUFFbUZ6Qi1PSHlreEVPamQycHFUNm1HRGI3akJmM2hGbFItV1V6ZmppSWxoUkJqZnFzb3ZvbTEwLWhBdDRR?oc=5",
-      "pubDate": "2026-12-14T07:23:26.000Z",
-      "source": "Google 뉴스: 지원사업 공고/모집",
-      "category": "정부지원정책"
     }
   ]
 }
