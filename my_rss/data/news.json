@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18T12:15:37.486Z",
+  "lastUpdated": "2026-12-18T18:41:55.867Z",
   "count": 500,
   "items": [
     {
@@ -332,6 +332,20 @@
       "category": "경제"
     },
     {
+      "title": "How we built Intelligent UI in ChatGPT",
+      "link": "https://openai.com/index/how-we-built-intelligent-ui",
+      "pubDate": "2026-12-18T08:00:00.000Z",
+      "source": "OpenAI",
+      "category": "AI"
+    },
+    {
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "link": "https://openai.com/index/introducing-gpt-live-1-2",
+      "pubDate": "2026-12-18T08:00:00.000Z",
+      "source": "OpenAI",
+      "category": "AI"
+    },
+    {
       "title": "식품진흥원, 식품기업 기술지원 공모…‘친환경 포장 전환’ 지원 신설 - 한국농어민신문",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB1RVNiN2owYW1NTkpibDBTSFo3U1BVQnlsbmVRLXpvTEVDVVNZc3huRGNXdnhnTjIwRFE2TGJlMGpDV215ano0M3c4MHRULXBoekNKOVdHeXdvWnVUN2JtZzZXNEthV1dqZmQ1Uw?oc=5",
       "pubDate": "2026-12-18T07:38:02.000Z",
@@ -435,6 +449,13 @@
       "pubDate": "2026-12-18T02:23:37.000Z",
       "source": "플래텀",
       "category": "창업"
+    },
+    {
+      "title": "[정부지원사업] 중기부, '모두의 창업 프로젝트' 멘토기관 모집… 2027년 1월 14일까지 신청 - CEO Economy",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE14V0NhMl9DMmpPaS1Kei1tdlVTYkRLMXJaYU5rUlVrdHlNZ2lQUmx0VUdnRkdzOU5zM3hGOF9zZklFaE5RVWRZWVplVWdYRmJnSHFSaHA1Mnh6cjNMX2xyRmhSRHctTkpJUzRVOXV5VkJqWlJFTGc?oc=5",
+      "pubDate": "2026-12-18T02:20:20.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
     },
     {
       "title": "일본 여행부터 챗GPT 할인까지…올해 주목할 카드 10종",
@@ -638,6 +659,13 @@
       "pubDate": "2026-12-18T00:11:58.000Z",
       "source": "Tubefilter",
       "category": "수익화/크리에이터 이코노미"
+    },
+    {
+      "title": "Market beyond your means",
+      "link": "https://openai.com/index/market-beyond-your-means",
+      "pubDate": "2026-12-18T00:00:00.000Z",
+      "source": "OpenAI",
+      "category": "AI"
     },
     {
       "title": "The EU just fined TikTok $2 billion. TikTok says it’s a “political decision.”",
@@ -3473,34 +3501,6 @@
       "pubDate": "2026-12-15T04:32:43.000Z",
       "source": "매일경제 경제",
       "category": "경제"
-    },
-    {
-      "title": "마이크 누르고 말로 묻는 ‘모두의 AI’, KT 이음큐브 음성인식은 액션파워 엔진",
-      "link": "https://platum.kr/archives/301164?utm_source=rss&utm_medium=rss&utm_campaign=%25eb%25a7%2588%25ec%259d%25b4%25ed%2581%25ac-%25eb%2588%2584%25eb%25a5%25b4%25ea%25b3%25a0-%25eb%25a7%2590%25eb%25a1%259c-%25eb%25ac%25bb%25eb%258a%2594-%25eb%25aa%25a8%25eb%2591%2590%25ec%259d%2598-ai-kt-%25ec%259d%25b4%25ec%259d%258c%25ed%2581%2590%25eb%25b8%258c-%25ec%259d%258c%25ec%2584%25b1%25ec%259d%25b8",
-      "pubDate": "2026-12-15T04:32:33.000Z",
-      "source": "플래텀",
-      "category": "창업"
-    },
-    {
-      "title": "서울 표준주택 공시가격 5.45%↑…전국 평균 상승률 웃돌아",
-      "link": "https://www.mk.co.kr/news/realestate/12234545",
-      "pubDate": "2026-12-15T04:31:19.000Z",
-      "source": "매일경제 경제",
-      "category": "경제"
-    },
-    {
-      "title": "실거주 후기로 출발한 집품, 매물 정보까지 넓히며 가입자 300만 명 눈앞",
-      "link": "https://platum.kr/archives/301163?utm_source=rss&utm_medium=rss&utm_campaign=%25ec%258b%25a4%25ea%25b1%25b0%25ec%25a3%25bc-%25ed%259b%2584%25ea%25b8%25b0%25eb%25a1%259c-%25ec%25b6%259c%25eb%25b0%259c%25ed%2595%259c-%25ec%25a7%2591%25ed%2592%2588-%25eb%25a7%25a4%25eb%25ac%25bc-%25ec%25a0%2595%25eb%25b3%25b4%25ea%25b9%258c%25ec%25a7%2580-%25eb%2584%2593%25ed%259e%2588%25eb%25a9%25b0-%25ea%25b0%2580",
-      "pubDate": "2026-12-15T04:30:26.000Z",
-      "source": "플래텀",
-      "category": "창업"
-    },
-    {
-      "title": "K팝 팬덤 플랫폼 비마이프렌즈, 유니콘브릿지 이어 예비유니콘도 선정",
-      "link": "https://platum.kr/archives/301158?utm_source=rss&utm_medium=rss&utm_campaign=k%25ed%258c%259d-%25ed%258c%25ac%25eb%258d%25a4-%25ed%2594%258c%25eb%259e%25ab%25ed%258f%25bc-%25eb%25b9%2584%25eb%25a7%2588%25ec%259d%25b4%25ed%2594%2584%25eb%25a0%258c%25ec%25a6%2588-%25ec%259c%25a0%25eb%258b%2588%25ec%25bd%2598%25eb%25b8%258c%25eb%25a6%25bf%25ec%25a7%2580-%25ec%259d%25b4%25ec%2596%25b4-%25ec%2598%2588",
-      "pubDate": "2026-12-15T04:27:05.000Z",
-      "source": "플래텀",
-      "category": "창업"
     }
   ]
 }
