@@ -1,7 +1,28 @@
 {
-  "lastUpdated": "2026-12-23T08:40:46.290Z",
+  "lastUpdated": "2026-12-23T17:05:37.974Z",
   "count": 500,
   "items": [
+    {
+      "title": "맞춤형 AI 칩 출하량 내년 GPU 추월...구글 HBM 수요 엔비디아 육박",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218789",
+      "pubDate": "2026-12-23T18:17:58.000Z",
+      "source": "AI타임스",
+      "category": "AI"
+    },
+    {
+      "title": "앤트로픽 \"클로드 오퍼스 5.6에는 작업 방법 대신 목표를 제시하라\"",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218794",
+      "pubDate": "2026-12-23T17:59:27.000Z",
+      "source": "AI타임스",
+      "category": "AI"
+    },
+    {
+      "title": "구글, AI 에이전트 감시하는 AI 개발...프롬프트 인젝션 성공률 3분의 1로",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218813",
+      "pubDate": "2026-12-23T17:48:07.000Z",
+      "source": "AI타임스",
+      "category": "AI"
+    },
     {
       "title": "문샷, 플래그십급 지능에 출력 가격 8분의 1 '키미 플래시' 출시...텐센트도 가세",
       "link": "https://www.aitimes.com/news/articleView.html?idxno=218816",
@@ -73,6 +94,13 @@
       "category": "AI"
     },
     {
+      "title": "[게시판] 메가존, AI OS ‘에어 스튜디오‘ GS 1등급 인증 등 단신",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218774",
+      "pubDate": "2026-12-23T16:00:00.000Z",
+      "source": "AI타임스",
+      "category": "AI"
+    },
+    {
       "title": "ETRI, 400억원 넘는 EUV 마스크 검사장비 가상 구현…AI 학습데이터 생성",
       "link": "https://www.aitimes.com/news/articleView.html?idxno=218814",
       "pubDate": "2026-12-23T15:50:00.000Z",
@@ -136,6 +164,13 @@
       "category": "AI"
     },
     {
+      "title": "피치, 반도체 호황에도 韓신용등급 'AA-' 유지",
+      "link": "https://www.mk.co.kr/news/economy/12241777",
+      "pubDate": "2026-12-23T14:07:50.000Z",
+      "source": "매일경제 경제",
+      "category": "경제"
+    },
+    {
       "title": "'GPT-에이다' 에이전트 200개, 학습 없이 73시간 만에 언어모델 제작",
       "link": "https://www.aitimes.com/news/articleView.html?idxno=218797",
       "pubDate": "2026-12-23T13:56:02.000Z",
@@ -143,11 +178,25 @@
       "category": "AI"
     },
     {
+      "title": "“중앙은행 독립 지켜라”…‘세종 이전’ 결정에 한은 노조, 삭발하고 청와대 행진",
+      "link": "https://www.mk.co.kr/news/economy/12241757",
+      "pubDate": "2026-12-23T13:28:35.000Z",
+      "source": "매일경제 경제",
+      "category": "경제"
+    },
+    {
       "title": "S&P, 엔비디아 신용등급 강등...젠슨 황은 비상 경영팀 구성",
       "link": "https://www.aitimes.com/news/articleView.html?idxno=218788",
       "pubDate": "2026-12-23T13:23:54.000Z",
       "source": "AI타임스",
       "category": "AI"
+    },
+    {
+      "title": "내년 창업지원 4조7000억원 역대 최대…신규 모집에만 3조7500억원 - 더글로벌기빙뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5sVXBXZUx0YVc4dWRuSEF0bkw0dUVhNWhHZ29nUzVqMDRtLVgtQnViNlRXQTdHUUZETFpfTF9Eblk2Y3lyaG53enNzTkJ0VU9CbkdlNA?oc=5",
+      "pubDate": "2026-12-23T13:23:00.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
     },
     {
       "title": "석재로 빚어낸 곤돌라, 여수 죽포항에 이국적인 풍경을 더하다",
@@ -178,11 +227,32 @@
       "category": "AI"
     },
     {
+      "title": "보건산업진흥원, 의약품 공급망 안정 위한 ‘27년 지원 사업 개시 - 메드월드뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1JTy1fVW03YzR6cGJDenBKcVhKT0RDcllBVWNlZ1dnSTJEdUdmRjFFeElkWXpnMGhzbW1wS09wRDZYeTZUV1VaWlV4eWttcDlMSUM5ZnIyRGtlV2YxdFFlaXRmbkxGSEU?oc=5",
+      "pubDate": "2026-12-23T12:21:26.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
+    },
+    {
+      "title": "12월 23일 기준, 2027년 1월 초 마감 정부지원사업 실무 체크리스트 수출·마케팅 담당자 편 - 아이보스",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAwNEUzdkJ0QjhMZUNCZUF2cUhvMllIdU5qTy1vNGF5ZmVoeGs1Q0Y2RUdyZFNid2F6ZWJTQUtKaHZDejAxVmMyaGo4QjU5QXc?oc=5",
+      "pubDate": "2026-12-23T12:17:21.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
+    },
+    {
       "title": "모빌테크, AI로 인도네시아 자바 도시지역 지도 구축",
       "link": "https://www.aitimes.com/news/articleView.html?idxno=218786",
       "pubDate": "2026-12-23T12:14:57.000Z",
       "source": "AI타임스",
       "category": "AI"
+    },
+    {
+      "title": "하나금융, ‘3총괄’ 체제 도입…이호성 행장, 지주 부회장으로 시너지총괄 맡는다",
+      "link": "https://www.mk.co.kr/news/economy/12241720",
+      "pubDate": "2026-12-23T12:08:14.000Z",
+      "source": "매일경제 경제",
+      "category": "경제"
     },
     {
       "title": "현대차그룹, CES 앞두고 아틀라스·로보택시 티저 영상 공개",
@@ -199,6 +269,13 @@
       "category": "AI"
     },
     {
+      "title": "내년 창업지원 예산 4조 6943억 원 '역대 최대'…올해보다 35.5%↑ - 한국방송뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9icXlrTm1uMnJ5Vy03LTA5N0lxa1pqUWZTMjBidmx0ZHVRUmJzUFR2NjE5YTFSS0tZbFRDSHgxMGFqajlsZ01ORVBlQnZ6ZGV6RmRzZzhOMXFDVS01Vnc?oc=5",
+      "pubDate": "2026-12-23T11:48:49.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
+    },
+    {
       "title": "KT인베스트먼트, 800억 펀드로 반도체 등 AI 밸류체인 투자 나서",
       "link": "https://www.aitimes.com/news/articleView.html?idxno=218779",
       "pubDate": "2026-12-23T11:36:42.000Z",
@@ -213,6 +290,20 @@
       "category": "AI"
     },
     {
+      "title": "피치 “한국신용등급 ‘AA-’ 유지…2028년 성장률은 2.5% 전망”",
+      "link": "https://www.mk.co.kr/news/economy/12241696",
+      "pubDate": "2026-12-23T11:17:05.000Z",
+      "source": "매일경제 경제",
+      "category": "경제"
+    },
+    {
+      "title": "“표 얻으려 공공기관 쪼개나”…이창용, 한은 세종 이전에 작심 비판",
+      "link": "https://www.mk.co.kr/news/economy/12241694",
+      "pubDate": "2026-12-23T11:15:31.000Z",
+      "source": "매일경제 경제",
+      "category": "경제"
+    },
+    {
       "title": "농진청, 영농형 태양광 기술개발에 380억원 투입…작물별 표준 재배 기술 마련",
       "link": "https://www.aitimes.com/news/articleView.html?idxno=218819",
       "pubDate": "2026-12-23T11:10:00.000Z",
@@ -220,11 +311,60 @@
       "category": "AI"
     },
     {
+      "title": "이세훈 금감원 수석부원장 NH농협금융 차기회장 내정",
+      "link": "https://www.mk.co.kr/news/economy/12241685",
+      "pubDate": "2026-12-23T11:09:23.000Z",
+      "source": "매일경제 경제",
+      "category": "경제"
+    },
+    {
+      "title": "중기부, 2027년 창업지원 4조 6,943억 원, 역대 최대 규모 - 글로벌뉴스통신GNA",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1VaUNvTklqQjJpaEhTblRLNzZOOS1uRkpPakpVSWZPVlNWbFp3TFYtc25BOEhWNE9TMnlkT0tycm9vLVdHcW9mOFBhcFBHY21PYUViaHVWSUx3UHJiaWZaS0pVUU8xenN1TFdSb2pvM3F2WUVp?oc=5",
+      "pubDate": "2026-12-23T10:11:15.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
+    },
+    {
+      "title": "금감원 현직 2인자의 농협금융行?…이해충돌 논란 피할까",
+      "link": "https://www.mk.co.kr/news/economy/12241595",
+      "pubDate": "2026-12-23T10:00:08.000Z",
+      "source": "매일경제 경제",
+      "category": "경제"
+    },
+    {
       "title": "[AI리더의 서가] 데이터 중심 애플리케이션 설계(2판)",
       "link": "https://www.aitimes.com/news/articleView.html?idxno=218563",
       "pubDate": "2026-12-23T09:00:00.000Z",
       "source": "AI타임스",
       "category": "AI"
+    },
+    {
+      "title": "[뉴스&분석] 한은 세종, 산은 서울 … '지방이전 기준' 논란",
+      "link": "https://www.mk.co.kr/news/economy/12241544",
+      "pubDate": "2026-12-23T08:56:16.000Z",
+      "source": "매일경제 경제",
+      "category": "경제"
+    },
+    {
+      "title": "공공기관도 아닌데 … 새마을금고·신복위 지방行 불똥",
+      "link": "https://www.mk.co.kr/news/economy/12241523",
+      "pubDate": "2026-12-23T08:44:07.000Z",
+      "source": "매일경제 경제",
+      "category": "경제"
+    },
+    {
+      "title": "예보 \"금융안전망 최후 보루 흔들어\"…KIC \"지방이전땐 직원 87% 떠날 것\"",
+      "link": "https://www.mk.co.kr/news/economy/12241522",
+      "pubDate": "2026-12-23T08:44:06.000Z",
+      "source": "매일경제 경제",
+      "category": "경제"
+    },
+    {
+      "title": "전북 글로벌 자산운용 허브로 … 대전은 '과학기술 수도' 육성",
+      "link": "https://www.mk.co.kr/news/economy/12241511",
+      "pubDate": "2026-12-23T08:41:16.000Z",
+      "source": "매일경제 경제",
+      "category": "경제"
     },
     {
       "title": "[포토] 한국거래소, 부산에 연탄 10만장 지원",
@@ -437,6 +577,13 @@
       "category": "정부지원정책"
     },
     {
+      "title": "\"창업전주기 4조6천943억 투입\"…정부, 24일 521개 지원사업 통합공고 - CBC뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9vNTY5d3YyM3cyR0JULU1tcnpnSG9MNEIxNjlOVlFIc3kySGYwMThDLWo3VWtvZm5JSlJ1QklxVUFYdlRjNDl3RThnWjV2aVlNeW9ZQWo0SHVhV3dPWDZaN0hkU1hIYmNo?oc=5",
+      "pubDate": "2026-12-23T04:33:00.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
+    },
+    {
       "title": "코트라·코이카 부산 온다…14곳 이전, 산은 제외",
       "link": "https://www.mk.co.kr/news/society/12241155",
       "pubDate": "2026-12-23T04:22:32.000Z",
@@ -624,6 +771,13 @@
       "pubDate": "2026-12-23T00:02:20.000Z",
       "source": "Tubefilter",
       "category": "수익화/크리에이터 이코노미"
+    },
+    {
+      "title": "Animating worlds",
+      "link": "https://openai.com/index/animating-worlds",
+      "pubDate": "2026-12-23T00:00:00.000Z",
+      "source": "OpenAI",
+      "category": "AI"
     },
     {
       "title": "카드도 계좌도 먹통 될라…“집에 현금 꼭 챙겨라” 섬뜩한 경고",
@@ -3347,160 +3501,6 @@
       "pubDate": "2026-12-19T10:00:00.000Z",
       "source": "AI타임스",
       "category": "AI"
-    },
-    {
-      "title": "“원전도 무탄소”라던 정부…전기차 보조금 우대선 ‘쏙’ 뺐다",
-      "link": "https://www.mk.co.kr/news/economy/12238413",
-      "pubDate": "2026-12-19T09:20:36.000Z",
-      "source": "매일경제 경제",
-      "category": "경제"
-    },
-    {
-      "title": "AI 데이터센터 전력 수요 대응…켄텍, 송전선 증설 없이 100MW급 용량 확보 추진",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=218584",
-      "pubDate": "2026-12-19T09:10:00.000Z",
-      "source": "AI타임스",
-      "category": "AI"
-    },
-    {
-      "title": "영국 3분기 태양광 발전량 20% 증가…재생에너지 발전 비중 역대 최고",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=218598",
-      "pubDate": "2026-12-19T09:05:00.000Z",
-      "source": "AI타임스",
-      "category": "AI"
-    },
-    {
-      "title": "#6 공고를 놓쳐서 지원도 못 해봤다면 - 브런치",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBIVzV3V0d1MndYZGVubWl0VzRhQ05vQWtGS0M4dmlWWHlOWVdCZEhDWW5HZ0x1a25XOXlDZ3VXMHZ3NFpzSEY0?oc=5",
-      "pubDate": "2026-12-19T08:57:54.000Z",
-      "source": "Google 뉴스: 지원사업 공고/모집",
-      "category": "정부지원정책"
-    },
-    {
-      "title": "“이게 맞나요?”…은행권 쏟아지는 AI비서 전화, AI상담원이 받을 준비",
-      "link": "https://www.mk.co.kr/news/economy/12238404",
-      "pubDate": "2026-12-19T08:54:39.000Z",
-      "source": "매일경제 경제",
-      "category": "경제"
-    },
-    {
-      "title": "여학생은 마라탕, 직장인은 챗GPT…달라진 고정지출, 소비자물가 편입",
-      "link": "https://www.mk.co.kr/news/economy/12238403",
-      "pubDate": "2026-12-19T08:54:09.000Z",
-      "source": "매일경제 경제",
-      "category": "경제"
-    },
-    {
-      "title": "[12월18일] \"GTA 6도 수개월이면 만든다\"...발칵 뒤집힌 게임업계",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=218592",
-      "pubDate": "2026-12-19T07:00:00.000Z",
-      "source": "AI타임스",
-      "category": "AI"
-    },
-    {
-      "title": "‘한국은행 지방 이전 논란’에 입장 밝힌 BIS…“정치적 간섭 없어야”",
-      "link": "https://www.mk.co.kr/news/politics/12238380",
-      "pubDate": "2026-12-19T06:46:26.000Z",
-      "source": "매일경제 경제",
-      "category": "경제"
-    },
-    {
-      "title": "구글, '제미나이 헬륨' 출시...오퍼스 5.5와 동급 성능에 비용은 3분의 1",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=218629",
-      "pubDate": "2026-12-19T06:07:52.000Z",
-      "source": "AI타임스",
-      "category": "AI"
-    },
-    {
-      "title": "중부권 바이오 중소기업에 167억9000만원 지원…21일 사업공고 예정 - 유스연합",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB3WXBBcDNBbkNFUldmNi1ZY3A2bHc0R2JLQi16ZmJXNktDS01GNkE0VHg5YU8wVDhOMTltTWtzNDZJbkw1dUQ4d0Y3Sjg4Z29lbU9V?oc=5",
-      "pubDate": "2026-12-19T04:53:29.000Z",
-      "source": "Google 뉴스: 지원사업 공고/모집",
-      "category": "정부지원정책"
-    },
-    {
-      "title": "중부권 바이오 중소기업에 167억9000만원 지원…21일 사업공고 예정 - 한국공공정책신문",
-      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFB5TFZ6T01NN2Z1UlZ0bU5zWC1NcXptdGw1ckw5cjBXTFkxTmc5TEVZRGF1Mkd0QVpPQ2Qxc2pjMUxLcG1B?oc=5",
-      "pubDate": "2026-12-19T04:53:29.000Z",
-      "source": "Google 뉴스: 지원사업 공고/모집",
-      "category": "정부지원정책"
-    },
-    {
-      "title": "트럼프 “미국, 한국서 무역적자…좋지만 불공정한 관계” 압박",
-      "link": "https://www.mk.co.kr/news/economy/12238347",
-      "pubDate": "2026-12-19T04:31:18.000Z",
-      "source": "매일경제 경제",
-      "category": "경제"
-    },
-    {
-      "title": "전화 걸고 환불받는 AI 비서, 피클에 이용자가 몰린 이유",
-      "link": "https://platum.kr/archives/301667?utm_source=rss&utm_medium=rss&utm_campaign=%25ec%25a0%2584%25ed%2599%2594-%25ea%25b1%25b8%25ea%25b3%25a0-%25ed%2599%2598%25eb%25b6%2588%25eb%25b0%259b%25eb%258a%2594-ai-%25eb%25b9%2584%25ec%2584%259c-%25ed%2594%25bc%25ed%2581%25b4%25ec%2597%2590-%25ec%259d%25b4%25ec%259a%25a9%25ec%259e%2590%25ea%25b0%2580-%25eb%25aa%25b0%25eb%25a6%25b0-%25ec%259d%25b4%25ec%259c%25a0",
-      "pubDate": "2026-12-19T04:11:30.000Z",
-      "source": "플래텀",
-      "category": "창업"
-    },
-    {
-      "title": "시작부터 “적자” 거론하더니 주한미군 철수까지 카드로…트럼프 의중은",
-      "link": "https://www.mk.co.kr/news/economy/12238336",
-      "pubDate": "2026-12-19T02:48:11.000Z",
-      "source": "매일경제 경제",
-      "category": "경제"
-    },
-    {
-      "title": "TikTok’s next original microdrama is a festive fright",
-      "link": "https://www.tubefilter.com/2026/12/18/tiktok-made-by-us-the-knock-christmas-horror-movie/",
-      "pubDate": "2026-12-19T01:09:14.000Z",
-      "source": "Tubefilter",
-      "category": "수익화/크리에이터 이코노미"
-    },
-    {
-      "title": "“형, 나한테 재산 주기로 한 거 맞지?”…숨지기 직전 수천만원 챙긴 동생 [어쩌다 세상이]",
-      "link": "https://www.mk.co.kr/news/economy/12238317",
-      "pubDate": "2026-12-19T00:58:51.000Z",
-      "source": "매일경제 경제",
-      "category": "경제"
-    },
-    {
-      "title": "Have you heard? iShowSpeed gets his kicks, Twitch chat gets into ‘GTA VI’, and BeReal gets a new CEO",
-      "link": "https://www.tubefilter.com/2026/12/18/have-you-heard-ishowspeed-balun-twitch-chat-gta-vi-bereal/",
-      "pubDate": "2026-12-19T00:05:37.000Z",
-      "source": "Tubefilter",
-      "category": "수익화/크리에이터 이코노미"
-    },
-    {
-      "title": "[단독] AI 대응 예산 3.5배로 늘렸는데…해킹에 뚫린 금융보안원",
-      "link": "https://www.mk.co.kr/news/economy/12238293",
-      "pubDate": "2026-12-18T23:28:30.000Z",
-      "source": "매일경제 경제",
-      "category": "경제"
-    },
-    {
-      "title": "The “Creator Universe” shows the biggest YouTube channels of 2026 in every country",
-      "link": "https://www.tubefilter.com/2026/12/18/air-media-tech-creator-universe-2026-recap/",
-      "pubDate": "2026-12-18T22:47:04.000Z",
-      "source": "Tubefilter",
-      "category": "수익화/크리에이터 이코노미"
-    },
-    {
-      "title": "TikTok wants you to spend the holidays in its DMs",
-      "link": "https://www.tubefilter.com/2026/12/18/tiktok-holiday-guide-dms-autocut/",
-      "pubDate": "2026-12-18T22:02:28.000Z",
-      "source": "Tubefilter",
-      "category": "수익화/크리에이터 이코노미"
-    },
-    {
-      "title": "전남광주 광산구, 장애인 평생학습 지원사업 참여 기관·단체 모집 - 뉴스1",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8tdkJ3R2NPUUgxZGNHQzRSSDZ4S1VJV1ZsTkRCWW5xWldZcTNXR3IwOWNKYjB2U3dDMnY1cW5fNzQ0ZV8tbVB1SDFxSmhjT1lrdUo3NWMwNzBkVXVubzJz?oc=5",
-      "pubDate": "2026-12-18T21:40:00.000Z",
-      "source": "Google 뉴스: 지원사업 공고/모집",
-      "category": "정부지원정책"
-    },
-    {
-      "title": "李대통령 “한은 지방이전, 균형발전 위해 불가피…정책독립 예외 안 돼”",
-      "link": "https://www.mk.co.kr/news/economy/12238243",
-      "pubDate": "2026-12-18T21:30:08.000Z",
-      "source": "매일경제 경제",
-      "category": "경제"
     }
   ]
 }
