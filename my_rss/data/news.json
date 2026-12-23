@@ -1,7 +1,42 @@
 {
-  "lastUpdated": "2026-12-23T17:05:37.974Z",
+  "lastUpdated": "2026-12-23T22:41:34.882Z",
   "count": 500,
   "items": [
+    {
+      "title": "[12월23일] AI 경쟁, '잘 만드는 것'을 넘어 '잘 쓰게 하는 것'으로",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218783",
+      "pubDate": "2026-12-24T07:00:00.000Z",
+      "source": "AI타임스",
+      "category": "AI"
+    },
+    {
+      "title": "집값 상승 기대 9개월 만에 최대폭 하락…소비심리 8개월 만에 최저",
+      "link": "https://www.mk.co.kr/news/economy/12241894",
+      "pubDate": "2026-12-23T22:31:34.000Z",
+      "source": "매일경제 경제",
+      "category": "경제"
+    },
+    {
+      "title": "증시 조정·반도체 불확실성에 소비심리 3개월째 하락…8개월 만에 최저",
+      "link": "https://www.mk.co.kr/news/economy/12241839",
+      "pubDate": "2026-12-23T21:28:33.000Z",
+      "source": "매일경제 경제",
+      "category": "경제"
+    },
+    {
+      "title": "The new 1%: A small proportion of TikTok Live viewers deliver more than 90% of gift value",
+      "link": "https://www.tubefilter.com/2026/12/23/tiktok-live-gift-percentage-tik-monitor/",
+      "pubDate": "2026-12-23T21:24:26.000Z",
+      "source": "Tubefilter",
+      "category": "수익화/크리에이터 이코노미"
+    },
+    {
+      "title": "“소득 60%가 이자로 빠져”…집값 낮추는 금리인상, 취약 자영업자는 비명",
+      "link": "https://www.mk.co.kr/news/economy/12241817",
+      "pubDate": "2026-12-23T21:06:00.000Z",
+      "source": "매일경제 경제",
+      "category": "경제"
+    },
     {
       "title": "맞춤형 AI 칩 출하량 내년 GPU 추월...구글 HBM 수요 엔비디아 육박",
       "link": "https://www.aitimes.com/news/articleView.html?idxno=218789",
@@ -505,6 +540,13 @@
       "pubDate": "2026-12-23T06:50:55.000Z",
       "source": "매일경제 경제",
       "category": "경제"
+    },
+    {
+      "title": "중기부, 창업지원사업 통합공고 실시 - 투데이에너지",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9TLVIxR3U0Si1aaGhCNnFpSlVOcWFDS3dkODBaMjRIRGwwQU82clNTQi1fMlVnWjhvUmc4cldJbE9OTDg5U2xRYlcwXzRRLVVXcmZDWUw4eDVIUy1kUnhOOWxmcVE2M2pBajZLQmlB?oc=5",
+      "pubDate": "2026-12-23T06:41:39.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
     },
     {
       "title": "전직 금통위원들 “한은 세종 이전 반대…중앙은행 독립성 훼손 우려”",
@@ -1450,6 +1492,13 @@
       "pubDate": "2026-12-22T06:26:01.000Z",
       "source": "매일경제 경제",
       "category": "경제"
+    },
+    {
+      "title": "광산구, 2027년 마을공동체 지원사업 참여자 모집 > 뉴스 - 더코리아",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE85UjgzZlhjbE9GWHVPSkxSQ0FfR3JoTFYxSjJCQWdWX2plRFY0eHoxb2w5SFl0UkEwakNUdGJkUWJUWGtJTU9OV2VaZw?oc=5",
+      "pubDate": "2026-12-22T06:24:06.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
     },
     {
       "title": "\"정보는 한곳에, 8.5조 지원\"… 산업통상부·중기부 R&D 통합공고 - 데일리톱텐",
@@ -3452,55 +3501,6 @@
       "pubDate": "2026-12-19T12:55:27.000Z",
       "source": "Google 뉴스: 지원사업 공고/모집",
       "category": "정부지원정책"
-    },
-    {
-      "title": "메타, '뮤즈 글리머 1.5' 오픈 공개...노트북서 1조 매개변수 AI 넘어",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=218638",
-      "pubDate": "2026-12-19T12:10:06.000Z",
-      "source": "AI타임스",
-      "category": "AI"
-    },
-    {
-      "title": "오픈AI도 보고 듣고 말하는 AI 출시...구글과 '실시간 AI 비서' 경쟁",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=218637",
-      "pubDate": "2026-12-19T11:46:13.000Z",
-      "source": "AI타임스",
-      "category": "AI"
-    },
-    {
-      "title": "구글서도 AI 안전 문제로 잇단 사임...\"AI판 체르노빌\" 경고",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=218635",
-      "pubDate": "2026-12-19T11:26:14.000Z",
-      "source": "AI타임스",
-      "category": "AI"
-    },
-    {
-      "title": "일본, 독자 AI 개발 첫 성과...오픈AI 'GPT-OSS'·알리바바 '큐원3' 앞서",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=218634",
-      "pubDate": "2026-12-19T10:51:57.000Z",
-      "source": "AI타임스",
-      "category": "AI"
-    },
-    {
-      "title": "오픈AI, 공익법인 전환 후 첫 공익 영향 보고서 공개",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=218633",
-      "pubDate": "2026-12-19T10:40:23.000Z",
-      "source": "AI타임스",
-      "category": "AI"
-    },
-    {
-      "title": "[내면 지도 그리기] 47 Inner Mapping: 나를 찾는 지도",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=218628",
-      "pubDate": "2026-12-19T10:00:00.000Z",
-      "source": "AI타임스",
-      "category": "AI"
-    },
-    {
-      "title": "[AI카툰] Bob, Senior IT guy - 밥, 은행해킹에 대처하기",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=218627",
-      "pubDate": "2026-12-19T10:00:00.000Z",
-      "source": "AI타임스",
-      "category": "AI"
     }
   ]
 }
