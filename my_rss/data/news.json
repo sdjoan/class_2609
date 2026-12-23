@@ -1,7 +1,133 @@
 {
-  "lastUpdated": "2026-12-22T20:16:32.523Z",
+  "lastUpdated": "2026-12-23T01:59:46.105Z",
   "count": 500,
   "items": [
+    {
+      "title": "[AI리더의 서가] 데이터 중심 애플리케이션 설계(2판)",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218563",
+      "pubDate": "2026-12-23T09:00:00.000Z",
+      "source": "AI타임스",
+      "category": "AI"
+    },
+    {
+      "title": "[12월22일] AI가 27년 된 가설을 무너뜨린 뒤 컴퓨터과학계에서 벌어진 일",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218740",
+      "pubDate": "2026-12-23T07:00:00.000Z",
+      "source": "AI타임스",
+      "category": "AI"
+    },
+    {
+      "title": "“한 푼도 안 낸다고?”…서금원 찾은 청년에 ‘무료 실손보험’",
+      "link": "https://www.mk.co.kr/news/economy/12241059",
+      "pubDate": "2026-12-23T01:42:44.000Z",
+      "source": "매일경제 경제",
+      "category": "경제"
+    },
+    {
+      "title": "예비사장님 절반 “2027년 창업 미룬다”…2027 마이프차 트렌드 리포트 발간",
+      "link": "https://platum.kr/archives/301995?utm_source=rss&utm_medium=rss&utm_campaign=%25ec%2598%2588%25eb%25b9%2584%25ec%2582%25ac%25ec%259e%25a5%25eb%258b%2598-%25ec%25a0%2588%25eb%25b0%2598-2027%25eb%2585%2584-%25ec%25b0%25bd%25ec%2597%2585-%25eb%25af%25b8%25eb%25a3%25ac%25eb%258b%25a4-2027-%25eb%25a7%2588%25ec%259d%25b4%25ed%2594%2584%25ec%25b0%25a8-%25ed%258a%25b8%25eb%25a0%258c",
+      "pubDate": "2026-12-23T01:19:17.000Z",
+      "source": "플래텀",
+      "category": "창업"
+    },
+    {
+      "title": "[속보] 새마을금고→대구·마사회→경북·공항공사→충북",
+      "link": "https://www.mk.co.kr/news/economy/12241027",
+      "pubDate": "2026-12-23T01:06:44.000Z",
+      "source": "매일경제 경제",
+      "category": "경제"
+    },
+    {
+      "title": "크릿벤처스, AI 분야 투자 529억원…AI 밸류체인 전반으로 투자 확대",
+      "link": "https://platum.kr/archives/301986?utm_source=rss&utm_medium=rss&utm_campaign=%25ed%2581%25ac%25eb%25a6%25bf%25eb%25b2%25a4%25ec%25b2%2598%25ec%258a%25a4-ai-%25eb%25b6%2584%25ec%2595%25bc-%25ed%2588%25ac%25ec%259e%2590-529%25ec%2596%25b5%25ec%259b%2590-ai-%25eb%25b0%25b8%25eb%25a5%2598%25ec%25b2%25b4%25ec%259d%25b8-%25ec%25a0%2584%25eb%25b0%2598%25ec%259c%25bc%25eb%25a1%259c-%25ed%2588%25ac",
+      "pubDate": "2026-12-23T00:54:40.000Z",
+      "source": "플래텀",
+      "category": "창업"
+    },
+    {
+      "title": "더휴식, 메리어트 인터내셔널로부터 1,000만 달러 투자 유치",
+      "link": "https://platum.kr/archives/301983?utm_source=rss&utm_medium=rss&utm_campaign=%25eb%258d%2594%25ed%259c%25b4%25ec%258b%259d-%25eb%25a9%2594%25eb%25a6%25ac%25ec%2596%25b4%25ed%258a%25b8-%25ec%259d%25b8%25ed%2584%25b0%25eb%2582%25b4%25ec%2585%2594%25eb%2584%2590%25eb%25a1%259c%25eb%25b6%2580%25ed%2584%25b0-1000%25eb%25a7%258c-%25eb%258b%25ac%25eb%259f%25ac-%25ed%2588%25ac%25ec%259e%2590",
+      "pubDate": "2026-12-23T00:35:45.000Z",
+      "source": "플래텀",
+      "category": "창업"
+    },
+    {
+      "title": "Roblox is facing 200+ lawsuits. The FTC just filed another one.",
+      "link": "https://www.tubefilter.com/2026/12/22/roblox-ftc-lawsuit-child-safety/",
+      "pubDate": "2026-12-23T00:02:20.000Z",
+      "source": "Tubefilter",
+      "category": "수익화/크리에이터 이코노미"
+    },
+    {
+      "title": "카드도 계좌도 먹통 될라…“집에 현금 꼭 챙겨라” 섬뜩한 경고",
+      "link": "https://www.mk.co.kr/news/it/12240934",
+      "pubDate": "2026-12-22T23:48:31.000Z",
+      "source": "매일경제 경제",
+      "category": "경제"
+    },
+    {
+      "title": "Gen Z visits to movie theaters are up 35% since 2022, and TikTok is a big reason why",
+      "link": "https://www.tubefilter.com/2026/12/22/gen-z-movie-habits-tiktok-cinema-united/",
+      "pubDate": "2026-12-22T23:22:00.000Z",
+      "source": "Tubefilter",
+      "category": "수익화/크리에이터 이코노미"
+    },
+    {
+      "title": "중기부·산업부, 내년 R&D 지원사업에 8조5000억원 투입 - IT비즈뉴스",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBubTBuOW4tYzVKRmk5dWVoT1RocTNNSnFxVTU5WVJvbi1GRVptbTlkRUhLRjBnYnh5X0syRUp6TVNzQjgtLS1zNVRQbFNOM3BYN1dtNDBtaWotWUFDLVdDeV9FQmxiWEoxNFJNUA?oc=5",
+      "pubDate": "2026-12-22T23:00:00.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
+    },
+    {
+      "title": "국민소득 5만달러 시대 열리나…환율 1388.7원 밑돌면 돌파",
+      "link": "https://www.mk.co.kr/news/economy/12240877",
+      "pubDate": "2026-12-22T21:52:25.000Z",
+      "source": "매일경제 경제",
+      "category": "경제"
+    },
+    {
+      "title": "“로또 1등 됐는데 은행 가기 무섭네요”…이제 온라인 수령도 가능해진다",
+      "link": "https://www.mk.co.kr/news/economy/12240850",
+      "pubDate": "2026-12-22T21:12:07.000Z",
+      "source": "매일경제 경제",
+      "category": "경제"
+    },
+    {
+      "title": "Netflix gets physical by adding bodybuilder Jesse James West to its creator lineup",
+      "link": "https://www.tubefilter.com/2026/12/22/jesse-james-west-fitness-creator-netflix-deal/",
+      "pubDate": "2026-12-22T21:06:39.000Z",
+      "source": "Tubefilter",
+      "category": "수익화/크리에이터 이코노미"
+    },
+    {
+      "title": "“세금, 안 내고 버티면 되는 건가요?”…1만명 넘는 체납자, 7.2조 밀렸다",
+      "link": "https://www.mk.co.kr/news/economy/12240834",
+      "pubDate": "2026-12-22T20:48:23.000Z",
+      "source": "매일경제 경제",
+      "category": "경제"
+    },
+    {
+      "title": "“1억 이상 버는 친구, 열 명 중 한 명”…중장년 절반은 3천만원 못 번다",
+      "link": "https://www.mk.co.kr/news/economy/12240833",
+      "pubDate": "2026-12-22T20:47:22.000Z",
+      "source": "매일경제 경제",
+      "category": "경제"
+    },
+    {
+      "title": "“알바보다 못 번다” 위기의 자영업자들 … 이달에 꼭 챙겨야 할 혜택은",
+      "link": "https://www.mk.co.kr/news/economy/12240440",
+      "pubDate": "2026-12-22T20:00:00.000Z",
+      "source": "매일경제 경제",
+      "category": "경제"
+    },
+    {
+      "title": "신탁 전문가가 뜯어본 버핏의 유언장 … “한국선 절대 안 되는 게 있네” [버핏의 유언장②]",
+      "link": "https://www.mk.co.kr/news/economy/12240488",
+      "pubDate": "2026-12-22T20:00:00.000Z",
+      "source": "매일경제 경제",
+      "category": "경제"
+    },
     {
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
       "link": "https://openai.com/index/chatgpt-financial-services-updates",
@@ -334,6 +460,13 @@
     {
       "title": "광산구, 2027년 마을공동체 지원사업 참여팀 모집 - 일등방송",
       "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1QNkhqWnFXdm5mbWMwbERUTDRhV1VObFZaV1YtcmYtUmRVekxrZUJXRzh4YkljZVlLc0J1MXNuVDZSR1hZQ0E?oc=5",
+      "pubDate": "2026-12-22T09:07:00.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
+    },
+    {
+      "title": "광산구, 2027년 마을공동체 지원사업 참여팀 모집 - 일등방송",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1ETnFtYjRFaTVTZG9ac0E3VkdkdlQ5MmlUZHhDdkh5RVhBM3FfRUpYdDhZbExrMnhyQW1uMW5MZzdhcTBv?oc=5",
       "pubDate": "2026-12-22T09:07:00.000Z",
       "source": "Google 뉴스: 지원사업 공고/모집",
       "category": "정부지원정책"
@@ -3368,139 +3501,6 @@
       "pubDate": "2026-12-18T01:44:48.000Z",
       "source": "플래텀",
       "category": "창업"
-    },
-    {
-      "title": "원스토어, 주식회사 원 100% 자회사로…장현국 대표가 원스토어 대표 겸직",
-      "link": "https://platum.kr/archives/301605?utm_source=rss&utm_medium=rss&utm_campaign=%25ec%259b%2590%25ec%258a%25a4%25ed%2586%25a0%25ec%2596%25b4-%25ec%25a3%25bc%25ec%258b%259d%25ed%259a%258c%25ec%2582%25ac-%25ec%259b%2590-100-%25ec%259e%2590%25ed%259a%258c%25ec%2582%25ac%25eb%25a1%259c%25ec%259e%25a5%25ed%2598%2584%25ea%25b5%25ad-%25eb%258c%2580%25ed%2591%259c%25ea%25b0%2580-%25ec%259b%2590",
-      "pubDate": "2026-12-18T01:40:45.000Z",
-      "source": "플래텀",
-      "category": "창업"
-    },
-    {
-      "title": "직장인 영어 수업 10건 중 4건은 밤 8시~자정, 가장 많이 몰린 시간은 밤 10시",
-      "link": "https://platum.kr/archives/301601?utm_source=rss&utm_medium=rss&utm_campaign=%25ec%25a7%2581%25ec%259e%25a5%25ec%259d%25b8-%25ec%2598%2581%25ec%2596%25b4-%25ec%2588%2598%25ec%2597%2585-10%25ea%25b1%25b4-%25ec%25a4%2591-4%25ea%25b1%25b4%25ec%259d%2580-%25eb%25b0%25a4-8%25ec%258b%259c%25ec%259e%2590%25ec%25a0%2595-%25ea%25b0%2580%25ec%259e%25a5-%25eb%25a7%258e%25ec%259d%25b4-%25eb%25aa%25b0",
-      "pubDate": "2026-12-18T01:35:53.000Z",
-      "source": "플래텀",
-      "category": "창업"
-    },
-    {
-      "title": "어피닛 인도 금융 자회사 트루크레딧, 현지 거래소에 첫 상장 채권 발행",
-      "link": "https://platum.kr/archives/301600?utm_source=rss&utm_medium=rss&utm_campaign=%25ec%2596%25b4%25ed%2594%25bc%25eb%258b%259b-%25ec%259d%25b8%25eb%258f%2584-%25ea%25b8%2588%25ec%259c%25b5-%25ec%259e%2590%25ed%259a%258c%25ec%2582%25ac-%25ed%258a%25b8%25eb%25a3%25a8%25ed%2581%25ac%25eb%25a0%2588%25eb%2594%25a7-%25ed%2598%2584%25ec%25a7%2580-%25ea%25b1%25b0%25eb%259e%2598%25ec%2586%258c%25ec%2597%2590",
-      "pubDate": "2026-12-18T01:34:23.000Z",
-      "source": "플래텀",
-      "category": "창업"
-    },
-    {
-      "title": "일반정부 부채 1400조원 넘어…GDP 대비 부채 비율도 역대 최고 기록",
-      "link": "https://www.mk.co.kr/news/economy/12237584",
-      "pubDate": "2026-12-18T01:29:54.000Z",
-      "source": "매일경제 경제",
-      "category": "경제"
-    },
-    {
-      "title": "[스타트업 모닝커피 1462회] 빌드코퍼레이션, 건설기계 임대 견적과 거래 관리",
-      "link": "https://platum.kr/archives/301593?utm_source=rss&utm_medium=rss&utm_campaign=%25ec%258a%25a4%25ed%2583%2580%25ed%258a%25b8%25ec%2597%2585-%25eb%25aa%25a8%25eb%258b%259d%25ec%25bb%25a4%25ed%2594%25bc-1462%25ed%259a%258c-%25eb%25b9%258c%25eb%2593%259c%25ec%25bd%2594%25ed%258d%25bc%25eb%25a0%2588%25ec%259d%25b4%25ec%2585%2598-%25ea%25b1%25b4%25ec%2584%25a4%25ea%25b8%25b0%25ea%25b3%2584",
-      "pubDate": "2026-12-18T01:29:33.000Z",
-      "source": "플래텀",
-      "category": "창업"
-    },
-    {
-      "title": "아프리카 3개국서 협약·시범 도입 성과, 뉴지엄랩 한-아프리카 스타트업 경진대회 1위",
-      "link": "https://platum.kr/archives/301587?utm_source=rss&utm_medium=rss&utm_campaign=%25ec%2595%2584%25ed%2594%2584%25eb%25a6%25ac%25ec%25b9%25b4-3%25ea%25b0%259c%25ea%25b5%25ad%25ec%2584%259c-%25ed%2598%2591%25ec%2595%25bd%25c2%25b7%25ec%258b%259c%25eb%25b2%2594-%25eb%258f%2584%25ec%259e%2585-%25ec%2584%25b1%25ea%25b3%25bc-%25eb%2589%25b4%25ec%25a7%2580%25ec%2597%2584%25eb%259e%25a9-%25ed%2595%259c",
-      "pubDate": "2026-12-18T01:24:26.000Z",
-      "source": "플래텀",
-      "category": "창업"
-    },
-    {
-      "title": "신발 제조 AI 크리스틴컴퍼니, 150억 원 시리즈B 유치…라쿠텐 캐피탈 주도",
-      "link": "https://platum.kr/archives/301586?utm_source=rss&utm_medium=rss&utm_campaign=%25ec%258b%25a0%25eb%25b0%259c-%25ec%25a0%259c%25ec%25a1%25b0-ai-%25ed%2581%25ac%25eb%25a6%25ac%25ec%258a%25a4%25ed%258b%25b4%25ec%25bb%25b4%25ed%258d%25bc%25eb%258b%2588-150%25ec%2596%25b5-%25ec%259b%2590-%25ec%258b%259c%25eb%25a6%25ac%25ec%25a6%2588b-%25ec%259c%25a0%25ec%25b9%2598%25eb%259d%25bc",
-      "pubDate": "2026-12-18T01:13:41.000Z",
-      "source": "플래텀",
-      "category": "창업"
-    },
-    {
-      "title": "교보생명, 퇴직연금 보험업계 최우수사업자 선정",
-      "link": "https://www.mk.co.kr/news/economy/12237556",
-      "pubDate": "2026-12-18T01:12:44.000Z",
-      "source": "매일경제 경제",
-      "category": "경제"
-    },
-    {
-      "title": "주담대 보름 만에 1.4조 늘었다…아파트 중도금·잔금 ‘집단대출’ 몰려",
-      "link": "https://www.mk.co.kr/news/economy/12237549",
-      "pubDate": "2026-12-18T01:07:26.000Z",
-      "source": "매일경제 경제",
-      "category": "경제"
-    },
-    {
-      "title": "‘우리 병원만 이런가’, 같은 진료과 흐름과 겹쳐 보는 개원의 경영 화면",
-      "link": "https://platum.kr/archives/301579?utm_source=rss&utm_medium=rss&utm_campaign=%25ec%259a%25b0%25eb%25a6%25ac-%25eb%25b3%2591%25ec%259b%2590%25eb%25a7%258c-%25ec%259d%25b4%25eb%259f%25b0%25ea%25b0%2580-%25ea%25b0%2599%25ec%259d%2580-%25ec%25a7%2584%25eb%25a3%258c%25ea%25b3%25bc-%25ed%259d%2590%25eb%25a6%2584%25ea%25b3%25bc-%25ea%25b2%25b9%25ec%25b3%2590-%25eb%25b3%25b4%25eb%258a%2594",
-      "pubDate": "2026-12-18T01:01:47.000Z",
-      "source": "플래텀",
-      "category": "창업"
-    },
-    {
-      "title": "한 스마트폰으로 두 사람 대화를 통역, 클로드 실시간 통역 베타 출시",
-      "link": "https://platum.kr/archives/301574?utm_source=rss&utm_medium=rss&utm_campaign=%25ed%2595%259c-%25ec%258a%25a4%25eb%25a7%2588%25ed%258a%25b8%25ed%258f%25b0%25ec%259c%25bc%25eb%25a1%259c-%25eb%2591%2590-%25ec%2582%25ac%25eb%259e%258c-%25eb%258c%2580%25ed%2599%2594%25eb%25a5%25bc-%25ed%2586%25b5%25ec%2597%25ad-%25ed%2581%25b4%25eb%25a1%259c%25eb%2593%259c-%25ec%258b%25a4%25ec%258b%259c%25ea%25b0%2584",
-      "pubDate": "2026-12-18T00:56:39.000Z",
-      "source": "플래텀",
-      "category": "창업"
-    },
-    {
-      "title": "‘퇴마록’ 만든 제작 기술, 핵심 특허 9건 가치 123억 원으로 평가",
-      "link": "https://platum.kr/archives/301571?utm_source=rss&utm_medium=rss&utm_campaign=%25ed%2587%25b4%25eb%25a7%2588%25eb%25a1%259d-%25eb%25a7%258c%25eb%2593%25a0-%25ec%25a0%259c%25ec%259e%2591-%25ea%25b8%25b0%25ec%2588%25a0-%25ed%2595%25b5%25ec%258b%25ac-%25ed%258a%25b9%25ed%2597%2588-9%25ea%25b1%25b4-%25ea%25b0%2580%25ec%25b9%2598-123%25ec%2596%25b5-%25ec%259b%2590%25ec%259c%25bc%25eb%25a1%259c",
-      "pubDate": "2026-12-18T00:50:28.000Z",
-      "source": "플래텀",
-      "category": "창업"
-    },
-    {
-      "title": "스포츠 선케어 브랜드 ‘썸머홀릭’ 운영사 썸머유니버스, 씨엔티테크서 투자 유치",
-      "link": "https://platum.kr/archives/301568?utm_source=rss&utm_medium=rss&utm_campaign=%25ec%258a%25a4%25ed%258f%25ac%25ec%25b8%25a0-%25ec%2584%25a0%25ec%25bc%2580%25ec%2596%25b4-%25eb%25b8%258c%25eb%259e%259c%25eb%2593%259c-%25ec%258d%25b8%25eb%25a8%25b8%25ed%2599%2580%25eb%25a6%25ad-%25ec%259a%25b4%25ec%2598%2581%25ec%2582%25ac-%25ec%258d%25b8%25eb%25a8%25b8%25ec%259c%25a0%25eb%258b%2588%25eb%25b2%2584",
-      "pubDate": "2026-12-18T00:37:42.000Z",
-      "source": "플래텀",
-      "category": "창업"
-    },
-    {
-      "title": "[정부지원사업] 산업통상부, 사업재편 지원사업 참여기업 모집… 2027년 1월 14일까지 신청 - CEO Economy",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1WUmdsUlNoRmtZVlhrcnc3ZHN1bkJnNzFyM1JmR1R6YUxUeTNsbTFrbTFwYUcxSk9DX3YxQ3BTdE1GeTZHOU9XSmQxTnNNbi1vaE1TcGlRUmZHM3ctaldOd3hqQXA5VG1mTlhmMzJWMGxXdlZaVnc?oc=5",
-      "pubDate": "2026-12-18T00:35:33.000Z",
-      "source": "Google 뉴스: 지원사업 공고/모집",
-      "category": "정부지원정책"
-    },
-    {
-      "title": "[지원사업 공고] 12월 16~18일 새 정부 지원사업 공고 20건… 경영 7건·기술 6건 - CEO Economy",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9TYXRrREdMMHRoMDZWV05BVFF3STBKc0ZHMU5iNndfdEo3T0RWNGlqQlE4R0p6YkJmNmxPVVpFb0JrQmEwUGNEcEJ6ZjdseFUwY3ptbzB1b1B1TmRnMGpMcFRR?oc=5",
-      "pubDate": "2026-12-18T00:35:10.000Z",
-      "source": "Google 뉴스: 지원사업 공고/모집",
-      "category": "정부지원정책"
-    },
-    {
-      "title": "AI가 만든 곡 중 ‘쓸 만한 곡’만 골라 공급…제이슨뮤직랩, 씨엔티테크서 투자 유치",
-      "link": "https://platum.kr/archives/301567?utm_source=rss&utm_medium=rss&utm_campaign=ai%25ea%25b0%2580-%25eb%25a7%258c%25eb%2593%25a0-%25ea%25b3%25a1-%25ec%25a4%2591-%25ec%2593%25b8-%25eb%25a7%258c%25ed%2595%259c-%25ea%25b3%25a1%25eb%25a7%258c-%25ea%25b3%25a8%25eb%259d%25bc-%25ea%25b3%25b5%25ea%25b8%2589%25ec%25a0%259c%25ec%259d%25b4%25ec%258a%25a8%25eb%25ae%25a4%25ec%25a7%2581",
-      "pubDate": "2026-12-18T00:32:02.000Z",
-      "source": "플래텀",
-      "category": "창업"
-    },
-    {
-      "title": "소진공, “소상공인 사회 기여 가치는 연간 971조 원”",
-      "link": "https://www.mk.co.kr/news/economy/12237492",
-      "pubDate": "2026-12-18T00:26:25.000Z",
-      "source": "매일경제 경제",
-      "category": "경제"
-    },
-    {
-      "title": "Tamara Joseph publishes 34-page document about the Ethan Klein affair, as he returns to H3 Podcast’s YouTube channel alone",
-      "link": "https://www.tubefilter.com/2026/12/17/tamara-joseph-ethan-klein-h3h3productions-hila-klein-h3-podcast-affair/",
-      "pubDate": "2026-12-18T00:14:16.000Z",
-      "source": "Tubefilter",
-      "category": "수익화/크리에이터 이코노미"
-    },
-    {
-      "title": "As sponsored post rates rose in 2026, the biggest creators got the biggest raises",
-      "link": "https://www.tubefilter.com/2026/12/17/sponsored-post-rates-influencer-marketing-upfluence/",
-      "pubDate": "2026-12-18T00:11:58.000Z",
-      "source": "Tubefilter",
-      "category": "수익화/크리에이터 이코노미"
     }
   ]
 }
