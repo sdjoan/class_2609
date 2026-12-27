@@ -1,7 +1,98 @@
 {
-  "lastUpdated": "2026-12-27T04:57:11.785Z",
+  "lastUpdated": "2026-12-27T12:52:20.759Z",
   "count": 500,
   "items": [
+    {
+      "title": "클로드, 하네스 스스로 고쳐 성능 향상...AI 7종 모두 자기개선 성공",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218905",
+      "pubDate": "2026-12-27T19:47:27.000Z",
+      "source": "AI타임스",
+      "category": "AI"
+    },
+    {
+      "title": "가와사키 CEO \"공장 양산용 휴머노이드 경쟁은 거의 무의미\"",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218904",
+      "pubDate": "2026-12-27T19:20:02.000Z",
+      "source": "AI타임스",
+      "category": "AI"
+    },
+    {
+      "title": "EU 독자 AI '유로파' 수개월 내 공개...미중 최첨단 모델 경쟁 도전",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218903",
+      "pubDate": "2026-12-27T18:46:39.000Z",
+      "source": "AI타임스",
+      "category": "AI"
+    },
+    {
+      "title": "[AI 모델 신작] 텐센트의 업무용 오픈 모델·이미지 레이어 분리 AI 등 6종",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218901",
+      "pubDate": "2026-12-27T18:13:12.000Z",
+      "source": "AI타임스",
+      "category": "AI"
+    },
+    {
+      "title": "한국딥러닝 \"제조 AX의 해답은 OCR 넘어 데이터를 이해하는 AI\"",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218724",
+      "pubDate": "2026-12-27T17:43:00.000Z",
+      "source": "AI타임스",
+      "category": "AI"
+    },
+    {
+      "title": "엔비디아, 코딩 AI로 'GPT-에이다' 영상 재현...3D 제작 도구 공개",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218894",
+      "pubDate": "2026-12-27T17:34:17.000Z",
+      "source": "AI타임스",
+      "category": "AI"
+    },
+    {
+      "title": "AI 챗봇, 환자가 반박하자 의료 조언 번복...83%서 위험한 답변",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218892",
+      "pubDate": "2026-12-27T17:11:23.000Z",
+      "source": "AI타임스",
+      "category": "AI"
+    },
+    {
+      "title": "AI가 만들어낸 가짜 논문 인용 급증...동료 평가도 절반 가까이 놓쳐",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218895",
+      "pubDate": "2026-12-27T16:52:01.000Z",
+      "source": "AI타임스",
+      "category": "AI"
+    },
+    {
+      "title": "하버드·스탠퍼드 연구진, 클로드 생물학 가설 비판...\"시간 낭비\"",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218898",
+      "pubDate": "2026-12-27T16:37:10.000Z",
+      "source": "AI타임스",
+      "category": "AI"
+    },
+    {
+      "title": "테슬라, '그록' 음성 제어 FSD로 확대...목적지 말하면 주행 시작",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218900",
+      "pubDate": "2026-12-27T16:07:58.000Z",
+      "source": "AI타임스",
+      "category": "AI"
+    },
+    {
+      "title": "SK하이닉스, 7세대 HBM4E 8단 조기 양산...삼성 추격에 대응",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218902",
+      "pubDate": "2026-12-27T16:05:00.000Z",
+      "source": "AI타임스",
+      "category": "AI"
+    },
+    {
+      "title": "중국, AI 학습·추론용 데이터 규정 마련 속도...이용·보상 기준 구체화",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218897",
+      "pubDate": "2026-12-27T15:24:14.000Z",
+      "source": "AI타임스",
+      "category": "AI"
+    },
+    {
+      "title": "李대통령, 한은 노조위원장 발언에 “세종 이전 이유 스스로 밝혀” 직격",
+      "link": "https://www.mk.co.kr/news/economy/12243798",
+      "pubDate": "2026-12-27T11:31:48.000Z",
+      "source": "매일경제 경제",
+      "category": "경제"
+    },
     {
       "title": "수츠케버의 SSI, 첫 상용화 준비 정황...미국·유럽에 상표 출원",
       "link": "https://www.aitimes.com/news/articleView.html?idxno=218899",
@@ -22,6 +113,83 @@
       "pubDate": "2026-12-27T09:02:00.000Z",
       "source": "AI타임스",
       "category": "AI"
+    },
+    {
+      "title": "“300만원 벌면 82만원이 사회보험료”…20년뒤 한국서 벌어질 일",
+      "link": "https://www.mk.co.kr/news/economy/12243750",
+      "pubDate": "2026-12-27T08:23:46.000Z",
+      "source": "매일경제 경제",
+      "category": "경제"
+    },
+    {
+      "title": "[2027 신년기획] 밸류업·稅혜택이 日증시 7배 키웠다",
+      "link": "https://www.mk.co.kr/news/economy/12243741",
+      "pubDate": "2026-12-27T08:19:21.000Z",
+      "source": "매일경제 경제",
+      "category": "경제"
+    },
+    {
+      "title": "[포토] 하나금융, 발달장애인 자립 위한 '사랑하나 갤러리 카페' 오픈",
+      "link": "https://www.mk.co.kr/news/economy/12243738",
+      "pubDate": "2026-12-27T08:18:00.000Z",
+      "source": "매일경제 경제",
+      "category": "경제"
+    },
+    {
+      "title": "\"2045년 일할 사람 없는 韓 … 월급 27.5%가 사회보험료\"",
+      "link": "https://www.mk.co.kr/news/economy/12243737",
+      "pubDate": "2026-12-27T08:17:59.000Z",
+      "source": "매일경제 경제",
+      "category": "경제"
+    },
+    {
+      "title": "한은 \"내년 물가 상당기간 2% 웃돌것\"",
+      "link": "https://www.mk.co.kr/news/economy/12243735",
+      "pubDate": "2026-12-27T08:17:58.000Z",
+      "source": "매일경제 경제",
+      "category": "경제"
+    },
+    {
+      "title": "[표] 외국환율고시표",
+      "link": "https://www.mk.co.kr/news/economy/12243733",
+      "pubDate": "2026-12-27T08:17:57.000Z",
+      "source": "매일경제 경제",
+      "category": "경제"
+    },
+    {
+      "title": "KB금융 \"올해 생산적 금융 1.5배 달성\"",
+      "link": "https://www.mk.co.kr/news/economy/12243734",
+      "pubDate": "2026-12-27T08:17:57.000Z",
+      "source": "매일경제 경제",
+      "category": "경제"
+    },
+    {
+      "title": "대미투자 1호에 남부발전 파견 추진 … 韓기업 일감 챙긴다",
+      "link": "https://www.mk.co.kr/news/economy/12243614",
+      "pubDate": "2026-12-27T07:30:27.000Z",
+      "source": "매일경제 경제",
+      "category": "경제"
+    },
+    {
+      "title": "강남은 지금 ‘증여의 시간’ … 집값 20억 빠졌다면 세금 10억 줄어",
+      "link": "https://www.mk.co.kr/news/realestate/12243546",
+      "pubDate": "2026-12-27T07:30:00.000Z",
+      "source": "매일경제 경제",
+      "category": "경제"
+    },
+    {
+      "title": "전남광주통합특별시, 마을학교 65곳 안팎 모집…7억원 지원 - 더파워",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5QQ1d5MndiQ2F0enRhVy1wb0dmbGdRelJ0ZWhfWGtVTEstNGE3TzNsdFJCVk1BVGxOejNPbE5GMEdxV0pMbDBrNGpIMjVEdi1SV1JhSjNCZ0NYb3hxZ1BydERuUndWUTJmYjZibFJFckQ2OHE2ZHBTTFlNY3hmdw?oc=5",
+      "pubDate": "2026-12-27T06:39:01.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
+    },
+    {
+      "title": "조국 “한은은 ‘서울’은행 아니다”…공공기관 떠난 자리엔 임대주택 등 제안",
+      "link": "https://www.mk.co.kr/news/politics/12243528",
+      "pubDate": "2026-12-27T05:13:23.000Z",
+      "source": "매일경제 경제",
+      "category": "경제"
     },
     {
       "title": "“94만 교직원 노후 문제인데”…91조 굴리는 공제회 지방이전 반발하는 이유",
@@ -48,6 +216,20 @@
       "title": "기후부, 70억 원 규모 녹색기술 해외 실증사업 참여기업 모집 - BBS불교방송",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9tcURKNEtZdE9PQkNOSUhzMmhhT0pSaU1NWEpRYzVRTjlPRlZzTDEyalo0VWt5R2R5TWx1QmR3X3NaTUtPLXF4c2kwenNHeUpWU3NjNVlzclBoYXZ5ZzhvWE1mazJSMnpPUHlB?oc=5",
       "pubDate": "2026-12-27T03:00:00.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
+    },
+    {
+      "title": "기후부, 녹색기술 해외 현지실증 지원 과제 모집..70억원 규모 - 브레이크뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBxVUxkUUJEdGFuNWs2d3pGMjFpMHQ1Yk9WR3hOWXhCOGZsVEh0aFpGYVBIeWgteXlfZlVkMm5YQTNMUQ?oc=5",
+      "pubDate": "2026-12-27T02:34:00.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
+    },
+    {
+      "title": "전북자치도, 공동영농 확산지원 사업 참여 농업법인·농협 모집...내년 1월 14일까지 - 전북도민일보",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBxem5DMjdSWTRYMk5qOHpKdmlIblItbVc0MHljOWttSHBVak5pVVRZRlVrQ1QtcE1hTVBRR0NkbnZ5Q3Bsc3c5bU1xSF9Pbm5lWEpPc0thaUhyeFdZRUJoczdHSnQxZ3R2WHpj?oc=5",
+      "pubDate": "2026-12-27T02:28:00.000Z",
       "source": "Google 뉴스: 지원사업 공고/모집",
       "category": "정부지원정책"
     },
@@ -206,6 +388,13 @@
       "category": "AI"
     },
     {
+      "title": "스마트공장 2027, 1월 6일 전 사업 고르기 - 브런치",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE41aXl2ZVFDVFJsUERCaUxfanV2UkczUVFGS3RvWmFNTUU4R2l0WnVVNW1xWjRERFV3T3NELUplLUxfYzlVaVgyb1BseVFGZw?oc=5",
+      "pubDate": "2026-12-26T11:26:11.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
+    },
+    {
       "title": "유니트리, 무술·춤 넘어 자동차 부품 공장 진출...산업용 시장 공략",
       "link": "https://www.aitimes.com/news/articleView.html?idxno=218879",
       "pubDate": "2026-12-26T11:06:03.000Z",
@@ -237,6 +426,13 @@
       "title": "입찰공고 읽기(2018년 지식재산 활용전략 지원사업(3차 13과제)) - 한국발명진흥회",
       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNeFNIZHdRZ1UzV3V0WnBjS09fbEd2Q2RIdFh0MGFkTVBRUkdhZXFyM1AyZWpURDg3b0hLcm4zeXc3UXZuVHJlYmdqMGRscWZjbkczRVBKd3lCNVJSemhYZFVOZnh2STBPUXRIT1VkWWtzODBqS1hUcng3ZWo5SFpJLVFUYTh6TzdrUFlybkw5UDFHNERJdFBfc0VreHo2M2xjWEhTSHlQWmhSalpNb09sMTZyWW96NjRSMXZrUEdtOUVmdUFVeTV4WU0wOThHMG12ZDBDZnpNVlY4UQ?oc=5",
       "pubDate": "2026-12-26T09:51:39.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
+    },
+    {
+      "title": "입찰공고 읽기(2018년 지식재산 활용전략 지원사업(3차 12과제)) - 한국발명진흥회",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVzgxeGxydnNwTlRRcmU5LXJVVFdYbDJZbE1lU0tpazhMTHBBRzItUUhXZVRmemc0ZU5zeWZpeG41ZGpfVV8zQmMtSGdYVGVOa0tMNW0xaWEwakc3ZEdjX0pvYjliVnU1STZ4a3o1bndJenVkMzFYM0N5Mk9RUC1UU05vVUxtdjY3VkZRejhibW9VVlByNXN3cjBicWQtUk1CelBMTzl0cE5NOXdrNVZxWFZ3ZVQ5NndWbjVfcFRza0xsTTl5RWJsQnFVVTU0NHYwczgxSXpGczI2Zw?oc=5",
+      "pubDate": "2026-12-26T08:28:06.000Z",
       "source": "Google 뉴스: 지원사업 공고/모집",
       "category": "정부지원정책"
     },
@@ -2824,13 +3020,6 @@
       "category": "AI"
     },
     {
-      "title": "스마트공장 2027, 1월 6일 전 사업 고르기 - 브런치",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE41aXl2ZVFDVFJsUERCaUxfanV2UkczUVFGS3RvWmFNTUU4R2l0WnVVNW1xWjRERFV3T3NELUplLUxfYzlVaVgyb1BseVFGZw?oc=5",
-      "pubDate": "2026-12-22T15:00:27.000Z",
-      "source": "Google 뉴스: 지원사업 공고/모집",
-      "category": "정부지원정책"
-    },
-    {
       "title": "머스크·스페이스X, 미국 어린이 920만명에게 주식 2주씩 기부",
       "link": "https://www.aitimes.com/news/articleView.html?idxno=218750",
       "pubDate": "2026-12-22T14:45:00.000Z",
@@ -3312,195 +3501,6 @@
       "pubDate": "2026-12-22T05:31:49.000Z",
       "source": "플래텀",
       "category": "창업"
-    },
-    {
-      "title": "제주시, 공동주택 정비 지원사업 신청 단지 모집 - 연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ROG94UW03UjNpc2ZPeVYzRGtKb0FNcHozbUI5WmhERVdvUjhaQmdFaDdtZ3VpdzVkNG9lUndQb2tSTWNFQ25jRktJX3Z2Qk55WlFPN2J1aEpBNmPSAWBBVV95cUxQbXcxbkp2dVhJZS14bndxWkhlcGpVQzdRQ2tFS2ZLa2dqYXBBQmwyTHFKZ3Vha1JIOU9MdVJzZjRwRjZGQ2x0VEt1UmU3SkxCbnZrcjhKZ3g1QW85LU9MYTY?oc=5",
-      "pubDate": "2026-12-22T05:31:05.000Z",
-      "source": "Google 뉴스: 지원사업 공고/모집",
-      "category": "정부지원정책"
-    },
-    {
-      "title": "중기부·산업부, 27년 R&D에 역대 최대 8.5조 투입…지분투자 R&D 펀드 신설 - 와우테일",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBKdk5qeHhCdDRUWDd3cUdRemRrRzNybG41X2pYUWxGRWdjSFdjaXJISmRIS2sxTi1fVWpVMHJWOElSVkMyOHpPOE5uNlBva00?oc=5",
-      "pubDate": "2026-12-22T05:12:12.000Z",
-      "source": "Google 뉴스: 지원사업 공고/모집",
-      "category": "정부지원정책"
-    },
-    {
-      "title": "재외공관 중소기업 수출 지원, K-뷰티 이어 AI·바이오헬스로 확대 검토",
-      "link": "https://platum.kr/archives/301881?utm_source=rss&utm_medium=rss&utm_campaign=%25ec%259e%25ac%25ec%2599%25b8%25ea%25b3%25b5%25ea%25b4%2580-%25ec%25a4%2591%25ec%2586%258c%25ea%25b8%25b0%25ec%2597%2585-%25ec%2588%2598%25ec%25b6%259c-%25ec%25a7%2580%25ec%259b%2590-k-%25eb%25b7%25b0%25ed%258b%25b0-%25ec%259d%25b4%25ec%2596%25b4-ai%25c2%25b7%25eb%25b0%2594%25ec%259d%25b4%25ec%2598%25a4%25ed%2597%25ac",
-      "pubDate": "2026-12-22T05:08:49.000Z",
-      "source": "플래텀",
-      "category": "창업"
-    },
-    {
-      "title": "산업 현장 지식 배우는 AI 만드는 인포시즈, 2028년 상장 추진",
-      "link": "https://platum.kr/archives/301878?utm_source=rss&utm_medium=rss&utm_campaign=%25ec%2582%25b0%25ec%2597%2585-%25ed%2598%2584%25ec%259e%25a5-%25ec%25a7%2580%25ec%258b%259d-%25eb%25b0%25b0%25ec%259a%25b0%25eb%258a%2594-ai-%25eb%25a7%258c%25eb%2593%259c%25eb%258a%2594-%25ec%259d%25b8%25ed%258f%25ac%25ec%258b%259c%25ec%25a6%2588-2028%25eb%2585%2584-%25ec%2583%2581%25ec%259e%25a5-%25ec%25b6%2594",
-      "pubDate": "2026-12-22T05:05:20.000Z",
-      "source": "플래텀",
-      "category": "창업"
-    },
-    {
-      "title": "중기부·산업부, 2027년 기업 R&D 8.5조원 지원…12월 23일 통합공고 - 유스연합",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE03Q25MYXZudUZIM3lIV3BCaGZ5UE5RZVJQMnBoNGFxbFdWZ29pWXZ4T3FiYVMzaVVrWndYazZJRGRqckdQc0h3VXl2Z1l1bUY4NnJR?oc=5",
-      "pubDate": "2026-12-22T04:53:46.000Z",
-      "source": "Google 뉴스: 지원사업 공고/모집",
-      "category": "정부지원정책"
-    },
-    {
-      "title": "공유 킥보드·자전거 ‘지쿠’ 월 탑승자 100만 명 넘었다, 셋 중 한 명은 올해 가입",
-      "link": "https://platum.kr/archives/301871?utm_source=rss&utm_medium=rss&utm_campaign=%25ea%25b3%25b5%25ec%259c%25a0-%25ed%2582%25a5%25eb%25b3%25b4%25eb%2593%259c%25c2%25b7%25ec%259e%2590%25ec%25a0%2584%25ea%25b1%25b0-%25ec%25a7%2580%25ec%25bf%25a0-%25ec%259b%2594-%25ed%2583%2591%25ec%258a%25b9%25ec%259e%2590-100%25eb%25a7%258c-%25eb%25aa%2585-%25eb%2584%2598%25ec%2597%2588%25eb%258b%25a4",
-      "pubDate": "2026-12-22T04:50:40.000Z",
-      "source": "플래텀",
-      "category": "창업"
-    },
-    {
-      "title": "커피값을 디지털 토큰으로, 신한카드·람다256 카페서 결제·환불 시험",
-      "link": "https://platum.kr/archives/301874?utm_source=rss&utm_medium=rss&utm_campaign=%25ec%25bb%25a4%25ed%2594%25bc%25ea%25b0%2592%25ec%259d%2584-%25eb%2594%2594%25ec%25a7%2580%25ed%2584%25b8-%25ed%2586%25a0%25ed%2581%25b0%25ec%259c%25bc%25eb%25a1%259c-%25ec%258b%25a0%25ed%2595%259c%25ec%25b9%25b4%25eb%2593%259c%25c2%25b7%25eb%259e%258c%25eb%258b%25a4256-%25ec%2582%25ac%25eb%2582%25b4-%25ec%25b9%25b4",
-      "pubDate": "2026-12-22T04:50:16.000Z",
-      "source": "플래텀",
-      "category": "창업"
-    },
-    {
-      "title": "더인벤션랩, 오픈이노베이션 매출 86% 늘어…참여 스타트업에 217억 원 연계",
-      "link": "https://platum.kr/archives/301867?utm_source=rss&utm_medium=rss&utm_campaign=%25eb%258d%2594%25ec%259d%25b8%25eb%25b2%25a4%25ec%2585%2598%25eb%259e%25a9-%25ec%2598%25a4%25ed%2594%2588%25ec%259d%25b4%25eb%2585%25b8%25eb%25b2%25a0%25ec%259d%25b4%25ec%2585%2598-%25eb%25a7%25a4%25ec%25b6%259c-86-%25eb%258a%2598%25ec%2596%25b4%25ec%25b0%25b8%25ec%2597%25ac-%25ec%258a%25a4%25ed%2583%2580",
-      "pubDate": "2026-12-22T04:44:03.000Z",
-      "source": "플래텀",
-      "category": "창업"
-    },
-    {
-      "title": "AI 시대 국내 일자리 명암...수혜 직종도 20대 후반 고용 10% 감소",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=218725",
-      "pubDate": "2026-12-22T04:42:21.000Z",
-      "source": "AI타임스",
-      "category": "AI"
-    },
-    {
-      "title": "부모가 육아 AI에 가장 많이 묻는 시간은 밤 11시, 마미톡 ‘톡톡이’ 질문 70만 건",
-      "link": "https://platum.kr/archives/301864?utm_source=rss&utm_medium=rss&utm_campaign=%25eb%25b6%2580%25eb%25aa%25a8%25ea%25b0%2580-%25ec%259c%25a1%25ec%2595%2584-ai%25ec%2597%2590-%25ea%25b0%2580%25ec%259e%25a5-%25eb%25a7%258e%25ec%259d%25b4-%25eb%25ac%25bb%25eb%258a%2594-%25ec%258b%259c%25ea%25b0%2584%25ec%259d%2580-%25eb%25b0%25a4-11%25ec%258b%259c-%25eb%25a7%2588%25eb%25af%25b8%25ed%2586%25a1",
-      "pubDate": "2026-12-22T04:41:42.000Z",
-      "source": "플래텀",
-      "category": "창업"
-    },
-    {
-      "title": "창업 초기 공공 투자 받은 다비오, 10년 만에 코스닥 상장",
-      "link": "https://platum.kr/archives/301858?utm_source=rss&utm_medium=rss&utm_campaign=%25ec%25b0%25bd%25ec%2597%2585-%25ec%25b4%2588%25ea%25b8%25b0-%25ea%25b3%25b5%25ea%25b3%25b5-%25ed%2588%25ac%25ec%259e%2590-%25eb%25b0%259b%25ec%259d%2580-%25eb%258b%25a4%25eb%25b9%2584%25ec%2598%25a4-10%25eb%2585%2584-%25eb%25a7%258c%25ec%2597%2590-%25ec%25bd%2594%25ec%258a%25a4%25eb%258b%25a5-%25ec%2583%2581",
-      "pubDate": "2026-12-22T04:40:41.000Z",
-      "source": "플래텀",
-      "category": "창업"
-    },
-    {
-      "title": "무신사 앱 쓰는 10명 중 4명, 올리브영 앱도 쓴다",
-      "link": "https://platum.kr/archives/301855?utm_source=rss&utm_medium=rss&utm_campaign=%25eb%25ac%25b4%25ec%258b%25a0%25ec%2582%25ac-%25ec%2595%25b1-%25ec%2593%25b0%25eb%258a%2594-10%25eb%25aa%2585-%25ec%25a4%2591-4%25eb%25aa%2585-%25ec%2598%25ac%25eb%25a6%25ac%25eb%25b8%258c%25ec%2598%2581-%25ec%2595%25b1%25eb%258f%2584-%25ec%2593%25b4%25eb%258b%25a4",
-      "pubDate": "2026-12-22T04:36:40.000Z",
-      "source": "플래텀",
-      "category": "창업"
-    },
-    {
-      "title": "“치료 받은 적은 없는데?”…건강검진 의심 소견 숨기면 보험금 못 받을 수도",
-      "link": "https://www.mk.co.kr/news/economy/12240213",
-      "pubDate": "2026-12-22T04:36:35.000Z",
-      "source": "매일경제 경제",
-      "category": "경제"
-    },
-    {
-      "title": "영상 안 보고 답 찍는 AI 막는다, 파일러 ICLR에 영상 이해 논문 3편",
-      "link": "https://platum.kr/archives/301852?utm_source=rss&utm_medium=rss&utm_campaign=%25ec%2598%2581%25ec%2583%2581-%25ec%2595%2588-%25eb%25b3%25b4%25ea%25b3%25a0-%25eb%258b%25b5-%25ec%25b0%258d%25eb%258a%2594-ai-%25eb%25a7%2589%25eb%258a%2594%25eb%258b%25a4-%25ed%258c%258c%25ec%259d%25bc%25eb%259f%25ac-iclr%25ec%2597%2590-%25ec%2598%2581%25ec%2583%2581-%25ec%259d%25b4%25ed%2595%25b4-%25eb%2585%25bc",
-      "pubDate": "2026-12-22T04:34:20.000Z",
-      "source": "플래텀",
-      "category": "창업"
-    },
-    {
-      "title": "섞인 노래와 목소리를 따로 떼어낸다, 마인드로직 음성 AI ‘듀에타’ 출시",
-      "link": "https://platum.kr/archives/301851?utm_source=rss&utm_medium=rss&utm_campaign=%25ec%2584%259e%25ec%259d%25b8-%25eb%2585%25b8%25eb%259e%2598%25ec%2599%2580-%25eb%25aa%25a9%25ec%2586%258c%25eb%25a6%25ac%25eb%25a5%25bc-%25eb%2594%25b0%25eb%25a1%259c-%25eb%2596%25bc%25ec%2596%25b4%25eb%2582%25b8%25eb%258b%25a4-%25eb%25a7%2588%25ec%259d%25b8%25eb%2593%259c%25eb%25a1%259c%25ec%25a7%2581-%25ec%259d%258c",
-      "pubDate": "2026-12-22T04:30:28.000Z",
-      "source": "플래텀",
-      "category": "창업"
-    },
-    {
-      "title": "이미지 검수하는 직원의 눈까지 배우는 AI, 엔엑스엔랩스 LVMH 브랜드와 기술 검증",
-      "link": "https://platum.kr/archives/301846?utm_source=rss&utm_medium=rss&utm_campaign=%25ec%259d%25b4%25eb%25af%25b8%25ec%25a7%2580-%25ea%25b2%2580%25ec%2588%2598%25ed%2595%2598%25eb%258a%2594-%25ec%25a7%2581%25ec%259b%2590%25ec%259d%2598-%25eb%2588%2588%25ea%25b9%258c%25ec%25a7%2580-%25eb%25b0%25b0%25ec%259a%25b0%25eb%258a%2594-ai-%25ec%2597%2594%25ec%2597%2591%25ec%258a%25a4%25ec%2597%2594%25eb%259e%25a9",
-      "pubDate": "2026-12-22T04:17:03.000Z",
-      "source": "플래텀",
-      "category": "창업"
-    },
-    {
-      "title": "청년창업 대출 두 배로, 내년 중소기업 정책자금 창업 분야에 1조6,898억 원",
-      "link": "https://platum.kr/archives/301842?utm_source=rss&utm_medium=rss&utm_campaign=%25ec%25b2%25ad%25eb%2585%2584%25ec%25b0%25bd%25ec%2597%2585-%25eb%258c%2580%25ec%25b6%259c-%25eb%2591%2590-%25eb%25b0%25b0%25eb%25a1%259c-%25eb%2582%25b4%25eb%2585%2584-%25ec%25a4%2591%25ec%2586%258c%25ea%25b8%25b0%25ec%2597%2585-%25ec%25a0%2595%25ec%25b1%2585%25ec%259e%2590%25ea%25b8%2588-%25ec%25b0%25bd%25ec%2597%2585",
-      "pubDate": "2026-12-22T04:12:07.000Z",
-      "source": "플래텀",
-      "category": "창업"
-    },
-    {
-      "title": "매출 줄었다고 투자금 회수 못 하게, 불공정 투자계약 기준 시행령에 담는다",
-      "link": "https://platum.kr/archives/301839?utm_source=rss&utm_medium=rss&utm_campaign=%25eb%25a7%25a4%25ec%25b6%259c-%25ec%25a4%2584%25ec%2597%2588%25eb%258b%25a4%25ea%25b3%25a0-%25ed%2588%25ac%25ec%259e%2590%25ea%25b8%2588-%25ed%259a%258c%25ec%2588%2598-%25eb%25aa%25bb-%25ed%2595%2598%25ea%25b2%258c-%25eb%25b6%2588%25ea%25b3%25b5%25ec%25a0%2595-%25ed%2588%25ac%25ec%259e%2590%25ea%25b3%2584%25ec%2595%25bd",
-      "pubDate": "2026-12-22T04:09:23.000Z",
-      "source": "플래텀",
-      "category": "창업"
-    },
-    {
-      "title": "에잇퍼센트 석 달 연속 월간 흑자, 대출채권 해외 투자자와 잇는 사업도 시작",
-      "link": "https://platum.kr/archives/301838?utm_source=rss&utm_medium=rss&utm_campaign=%25ec%2597%2590%25ec%259e%2587%25ed%258d%25bc%25ec%2584%25bc%25ed%258a%25b8-%25ec%2584%259d-%25eb%258b%25ac-%25ec%2597%25b0%25ec%2586%258d-%25ec%259b%2594%25ea%25b0%2584-%25ed%259d%2591%25ec%259e%2590-%25eb%258c%2580%25ec%25b6%259c%25ec%25b1%2584%25ea%25b6%258c-%25ed%2595%25b4%25ec%2599%25b8-%25ed%2588%25ac%25ec%259e%2590",
-      "pubDate": "2026-12-22T04:05:00.000Z",
-      "source": "플래텀",
-      "category": "창업"
-    },
-    {
-      "title": "창원시, 문화예술 지원사업 보조사업자 공개 모집 - 국제뉴스",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB0cHVNOGVWa2JqemFJeXU0ZW93UjcyOHppV3dXd1I2cGh4T0FBYlZaRjZkWnVpeDBjOFhJdmUxdTNtcGdIXzF6bUphYVk5VmdWbmRLOUxveTFMemxMMjREM29vMU4xOFZZV0Vwdlhn?oc=5",
-      "pubDate": "2026-12-22T04:02:32.000Z",
-      "source": "Google 뉴스: 지원사업 공고/모집",
-      "category": "정부지원정책"
-    },
-    {
-      "title": "일본 피부과 제약사 마루호, 한국 신약 스타트업 2곳과 협업 검토",
-      "link": "https://platum.kr/archives/301832?utm_source=rss&utm_medium=rss&utm_campaign=%25ec%259d%25bc%25eb%25b3%25b8-%25ed%2594%25bc%25eb%25b6%2580%25ea%25b3%25bc-%25ec%25a0%259c%25ec%2595%25bd%25ec%2582%25ac-%25eb%25a7%2588%25eb%25a3%25a8%25ed%2598%25b8-%25ed%2595%259c%25ea%25b5%25ad-%25ec%258b%25a0%25ec%2595%25bd-%25ec%258a%25a4%25ed%2583%2580%25ed%258a%25b8%25ec%2597%2585-2%25ea%25b3%25b3%25ea%25b3%25bc",
-      "pubDate": "2026-12-22T03:58:21.000Z",
-      "source": "플래텀",
-      "category": "창업"
-    },
-    {
-      "title": "심야 쇼핑방송도 AI 쇼호스트가 맡는다, 브이캣이 네이버 쇼핑라이브에 제작 도구 공급",
-      "link": "https://platum.kr/archives/301829?utm_source=rss&utm_medium=rss&utm_campaign=%25ec%258b%25ac%25ec%2595%25bc-%25ec%2587%25bc%25ed%2595%2591%25eb%25b0%25a9%25ec%2586%25a1%25eb%258f%2584-ai-%25ec%2587%25bc%25ed%2598%25b8%25ec%258a%25a4%25ed%258a%25b8%25ea%25b0%2580-%25eb%25a7%25a1%25eb%258a%2594%25eb%258b%25a4-%25eb%25b8%258c%25ec%259d%25b4%25ec%25ba%25a3%25ec%259d%25b4-%25eb%2584%25a4%25ec%259d%25b4",
-      "pubDate": "2026-12-22T03:53:53.000Z",
-      "source": "플래텀",
-      "category": "창업"
-    },
-    {
-      "title": "중기부-산업부, 2027년 기술개발 지원사업 통합 공고 - 글로벌뉴스통신GNA",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5mNEZ3ZU9iQlZVM0FHdkVZcWxMM01OTVRjejlKSHl5WFljQWVVblpud1Z0bGFiSzJpaUZ4MkFodTVFMUhIQ2pCSzEtaDRxaEVrRU9vVHlxSFdkNnZ6cFF4bE1rbGxZY182LWZwUDRQNWF3UmRE?oc=5",
-      "pubDate": "2026-12-22T03:45:34.000Z",
-      "source": "Google 뉴스: 지원사업 공고/모집",
-      "category": "정부지원정책"
-    },
-    {
-      "title": "내년 140만명에 저리대출 공급…코로나 연체 빚 5조원 조정",
-      "link": "https://www.mk.co.kr/news/economy/12240200",
-      "pubDate": "2026-12-22T03:44:51.000Z",
-      "source": "매일경제 경제",
-      "category": "경제"
-    },
-    {
-      "title": "“병원 간 적도 없는데, 실손보험료 월 17만원”…월 15만원 ‘확’ 깎은 비결",
-      "link": "https://www.mk.co.kr/news/economy/12240198",
-      "pubDate": "2026-12-22T03:41:23.000Z",
-      "source": "매일경제 경제",
-      "category": "경제"
-    },
-    {
-      "title": "저신용자 10명 중 6명은 18% 넘는 빚, 저축은행·온투 연계대출이 바꾼 것",
-      "link": "https://platum.kr/archives/301824?utm_source=rss&utm_medium=rss&utm_campaign=%25ec%25a0%2580%25ec%258b%25a0%25ec%259a%25a9%25ec%259e%2590-10%25eb%25aa%2585-%25ec%25a4%2591-6%25eb%25aa%2585%25ec%259d%2580-18-%25eb%2584%2598%25eb%258a%2594-%25eb%25b9%259a-%25ec%25a0%2580%25ec%25b6%2595%25ec%259d%2580%25ed%2596%2589%25c2%25b7%25ec%2598%25a8%25ed%2588%25ac-%25ec%2597%25b0%25ea%25b3%2584%25eb%258c%2580",
-      "pubDate": "2026-12-22T03:36:25.000Z",
-      "source": "플래텀",
-      "category": "창업"
-    },
-    {
-      "title": "[속보] 내년 4월 산업용 전기요금 지역별 차등…남부권 kWh당 최대 16.4원↓",
-      "link": "https://www.mk.co.kr/news/economy/12240196",
-      "pubDate": "2026-12-22T03:33:55.000Z",
-      "source": "매일경제 경제",
-      "category": "경제"
     }
   ]
 }
