@@ -1,7 +1,70 @@
 {
-  "lastUpdated": "2026-12-29T23:15:31.703Z",
+  "lastUpdated": "2026-12-30T05:36:56.838Z",
   "count": 500,
   "items": [
+    {
+      "title": "미니맥스, AI 모의 공격에 내부망 뚫려...보안 체계 전면 개편",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=219004",
+      "pubDate": "2026-12-30T13:45:12.000Z",
+      "source": "AI타임스",
+      "category": "AI"
+    },
+    {
+      "title": "중국 무어스레드, GPU 10만개 연결 추진...10조 매개변수 AI 겨냥",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218996",
+      "pubDate": "2026-12-30T13:13:31.000Z",
+      "source": "AI타임스",
+      "category": "AI"
+    },
+    {
+      "title": "AI 비서 전화, 상담사 판단으로 종료...공공분야 긴급 가이드라인",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=219001",
+      "pubDate": "2026-12-30T12:46:32.000Z",
+      "source": "AI타임스",
+      "category": "AI"
+    },
+    {
+      "title": "엘리스그룹, 부산 산업단지에 엣지 AI 데이터센터 구축",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218997",
+      "pubDate": "2026-12-30T12:43:59.000Z",
+      "source": "AI타임스",
+      "category": "AI"
+    },
+    {
+      "title": "래블업, 독자 개발한 디퓨전 언어 모델 '미르' 공개",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218991",
+      "pubDate": "2026-12-30T12:43:43.000Z",
+      "source": "AI타임스",
+      "category": "AI"
+    },
+    {
+      "title": "메타 AI 책임자 \"인간은 너무 어리석어...AI가 사업도 더 잘할 것\" 파문",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=219006",
+      "pubDate": "2026-12-30T12:40:41.000Z",
+      "source": "AI타임스",
+      "category": "AI"
+    },
+    {
+      "title": "미 의회, 알트먼·머스크 등 AI CEO 5명 청문회...규제 입법 시동",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218992",
+      "pubDate": "2026-12-30T12:15:44.000Z",
+      "source": "AI타임스",
+      "category": "AI"
+    },
+    {
+      "title": "엔비디아 독주 흔들리나...고객사 이탈 조짐·쿠다 장벽 약화",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218995",
+      "pubDate": "2026-12-30T11:11:22.000Z",
+      "source": "AI타임스",
+      "category": "AI"
+    },
+    {
+      "title": "[AI리더의 서가] AI 시대의 엔지니어링 전략",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218778",
+      "pubDate": "2026-12-30T09:00:00.000Z",
+      "source": "AI타임스",
+      "category": "AI"
+    },
     {
       "title": "구글, 해킹으로 제미나이 2종 코드 유출...'가중치' 탈취 여부 미공개",
       "link": "https://www.aitimes.com/news/articleView.html?idxno=218989",
@@ -15,6 +78,55 @@
       "pubDate": "2026-12-30T06:50:00.000Z",
       "source": "AI타임스",
       "category": "AI"
+    },
+    {
+      "title": "두나무에 2조 베팅한 금융사들…‘네이버 빅딜’ 무산에 갈린 투자 성적표",
+      "link": "https://www.mk.co.kr/news/economy/12245961",
+      "pubDate": "2026-12-30T04:53:09.000Z",
+      "source": "매일경제 경제",
+      "category": "경제"
+    },
+    {
+      "title": "[단독] 산업은행 ‘李정부 메가프로젝트’ 4조규모 전용대출 만든다",
+      "link": "https://www.mk.co.kr/news/economy/12245880",
+      "pubDate": "2026-12-30T02:14:32.000Z",
+      "source": "매일경제 경제",
+      "category": "경제"
+    },
+    {
+      "title": "보신각 등장한 ‘굿리치’ 캐릭터…“종신보험의 ‘종’을 드립니다”",
+      "link": "https://www.mk.co.kr/news/economy/12245877",
+      "pubDate": "2026-12-30T02:12:50.000Z",
+      "source": "매일경제 경제",
+      "category": "경제"
+    },
+    {
+      "title": "‘중고차는 현기차’ 국룰 올해도 통했다…아들은 아반떼, 아빠는 그랜저",
+      "link": "https://www.mk.co.kr/news/economy/12245824",
+      "pubDate": "2026-12-30T01:07:34.000Z",
+      "source": "매일경제 경제",
+      "category": "경제"
+    },
+    {
+      "title": "가계 예대금리차 석 달 만에 다시 확대",
+      "link": "https://www.mk.co.kr/news/economy/12245823",
+      "pubDate": "2026-12-30T01:06:41.000Z",
+      "source": "매일경제 경제",
+      "category": "경제"
+    },
+    {
+      "title": "현대모비스 ‘중국에 묶인 돈’ 활용할 길 생긴다…외환이체 시범사업 승인",
+      "link": "https://www.mk.co.kr/news/economy/12245820",
+      "pubDate": "2026-12-30T01:02:18.000Z",
+      "source": "매일경제 경제",
+      "category": "경제"
+    },
+    {
+      "title": "푸본현대생명, 양성종양부터 항암치료까지 보장 ‘100세까지 암케어보험’ 선봬",
+      "link": "https://www.mk.co.kr/news/economy/12245727",
+      "pubDate": "2026-12-30T00:07:07.000Z",
+      "source": "매일경제 경제",
+      "category": "경제"
     },
     {
       "title": "2027년 소상공인 지원사업 통합공고, 무엇부터 확인해야 하나 - 뉴스N연합",
@@ -3389,118 +3501,6 @@
       "pubDate": "2026-12-24T02:10:18.000Z",
       "source": "매일경제 경제",
       "category": "경제"
-    },
-    {
-      "title": "전북자치도, 공동영농 확산지원 사업 참여 농업법인·농협 모집 - 누리일보",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1xNnZLUllSblpKSnhlNWFqaEtsLVRiU2VCN09ZMUVoLXFFSWR1QjlYUXhnVzQwcTFzRVlVS1VDVTdxdjVQaWgtODRjTDBlOFVRNjlZMF9xOTM3bDAw?oc=5",
-      "pubDate": "2026-12-24T02:10:05.000Z",
-      "source": "Google 뉴스: 지원사업 공고/모집",
-      "category": "정부지원정책"
-    },
-    {
-      "title": "정부, 2027년 창업지원 4조 6,943억 원 중 80% 신규 모집 - 스타트업투데이",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1uSnZER2d0Y3JXVFJhcXY2dmwySElzeWFCVlZ1YWtnWWZXSnBBMTI4eUQzT0txSHVhUzlnWkZvZ2hybVR0aGFxNWFJTk9lRFBVODRsOHZpemlpeXpmZGVMektkekR3YlRoRHhvRA?oc=5",
-      "pubDate": "2026-12-24T02:10:00.000Z",
-      "source": "Google 뉴스: 지원사업 공고/모집",
-      "category": "정부지원정책"
-    },
-    {
-      "title": "보건산업진흥원, ‘2027년 지원사업 공고 계획’ 발표 - 주간한국",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5vRXZNWTZRam9wd1N4SDdRVjVOZ3FFekFFaVU5SlBtOXV5MHN2UXVQc2dDZVl3Skg3dGhrRHpkQXZ0Z3VQQ01zbDA1RGJDQ29hR1BfSlR6a3haSkJNbjAxdVZjUG96dEU5SXhGSkdOYkTSAXRBVV95cUxNUTNUT3dqRU9URjQwYncwUlVLeFNQVWlfNHkxdENCVnprUU12eHBGMzFTQk9DSFFEMjFPN2hvY2c1cHpyX1pmQkYtcmVDT2V5dC1QMkFMeXppQ2NBbFhBUUgyeXVUN1VDcjAtRjZ3c1B1ZWV2LQ?oc=5",
-      "pubDate": "2026-12-24T02:09:38.000Z",
-      "source": "Google 뉴스: 지원사업 공고/모집",
-      "category": "정부지원정책"
-    },
-    {
-      "title": "브이엠에스 솔루션스, '스마트제조기술 전문기업' 지정…2027년 스마트공장 정부지원사업 대응 강화 - 전자신문",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5sajNYcy1nb2VVVm1Rd2JLSC01SmV0aldxeWU0RW1VTV9sNFVBMURQd0M2NHRKQnY4Wmg5Y3pyWUU2RE9ZazFEWEdVZmxXdw?oc=5",
-      "pubDate": "2026-12-24T02:07:00.000Z",
-      "source": "Google 뉴스: 지원사업 공고/모집",
-      "category": "정부지원정책"
-    },
-    {
-      "title": "산청군가족센터, 기초학습지원 참여자 모집 - 뉴스파이어",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE10Z2lWcFdBd2Q3RlBSVGhMTVBiUlB3ODUwTEFDcXB3SXZ5bkcyTVVtTlZFUFZ0UDNjWmFZN2lpMmlLbVRWc2lsWld5MWdOcW5fWFpTeXItVGdHT3JUQUV6djNNYzZRTVM0MnhSZ1REWQ?oc=5",
-      "pubDate": "2026-12-24T01:53:29.000Z",
-      "source": "Google 뉴스: 지원사업 공고/모집",
-      "category": "정부지원정책"
-    },
-    {
-      "title": "전북도, '공동영농 확산지원' 사업 참여 법인·농협 모집 - 뉴시스",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1hMjV5Yi1BOGpmV2pFMElScDVta0QxOFRtd0UyQVk1OFl1eDdrRXBpNm1tRWxrV2NSU0VvQlBSZnZjQXlOOW56VkxmTnB6dk9ub0hXOE5qMG4zSndoaVVvb9IBeEFVX3lxTFB3bndlTXlZWXhieEVORzNHTVQ2ZGM2a1JrOTliRURUWkpWUTE5YS1xZFVONTQ1SGVaRTBnYmczTVE4amFpcFQwZUlVbFNoSDduQUo0QzlKNWhyOXJQN184Y0x4RlVNczhESkc0UHJwYWtpNl9UWlFCcw?oc=5",
-      "pubDate": "2026-12-24T01:51:56.000Z",
-      "source": "Google 뉴스: 지원사업 공고/모집",
-      "category": "정부지원정책"
-    },
-    {
-      "title": "천안문화재단, 예술의전당 문화센터·한뼘 갤러리 전시공간 참여자 모집 - CTN",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5vN1lKZldOMVM2Ymt6d2w5N1E1WmJwSXdxZ1ROd2cxcHNleU5TUXJ4WHJwUl9pNFBSRDZ3ckJtWHVaSHlGOGQyQVBGY2xFMzFU?oc=5",
-      "pubDate": "2026-12-24T01:38:23.000Z",
-      "source": "Google 뉴스: 지원사업 공고/모집",
-      "category": "정부지원정책"
-    },
-    {
-      "title": "중기부, 2027년 창업지원 4조 6,943억 역대 최대…사업화·융자에 화력 집중 - 위런치",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUOVdUb0lxalRTY003Ti1lZTFGeERpWDN6Z1RrM21EdVZYRTc4a1NTTENLNEx6OEthVUJvajhIWktpMzBDa2RNcXlPRzQtM1pNM05CVG5PcDlObkxVNzZqYTB3U2I?oc=5",
-      "pubDate": "2026-12-24T01:33:30.000Z",
-      "source": "Google 뉴스: 지원사업 공고/모집",
-      "category": "정부지원정책"
-    },
-    {
-      "title": "“주식 배당 늘리려 보험금 떼어 쓰나”…계약자 보호 우려, 무슨 일?",
-      "link": "https://www.mk.co.kr/news/economy/12241994",
-      "pubDate": "2026-12-24T01:23:02.000Z",
-      "source": "매일경제 경제",
-      "category": "경제"
-    },
-    {
-      "title": "충북문화재단, 2027년 문화예술지원사업 공모 시작 - 한국투데이",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5tLWNOenl0bGVJRmZKX1JGcHY5MzZ4VGdBTGdZWkdyanJJRk5ORXJ0SnRiODIweGc5VHkzTXF0LXBXZllnZDhUYldURjJQTV9GMkpMcUd0aFBFWHRJTmRJdWRkVURQMlFyWlE?oc=5",
-      "pubDate": "2026-12-24T01:20:00.000Z",
-      "source": "Google 뉴스: 지원사업 공고/모집",
-      "category": "정부지원정책"
-    },
-    {
-      "title": "\"2027년 지원사업, 이제 한 번에 확인하세요\" - 헬스이슈앤뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBmZEdjM2pTbTUwaHN3ZXFUVnpHRUJqZ0RDLUFXM1AzanpkSklMaWJfRDhOcUxVTjJzX2lueTl6c2VBUm5IdGozQmRTYThjdTNFalU0WjFsUG1xN2U5VHFnOWFKTUdLaDJS?oc=5",
-      "pubDate": "2026-12-24T01:14:31.000Z",
-      "source": "Google 뉴스: 지원사업 공고/모집",
-      "category": "정부지원정책"
-    },
-    {
-      "title": "보건산업진흥원, 2027년 의료기기·화장품 지원사업 15개 사전공개 - 의학신문",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9hR25aZHFKTmpjbkxVM1FqaklMZGdneVIyeDVIa2xLaWFpV0ZENV9NLUducmRDeW1oOXVKSFFjNnFqcXZ5X0xPZXA4VjZJb3BVR3p1cnhGQ3B2ZXBzRTVnaWhCektXQklWSWc?oc=5",
-      "pubDate": "2026-12-24T01:10:46.000Z",
-      "source": "Google 뉴스: 지원사업 공고/모집",
-      "category": "정부지원정책"
-    },
-    {
-      "title": "“2027년 지원사업, 한 번에 확인하세요” - 재활뉴스",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE12SlJKamhzNndwamNLSjRZbDhsYmdJR0pJU1JLVmpWdWRMY2ZwM3BfNWVxSG5ZbXdDVTVMa2tTVWdHQzBmYVZPbnh1RTRmVG1LVHN0cmZkdnVsUGhDTjRGV0FtMmIzUjdDaXlJ?oc=5",
-      "pubDate": "2026-12-24T01:01:37.000Z",
-      "source": "Google 뉴스: 지원사업 공고/모집",
-      "category": "정부지원정책"
-    },
-    {
-      "title": "더인벤션랩, 26년 팁스 18개사 선정…딥테크 4개사 포함",
-      "link": "https://platum.kr/archives/302132?utm_source=rss&utm_medium=rss&utm_campaign=%25eb%258d%2594%25ec%259d%25b8%25eb%25b2%25a4%25ec%2585%2598%25eb%259e%25a9-26%25eb%2585%2584-%25ed%258c%2581%25ec%258a%25a4-18%25ea%25b0%259c%25ec%2582%25ac-%25ec%2584%25a0%25ec%25a0%2595%25eb%2594%25a5%25ed%2585%258c%25ed%2581%25ac-4%25ea%25b0%259c%25ec%2582%25ac-%25ed%258f%25ac%25ed%2595%25a8",
-      "pubDate": "2026-12-24T00:52:23.000Z",
-      "source": "플래텀",
-      "category": "창업"
-    },
-    {
-      "title": "K-뷰티 해외 진출 거점 확대 지원 - 주간코스메틱",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5HMHBhNFhLU1lkbUxOUHVrZ2l6aldWQzR5cEp3cXgyU3g3NnNxd25EZEtFUmFHMGZWNjc5VnhacFhFODNoTVdSQ2VxNk5iT1hTakR2S3R1WWxSeGM5Zi1RazJfeGtsb2FmOEt6QWx3?oc=5",
-      "pubDate": "2026-12-24T00:49:33.000Z",
-      "source": "Google 뉴스: 지원사업 공고/모집",
-      "category": "정부지원정책"
-    },
-    {
-      "title": "울산 명소서 '작은 결혼식'…예비부부 10쌍 선착순 모집 - 뉴시스",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5DNUVPeUl4N040MGZlUTNFSFdVLTd4VVA4RHBzWktQR2w1ZWtQYlVQZGg2bEd2clNjQmdER056T21JV3RNbkFRNVppVDZkajFNeC02OU5Da1o1ZFBVcHVBMNIBeEFVX3lxTE1YQW1FZUxSbldOajQxSklvdmVQWkxiNWlIZ2g4dkc0b3BkVS1wenBrWXo0Sk5XQVVmcTZzRlZwck5yQklpck1DS2NFOFNETVIzbHhhWi1NLWV2MjRDQzQtY2l6d2JEd1B0Nkc5UzFiWFBwQjlZb1JJSA?oc=5",
-      "pubDate": "2026-12-24T00:40:31.000Z",
-      "source": "Google 뉴스: 지원사업 공고/모집",
-      "category": "정부지원정책"
     }
   ]
 }
