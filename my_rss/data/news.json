@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31T11:59:39.862Z",
+  "lastUpdated": "2026-12-31T19:45:39.435Z",
   "count": 500,
   "items": [
     {
@@ -150,6 +150,13 @@
       "category": "AI"
     },
     {
+      "title": "[지원사업 공고] 12월 31일 새 정부 지원사업 공고 27건… 기술 9건·수출 6건 - CEO Economy",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE84clg1eXlJSTFyUDlUdnZaQ0E0ZEFfQmU5VS1VTWhwbXVQOTlodW9qcFk3OEVRMW9QN1FJVlVld3hRWU9VMVBMRnVYTGVieS14eG4wc0x1N0NQcHUzdU9rZnZR?oc=5",
+      "pubDate": "2026-12-31T11:32:28.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
+    },
+    {
       "title": "세계 농지 1% 활용 시 영농형 태양광 잠재용량 33TW 추산",
       "link": "https://www.aitimes.com/news/articleView.html?idxno=219070",
       "pubDate": "2026-12-31T11:20:00.000Z",
@@ -274,6 +281,13 @@
       "pubDate": "2026-12-31T07:53:56.000Z",
       "source": "매일경제 경제",
       "category": "경제"
+    },
+    {
+      "title": "이천시, 2027년 신중년 경력형 일자리사업 참여자 모집 - 뉴스후",
+      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9YR3JyZDhRWW5NWUtuV1ZRYzdmeFZUTFF2UFNKSk5tVEhWN2E5alpHeXNCbUZOX2prMmR0S3JIa04tREk?oc=5",
+      "pubDate": "2026-12-31T07:32:58.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
     },
     {
       "title": "부산시, 내년 1분기 신혼부부 주택융자·대출이자 지원 모집 - 부산경제",
@@ -407,6 +421,13 @@
       "pubDate": "2026-12-31T04:26:20.000Z",
       "source": "매일경제 경제",
       "category": "경제"
+    },
+    {
+      "title": "[정부지원사업] 서울시, 맞춤형 매력 일자리사업 협약기업 모집… 2027년 1월 15일까지 신청 - CEO Economy",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9yeTBTdnZxSUwyNFRwVTZxVXdjVFc1SjhGc2RJMm80NGNWbEhfRWJHNDJRelZuX0pNWkhKQVdkeXFqN29GUmxnOHJIZEstX3IzNVZFOVA4eXd4eXhMVDlxZHF0QmQydzlVWTZhS0EwSlpPZ0lGMVE?oc=5",
+      "pubDate": "2026-12-31T04:23:50.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
     },
     {
       "title": "2027년 상주시 작은결혼식 지원사업 신청자 모집 - 대한경제",
@@ -3478,27 +3499,6 @@
       "title": "허가보다 ‘누가 돈을 내나’가 먼저, 해외에서 매출 내는 국내 의료 AI",
       "link": "https://platum.kr/archives/302244?utm_source=rss&utm_medium=rss&utm_campaign=%25ed%2597%2588%25ea%25b0%2580%25eb%25b3%25b4%25eb%258b%25a4-%25eb%2588%2584%25ea%25b0%2580-%25eb%258f%2588%25ec%259d%2584-%25eb%2582%25b4%25eb%2582%2598%25ea%25b0%2580-%25eb%25a8%25bc%25ec%25a0%2580-%25ed%2595%25b4%25ec%2599%25b8%25ec%2597%2590%25ec%2584%259c-%25eb%25a7%25a4%25ec%25b6%259c-%25eb%2582%25b4",
       "pubDate": "2026-12-28T00:35:58.000Z",
-      "source": "플래텀",
-      "category": "창업"
-    },
-    {
-      "title": "플리토 AI 통번역 ‘보글 스테이지’, 3년간 1,350건 도입…올해 매출 200% 이상 성장 전망",
-      "link": "https://platum.kr/archives/302250?utm_source=rss&utm_medium=rss&utm_campaign=%25ed%2594%258c%25eb%25a6%25ac%25ed%2586%25a0-ai-%25ed%2586%25b5%25eb%25b2%2588%25ec%2597%25ad-%25eb%25b3%25b4%25ea%25b8%2580-%25ec%258a%25a4%25ed%2585%258c%25ec%259d%25b4%25ec%25a7%2580-3%25eb%2585%2584%25ea%25b0%2584-1350%25ea%25b1%25b4-%25eb%258f%2584%25ec%259e%2585-%25ec%2598%25ac%25ed%2595%25b4",
-      "pubDate": "2026-12-28T00:27:03.000Z",
-      "source": "플래텀",
-      "category": "창업"
-    },
-    {
-      "title": "정부, 내년 GPU 6천장 지원사업 운영사 모집 - 연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTUVpDYVR1TklieEJpMHVlZkZLN3lSU0V6TWNldzFTeVNvaUt4ZU5FTkRBWWFCX05nREg5dm1FRVRhQWVRRmFPNzZMMHU0Ym5FZm9CX3ZmeVZpV1HSAWBBVV95cUxNVzRBU0hWLXFFUHc0NFQtajlxRlpKeDUwTGNmUGc3NU02dkNUc3lXX2ZoSkg3c2RrWlZUN0NPUzh2VjNpT3pIcVZKNG9rMWZrRVRqVDZZc1BvZ1REMmE4a3Y?oc=5",
-      "pubDate": "2026-12-28T00:25:37.000Z",
-      "source": "Google 뉴스: 지원사업 공고/모집",
-      "category": "정부지원정책"
-    },
-    {
-      "title": "티머니GO 서울 자율주행 택시 호출 개시…최대 6개월 요금 지원",
-      "link": "https://platum.kr/archives/302246?utm_source=rss&utm_medium=rss&utm_campaign=302246",
-      "pubDate": "2026-12-28T00:13:32.000Z",
       "source": "플래텀",
       "category": "창업"
     }
