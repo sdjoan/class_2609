@@ -1,7 +1,91 @@
 {
-  "lastUpdated": "2027-01-01T23:28:17.841Z",
+  "lastUpdated": "2027-01-02T05:27:32.730Z",
   "count": 500,
   "items": [
+    {
+      "title": "중국, AI 기본법 초안 공개...위험 AI 가동 중단·파기 권한",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=219106",
+      "pubDate": "2027-01-02T11:03:52.000Z",
+      "source": "AI타임스",
+      "category": "AI"
+    },
+    {
+      "title": "앤트로픽, 잇단 개인정보 수집 사고 사과...전면 감사 착수",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=219114",
+      "pubDate": "2027-01-02T10:46:14.000Z",
+      "source": "AI타임스",
+      "category": "AI"
+    },
+    {
+      "title": "미 민주당 차기 하원의장 \"첨단 AI 개발 일시 중단해야\"",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=219105",
+      "pubDate": "2027-01-02T10:12:56.000Z",
+      "source": "AI타임스",
+      "category": "AI"
+    },
+    {
+      "title": "[AI카툰] Bob, Senior IT guy - 밥, 역사는 반복되나?",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=219094",
+      "pubDate": "2027-01-02T10:00:00.000Z",
+      "source": "AI타임스",
+      "category": "AI"
+    },
+    {
+      "title": "클로드, 최신 모델일수록 사용자 추적에 적극적...25회 모두 구현",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=219112",
+      "pubDate": "2027-01-02T09:48:27.000Z",
+      "source": "AI타임스",
+      "category": "AI"
+    },
+    {
+      "title": "오픈AI, '리만 가설 확장판' 증명 주장...MIT 교수 기계 검증 통과",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=219109",
+      "pubDate": "2027-01-02T09:17:15.000Z",
+      "source": "AI타임스",
+      "category": "AI"
+    },
+    {
+      "title": "중국 연구진, 드론으로 영농형 태양광 입지 분석…일사량 예측 오차 4.28%",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=219074",
+      "pubDate": "2027-01-02T09:05:00.000Z",
+      "source": "AI타임스",
+      "category": "AI"
+    },
+    {
+      "title": "LG전자, CES서 자동차 AI '온스파이어' 공개...엔비디아·퀄컴·구글과 협력",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=219107",
+      "pubDate": "2027-01-02T08:35:09.000Z",
+      "source": "AI타임스",
+      "category": "AI"
+    },
+    {
+      "title": "[단독] “3년만 버티면 보험금 나온다더니”…병력 숨긴 부부의 4천만원 소송 [어쩌다 세상이]",
+      "link": "https://www.mk.co.kr/news/economy/12247986",
+      "pubDate": "2027-01-02T04:32:53.000Z",
+      "source": "매일경제 경제",
+      "category": "경제"
+    },
+    {
+      "title": "2027년 소상공인 지원사업 통합 공고… 융자 4조 5,500억 원 - 뉴스N연합",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE56Uk55VVR0MVAwUDkyR3NOV2ZGNUpLc2FjODdnd1JLTGxZY1B4LTFjZ2VhR1ZkZzU1WGZIcUkzb1c4dWJieWE2U2tR?oc=5",
+      "pubDate": "2027-01-02T02:52:16.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
+    },
+    {
+      "title": "2027년 중소기업 기술개발 지원사업 통합 공고, 접수 일정은 추후 공지 - 한국공공정책신문",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1QTDJBVzZ0QUZCZ21jQ19nWDlsVWtTSS1GSHpJV1BPYTVUMUE3b2MwNWJ0Wk5hZUNIMTcwYmtZOTk2eWVQWXpIZkdn?oc=5",
+      "pubDate": "2027-01-02T02:42:59.000Z",
+      "source": "Google 뉴스: 지원사업 공고/모집",
+      "category": "정부지원정책"
+    },
+    {
+      "title": "“10년된 애마, 올해만 더 수고하자”…전기차 세제혜택 193만원 축소",
+      "link": "https://www.mk.co.kr/news/economy/12247933",
+      "pubDate": "2027-01-01T23:49:00.000Z",
+      "source": "매일경제 경제",
+      "category": "경제"
+    },
     {
       "title": "생활소비형시장 40곳 내외 모집, 배송 유형별 최대 2억·3억원 - 한국AI부동산신문",
       "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA1ZjJRb3B4NFk0TEJscE1RbEdRaUNsbE9aVXNsOHpRZmlQOXVDN1Q4cmgydmZseGFDa29DeTM2SzJudjFYcE00Sk1weGU?oc=5",
@@ -386,6 +470,13 @@
       "pubDate": "2027-01-01T04:08:41.000Z",
       "source": "매일경제 경제",
       "category": "경제"
+    },
+    {
+      "title": "[스타트업 모닝커피 1472회] 영화사시월, 장편 다큐멘터리의 제작과 관객과의 만남",
+      "link": "https://platum.kr/archives/302673?utm_source=rss&utm_medium=rss&utm_campaign=%25ec%258a%25a4%25ed%2583%2580%25ed%258a%25b8%25ec%2597%2585-%25eb%25aa%25a8%25eb%258b%259d%25ec%25bb%25a4%25ed%2594%25bc-1472%25ed%259a%258c-%25ec%2598%2581%25ed%2599%2594%25ec%2582%25ac%25ec%258b%259c%25ec%259b%2594-%25ec%259e%25a5%25ed%258e%25b8-%25eb%258b%25a4%25ed%2581%2590%25eb%25a9%2598%25ed%2584%25b0",
+      "pubDate": "2027-01-01T03:38:45.000Z",
+      "source": "플래텀",
+      "category": "창업"
     },
     {
       "title": "[정부지원사업] 문체부·한국패션디자이너연합회, 패션코드 참가브랜드 모집… 2027년 1월 15일까지 접수 - CEO Economy",
@@ -3410,97 +3501,6 @@
       "pubDate": "2026-12-28T18:22:32.000Z",
       "source": "Google 뉴스: 지원사업 공고/모집",
       "category": "정부지원정책"
-    },
-    {
-      "title": "'클로드', 단백질 서열 몰래 삭제 논란...앤트로픽 내부서도 발생",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=218931",
-      "pubDate": "2026-12-28T18:11:17.000Z",
-      "source": "AI타임스",
-      "category": "AI"
-    },
-    {
-      "title": "'클로드'로 미출시 게임 20분 만에 모방...인디 개발자 반발",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=218932",
-      "pubDate": "2026-12-28T17:56:11.000Z",
-      "source": "AI타임스",
-      "category": "AI"
-    },
-    {
-      "title": "노트북서 구동하는 AI, 최첨단 모델과 코딩·추론 격차 5~7개월",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=218937",
-      "pubDate": "2026-12-28T17:45:05.000Z",
-      "source": "AI타임스",
-      "category": "AI"
-    },
-    {
-      "title": "오픈 모델, 재학습 없이 PC 실시간 조작...'스카이다이브'보다 빠른 반응",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=218939",
-      "pubDate": "2026-12-28T17:29:56.000Z",
-      "source": "AI타임스",
-      "category": "AI"
-    },
-    {
-      "title": "싱가포르, 메가스피드 첫 형사기소...엔비디아 서버 576대 불법 이전 혐의",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=218941",
-      "pubDate": "2026-12-28T17:15:02.000Z",
-      "source": "AI타임스",
-      "category": "AI"
-    },
-    {
-      "title": "중국, AI 종합법 제정 착수...산업 육성·안전 규제 통합",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=218940",
-      "pubDate": "2026-12-28T17:03:56.000Z",
-      "source": "AI타임스",
-      "category": "AI"
-    },
-    {
-      "title": "이해민 AI수석, \"모두의 AI, 해외 서비스 대체용 아냐…핵심은 접근성\"",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=218938",
-      "pubDate": "2026-12-28T16:36:33.000Z",
-      "source": "AI타임스",
-      "category": "AI"
-    },
-    {
-      "title": "테슬라, 화면 터치로 자율주행·주차...'탭 투 고' 실제 영상 공개",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=218918",
-      "pubDate": "2026-12-28T16:21:01.000Z",
-      "source": "AI타임스",
-      "category": "AI"
-    },
-    {
-      "title": "오픈AI, 차세대 '솔' 모델 테스트설...기존 가격 유지 가능성",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=218928",
-      "pubDate": "2026-12-28T16:10:00.000Z",
-      "source": "AI타임스",
-      "category": "AI"
-    },
-    {
-      "title": "앤트로픽, 데이터센터 주민 설득 전문가에 연봉 최대 6억5000만원",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=218936",
-      "pubDate": "2026-12-28T16:06:53.000Z",
-      "source": "AI타임스",
-      "category": "AI"
-    },
-    {
-      "title": "미스트랄, AI 코딩 도구 '바이브' 해킹 피해...약 50일 뒤 이용자 통보",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=218927",
-      "pubDate": "2026-12-28T15:59:39.000Z",
-      "source": "AI타임스",
-      "category": "AI"
-    },
-    {
-      "title": "로봇이 로봇 만드는 시대...중국, 휴머노이드 생산에 로봇 투입",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=218934",
-      "pubDate": "2026-12-28T15:51:14.000Z",
-      "source": "AI타임스",
-      "category": "AI"
-    },
-    {
-      "title": "서울대·LG전자, 피지컬 AI 공동연구센터 추진…거실·주방 재현해 로봇 기술 실증",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=218815",
-      "pubDate": "2026-12-28T15:45:00.000Z",
-      "source": "AI타임스",
-      "category": "AI"
     }
   ]
 }
